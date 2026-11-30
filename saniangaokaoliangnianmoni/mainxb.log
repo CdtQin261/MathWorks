@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.28)  30 OCT 2026 13:28
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.28)  30 NOV 2026 09:04
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2828,28 +2828,29 @@ File: bodyxb/src/229_880_619_551_192_0.jpg Graphic file (type bmp)
  [270]
 File: bodyxb/src/230_813_322_609_306_0.jpg Graphic file (type bmp)
 <bodyxb/src/230_813_322_609_306_0.jpg>
- [271] [272] [273] [274]
+ [271] [272] [273] [274] [275] [276] [277]
 Missing character: There is no ≥ (U+2265) in font [lmroman10-regular]:mapping=tex-text;!
-[275]
+[278]
 File: bodyxb/src/236_272_1117_981_406_0.jpg Graphic file (type bmp)
 <bodyxb/src/236_272_1117_981_406_0.jpg>
+ [279]
 File: bodyxb/src/237_392_602_882_391_0.jpg Graphic file (type bmp)
 <bodyxb/src/237_392_602_882_391_0.jpg>
- [276] [277]
+ [280]
 File: bodyxb/src/240_892_349_551_297_0.jpg Graphic file (type bmp)
 <bodyxb/src/240_892_349_551_297_0.jpg>
- [278]
+ [281] [282]
 File: bodyxb/src/242_950_595_486_359_0.jpg Graphic file (type bmp)
 <bodyxb/src/242_950_595_486_359_0.jpg>
- [279] [280]
+ [283] [284]
 File: bodyxb/src/246_809_503_599_310_0.jpg Graphic file (type bmp)
 <bodyxb/src/246_809_503_599_310_0.jpg>
- [281] [282]
+ [285] [286]
 Missing character: There is no ≈ (U+2248) in font [lmroman10-regular]:mapping=tex-text;!
-[283] [284] [285] [286] [287]
+[287] [288] [289] [290] [291]
 Missing character: There is no ≥ (U+2265) in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ∈ (U+2208) in font [lmroman10-regular]:mapping=tex-text;!
-[288]
+[292]
 File: bodyxb/src/262_223_302_92_87_0.jpg Graphic file (type bmp)
 <bodyxb/src/262_223_302_92_87_0.jpg>
 File: bodyxb/src/262_387_309_94_83_0.jpg Graphic file (type bmp)
@@ -2878,47 +2879,47 @@ File: bodyxb/src/262_1055_553_94_83_0.jpg Graphic file (type bmp)
 <bodyxb/src/262_1055_553_94_83_0.jpg>
 File: bodyxb/src/262_1224_552_94_82_0.jpg Graphic file (type bmp)
 <bodyxb/src/262_1224_552_94_82_0.jpg>
- [289] [290]
+ [293] [294]
 File: bodyxb/src/266_812_1487_583_345_0.jpg Graphic file (type bmp)
 <bodyxb/src/266_812_1487_583_345_0.jpg>
 File: bodyxb/src/267_934_344_506_396_0.jpg Graphic file (type bmp)
 <bodyxb/src/267_934_344_506_396_0.jpg>
- [291] [292] [293
+ [295] [296] [297
 
 ]
 Overfull \vbox (18.65576pt too high) has occurred while \output is active []
 
- [294]
+ [298]
 File: bodyxb/src/269_1111_1029_322_257_0.jpg Graphic file (type bmp)
 <bodyxb/src/269_1111_1029_322_257_0.jpg>
 File: bodyxb/src/270_1052_453_349_207_0.jpg Graphic file (type bmp)
 <bodyxb/src/270_1052_453_349_207_0.jpg>
 File: bodyxb/src/270_446_1162_678_141_0.jpg Graphic file (type bmp)
 <bodyxb/src/270_446_1162_678_141_0.jpg>
- [295
+ [299
 
 ]
 File: bodyxb/src/272_189_491_1116_265_0.jpg Graphic file (type bmp)
 <bodyxb/src/272_189_491_1116_265_0.jpg>
- [296]
+ [300]
 File: bodyxb/src/273_960_1641_456_287_0.jpg Graphic file (type bmp)
 <bodyxb/src/273_960_1641_456_287_0.jpg>
- [297] [298] [299
+ [301] [302] [303
 
 ]
 Overfull \vbox (84.82155pt too high) has occurred while \output is active []
 
- [300]
+ [304]
 File: bodyxb/src/276_1088_1404_325_227_0.jpg Graphic file (type bmp)
 <bodyxb/src/276_1088_1404_325_227_0.jpg>
- [301
+ [305
 
-] [302] [303]
+] [306] [307]
 File: bodyxb/src/283_1116_348_284_271_0.jpg Graphic file (type bmp)
 <bodyxb/src/283_1116_348_284_271_0.jpg>
 File: bodyxb/src/283_1089_798_315_275_0.jpg Graphic file (type bmp)
 <bodyxb/src/283_1089_798_315_275_0.jpg>
- [304]) [305] (./mainxb.aux (./bodyxb/sanniangaokaoliangnianmoni.aux))
+ [308]) [309] (./mainxb.aux (./bodyxb/sanniangaokaoliangnianmoni.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/07/14>
@@ -2927,12 +2928,12 @@ Package rerunfilecheck Info: File `mainxb.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 53159 strings out of 468168
- 1318482 string characters out of 5432815
- 1767728 words of memory out of 5000000
- 80497 multiletter control sequences out of 15000+600000
+ 53168 strings out of 468168
+ 1319117 string characters out of 5432815
+ 1767955 words of memory out of 5000000
+ 80506 multiletter control sequences out of 15000+600000
  656710 words of font info for 125 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  107i,22n,128p,3332b,1533s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on mainxb.pdf (305 pages).
+Output written on mainxb.pdf (309 pages).
