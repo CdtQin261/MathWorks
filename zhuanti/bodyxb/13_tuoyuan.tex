@@ -1570,19 +1570,31 @@
                 
                 \item 设右焦点为$F_2$，则$OQ$为$\triangle OFF_2$的中位线，故$PF_2 = 2c = |FF_2|$
                 
-                若 $a = 2$ ，因为 $a = 2c$ ，所以 $c = 1$，故$\triangle OFF_2$是边长为$2$的正三角形，故$P(0, \sqrt{3})$，因此$k_{PF} = \sqrt{3}$
+                若 $a = 2$ ，因为 $a = 2c$ ，所以 $c = 1$，故$\triangle PFF_2$是边长为$2$的正三角形，故$P(0, \sqrt{3})$，因此$k_{PF} = \sqrt{3}$
 
-                \item $\triangle GFD \sim \triangle OED$，$\dfrac{S_1}{S_2} = \left(\dfrac{|DF|}{|DE|}\right)^2$
-                
-                设$AB: x = my - c$，则$\dfrac{|FG|}{|GD|} = m$，故$\dfrac{|OE|}{|OD|} = m$，因此$\dfrac{|DE|}{|OD|} = \sqrt{1+m^2}$，故$\dfrac{S_1}{S_2} = \dfrac{1}{1+m^2} \cdot \left(\dfrac{|DF|}{|OD|}\right)^2$
+                \item 
+                \begin{dingautolist}{172}
+                    \item $\triangle GFD \sim \triangle OED$，$\dfrac{S_1}{S_2} = \left(\dfrac{|GF|}{|OE|}\right)^2$
+                     设$AB: x = my - c$，椭圆方程$\dfrac{x^2}{4}+\dfrac{y^2}{3} = c^2$，$3(my-c)^2+4y^2-12c^2 = 0$，即$(3m^2+4)y^2-6cmy-9c^2 = 0$，故$y_G = \dfrac{y_A+y_B}{2} = \dfrac{3cm}{3m^2+4}$，故$G\left(\dfrac{-4c}{3m^2+4}, \dfrac{3cm}{3m^2+4}\right)$
 
-                椭圆方程$\dfrac{x^2}{4}+\dfrac{y^2}{3} = c^2$，$3(my-c)^2+4y^2-12c^2 = 0$，即$(3m^2+4)y^2-6cmy-9c^2 = 0$，故$y_G = \dfrac{y_A+y_B}{2} = \dfrac{3cm}{3m^2+4}$，故$G\left(\dfrac{-4c}{3m^2+4}, \dfrac{3cm}{3m^2+4}\right)$
-                
-                故$DE: y = -m\left(x+\dfrac{4c}{3m^2+4}\right)+\dfrac{3cm}{3m^2+4}$，故$D\left(\dfrac{-c}{3m^2+4}, 0\right)$
-                
-                故$|DF| = \dfrac{3c(1+m^2)}{3m^2+4}$，$|OD| = \dfrac{c}{3m^2+4}$，故$\dfrac{|DF|}{|OD|} = 3(1+m^2)$，故$\dfrac{S_1}{S_2} = 9(1+m^2)$
+                    故$DE: y = -m\left(x+\dfrac{4c}{3m^2+4}\right)+\dfrac{3cm}{3m^2+4}$，故$E\left(0, \dfrac{-cm}{3m^2+4}\right)$
 
-                令$t = 9(1+m^2), t \in (9, +\infty)$，$\dfrac{2S_{1}S_2}{S_1^2 + S_2^2} = \dfrac{2}{\dfrac{S_1}{S_2} + \dfrac{S_2}{S_1}} = \dfrac{2}{t+\dfrac{1}{t}} \in \left(0, \dfrac{9}{41}\right)$
+                    $|GF| = \sqrt{1+m^2}\left|\dfrac{3cm}{3m^2+4}\right|$，$|OE| = \left|\dfrac{cm}{3m^2+4}\right|$，故$\dfrac{S_1}{S_2} = 9(1+m^2)$
+
+                    令$t = 9(1+m^2), t \in (9, +\infty)$，$\dfrac{2S_{1}S_2}{S_1^2 + S_2^2} = \dfrac{2}{\dfrac{S_1}{S_2} + \dfrac{S_2}{S_1}} = \dfrac{2}{t+\dfrac{1}{t}} \in \left(0, \dfrac{9}{41}\right)$
+
+                    \item $\triangle GFD \sim \triangle OED$，$\dfrac{S_1}{S_2} = \left(\dfrac{|DF|}{|DE|}\right)^2$
+                    
+                    设$AB: x = my - c$，则$\dfrac{|FG|}{|GD|} = m$，故$\dfrac{|OE|}{|OD|} = m$，因此$\dfrac{|DE|}{|OD|} = \sqrt{1+m^2}$，故$\dfrac{S_1}{S_2} = \dfrac{1}{1+m^2} \cdot \left(\dfrac{|DF|}{|OD|}\right)^2$
+
+                    椭圆方程$\dfrac{x^2}{4}+\dfrac{y^2}{3} = c^2$，$3(my-c)^2+4y^2-12c^2 = 0$，即$(3m^2+4)y^2-6cmy-9c^2 = 0$，故$y_G = \dfrac{y_A+y_B}{2} = \dfrac{3cm}{3m^2+4}$，故$G\left(\dfrac{-4c}{3m^2+4}, \dfrac{3cm}{3m^2+4}\right)$
+                    
+                    故$DE: y = -m\left(x+\dfrac{4c}{3m^2+4}\right)+\dfrac{3cm}{3m^2+4}$，故$D\left(\dfrac{-c}{3m^2+4}, 0\right)$
+                    
+                    故$|DF| = \dfrac{3c(1+m^2)}{3m^2+4}$，$|OD| = \dfrac{c}{3m^2+4}$，故$\dfrac{|DF|}{|OD|} = 3(1+m^2)$，故$\dfrac{S_1}{S_2} = 9(1+m^2)$
+
+                    令$t = 9(1+m^2), t \in (9, +\infty)$，$\dfrac{2S_{1}S_2}{S_1^2 + S_2^2} = \dfrac{2}{\dfrac{S_1}{S_2} + \dfrac{S_2}{S_1}} = \dfrac{2}{t+\dfrac{1}{t}} \in \left(0, \dfrac{9}{41}\right)$
+                \end{dingautolist}
             \end{enumerate}
         \end{jieda}
 
