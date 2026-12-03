@@ -1329,6 +1329,51 @@
             \end{enumerate}
         \end{jieda}
     \end{enumerate}
+
+    \item 球盒模型
+    \begin{enumerate}
+        \item 四个小球放入编号为1、2、3、4四个盒子中,依下列条件各有多少种放法.
+        \begin{enumerate}
+            \item 四个小球不同,每个盒子各放一个;
+            \item 四个小球相同,每个盒子各放一个;
+            \item 四个小球不同,四个盒子恰有一个空着;
+            \item 四个小球相同,恰有一个盒子空着.
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item $P_4^4 = 24$
+                \item $C_4^4 = 1$
+                \item 先选出一个盒子空着$C_4^1 = 4$
+
+                再对小球分组$\dfrac{C_4^2C_2^2C_1^1}{P_2^2} = 6$
+
+                再进行分配$P_3^3 = 4$
+
+                $4 \times 6 \times 4 = 144$
+                \item 先选出一个盒子空着$C_4^1 = 4$
+
+                再对小球分组，只有$(2,1,1)$一种
+
+                再进行分配，相当于从3个盒子中选择1个放2个球，故$C _3^1 = 3$
+
+                $4 \times 1 \times 3 = 12$
+            \end{enumerate}
+        \end{jieda}
+        \item \begin{enumerate}
+            \item 求$x_{1}+x_{2}+x_{3}+x_{4}=13$的正整数解的组数;
+            \item 求$x_{1}+x_{2}+x_{3}+x_{4}=13$的自然数解的组数;
+            \item 求$x_{1}+x_{2}+x_{3}+x_{4}\le13$的正整数解的组数.
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item 看做$13$个相同的小球排成1排，在中间12个空中选择$3$个插入隔板，$C_{12}^3 = 220$
+                \item 转化为$x_{1}+x_{2}+x_{3}+x_{4}=17$的正整数解的组数，$C_{16}^3 = 560$
+                \item $C_3^3 + C_4^3 + \cdots + C_{12}^3 = C_{13}^4 = 715$
+            \end{enumerate}
+        \end{jieda}
+        \item 将 4 个不同的小球放入 4 个不同的盒子中，恰有两个空盒的放法种数有\blkda{84}
+        \item 将 20 个完全相同的小球放入编号分别为 1, 2, 3, 4 的四个盒子中, 要求每个盒子中球的个数不小于它的编号，则不同的放法种数为\blkda{286}
+    \end{enumerate}
     
     \item 有关组合数的计算与证明
     \begin{enumerate}
