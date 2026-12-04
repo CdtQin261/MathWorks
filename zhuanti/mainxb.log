@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  3 DEC 2026 19:42
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  4 DEC 2026 21:42
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1889,21 +1889,30 @@ File: bodyxb/src/bo_d67fm877aajc739ac4t0_2_143_406_369_326_0.jpg Graphic file (t
 ]
 File: bodyxb/src/bo_d67fm877aajc739ac4t0_2_123_1536_122_284_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fm877aajc739ac4t0_2_123_1536_122_284_0.jpg>
- [2]
+ [2
+
+]
 File: bodyxb/src/bo_d67fm877aajc739ac4t0_11_143_669_341_151_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fm877aajc739ac4t0_11_143_669_341_151_0.jpg>
-File: bodyxb/src/bo_d67fm877aajc739ac4t0_12_146_1534_244_237_0.jpg Graphic file (type bmp)
-<bodyxb/src/bo_d67fm877aajc739ac4t0_12_146_1534_244_237_0.jpg>
 File: bodyxb/src/bo_d67fm877aajc739ac4t0_12_144_675_310_233_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fm877aajc739ac4t0_12_144_675_310_233_0.jpg>
- [3] [4] [5] [6] [7] [8] [9]
+ [3]
+File: bodyxb/src/tuse.png Graphic file (type bmp)
+<bodyxb/src/tuse.png>
+File: bodyxb/src/bo_d67fm877aajc739ac4t0_12_146_1534_244_237_0.jpg Graphic file (type bmp)
+<bodyxb/src/bo_d67fm877aajc739ac4t0_12_146_1534_244_237_0.jpg>
+ [4] [5
+
+] [6] [7] [8] [9]
 File: bodyxb/src/bo_d67fn3v7aajc739ac5e0_16_147_210_321_321_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fn3v7aajc739ac5e0_16_147_210_321_321_0.jpg>
 File: bodyxb/src/bo_d67fn3v7aajc739ac5e0_16_141_950_258_346_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fn3v7aajc739ac5e0_16_141_950_258_346_0.jpg>
- [10]
 File: bodyxb/src/bo_d67fn3v7aajc739ac5e0_16_145_1844_235_236_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fn3v7aajc739ac5e0_16_145_1844_235_236_0.jpg>
+ [10
+
+]
 File: bodyxb/src/bo_d67fn3v7aajc739ac5e0_18_166_222_364_236_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fn3v7aajc739ac5e0_18_166_222_364_236_0.jpg>
 File: bodyxb/src/bo_d67fn3v7aajc739ac5e0_14_138_1900_413_202_0.jpg Graphic file (type bmp)
@@ -1911,9 +1920,9 @@ File: bodyxb/src/bo_d67fn3v7aajc739ac5e0_14_138_1900_413_202_0.jpg Graphic file 
  [11] [12] [13]
 File: bodyxb/src/bo_d67fn677aajc739ac5f0_14_502_986_363_279_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fn677aajc739ac5f0_14_502_986_363_279_0.jpg>
- [14]
 File: bodyxb/src/bo_d67fn677aajc739ac5f0_15_137_233_710_407_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fn677aajc739ac5f0_15_137_233_710_407_0.jpg>
+ [14]
 File: bodyxb/src/bo_d67fn677aajc739ac5f0_15_238_1750_405_250_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d67fn677aajc739ac5f0_15_238_1750_405_250_0.jpg>
 File: bodyxb/src/bo_d67fn677aajc739ac5f0_16_140_1324_1193_503_0.jpg Graphic file (type bmp)
@@ -1927,12 +1936,12 @@ Package rerunfilecheck Info: File `mainxb.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 49689 strings out of 468168
- 1174118 string characters out of 5432816
- 1739487 words of memory out of 5000000
- 77411 multiletter control sequences out of 15000+600000
+ 49699 strings out of 468168
+ 1174330 string characters out of 5432816
+ 1738487 words of memory out of 5000000
+ 77419 multiletter control sequences out of 15000+600000
  645637 words of font info for 107 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 107i,10n,128p,807b,1429s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,10n,128p,807b,1477s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on mainxb.pdf (16 pages).
