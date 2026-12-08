@@ -602,6 +602,21 @@
 
             问题转化为已知椭圆存在一个长为$5$的焦半径，一个长为$1$的焦半径，根据焦半径公式$5 = a + ex_0$可知当取到长轴顶点时可使$e$取最小，此时$c = 2$，$b = \sqrt{5}$，$S = 3\sqrt{5}\pi$.
         \end{jieda}
+        \item 已知 $O$ 为坐标原点，向量 $\vv{OA}$ 、 $\vv{OB}$ 满足 $\left| \vv{OA}\right|  + \left| \vv{OB}\right|  = 8$ ，将 $\vv{OA}$ 绕点 $O$ 按逆时针方向旋转 ${90}^{ \circ  }$ ，得到向量 $\vv{OC}$. 若 $\vv{OB} + \vv{OC} = \left( {-3,3}\right)$ ， $\vv{i} = \left( {1,0}\right)$ ，则$(\vv{OA} + \vv{OB}) \cdot  \vv{i}$ 的最大值为\blkda[2]{$4\sqrt{2}$}.
+        \begin{jieda}
+            设 $A\left( {x,y}\right)$ ,则 $C\left( {-y,x}\right)$ ,故 $\vv{OB} + \vv{OC} = \left( {{x}_{B} - y,{y}_{B}}\right.  + x) = \left( {-3,3}\right)$ ,所以 $\left\{  \begin{array}{l} {x}_{B} - y =  - 3 \\  {y}_{B} + x = 3 \end{array}\right.$ ,则 $\left\{  \begin{array}{l} {x}_{B} = y - 3 \\  {y}_{B} = 3 - x \end{array}\right.$ ,故 $B(y - 3$ , $3 - x)$ ,由 $\left| \vv{OA}\right|  + \left| \vv{OB}\right|  = \sqrt{{x}^{2} + {y}^{2}} + \sqrt{{\left( x - 3\right) }^{2} + {\left( y - 3\right) }^{2}} =$ 8,即 $A\left( {x,y}\right)$ 到原点距离与 $A\left( {x,y}\right)$ 到 $\left( {3,3}\right)$ 的距离之和为 8，易知 $A$ 的轨迹为一个椭圆,且 ${2a} = 8 \Longrightarrow  a = 4$ , ${2c} = 2\sqrt{3} \Longrightarrow  c = \sqrt{3}$
+            
+            如图,若 $P$ 为椭圆的右顶点,则 $\left| {OP}\right|  = \dfrac{8 - 3\sqrt{2}}{2} + 3\sqrt{2}  = \dfrac{8 + 3\sqrt{2}}{2}$ ,且直线 ${OP} : y = x$ ,易知 ${x}_{P} = {y}_{P} = \dfrac{\left| OP\right| }{\sqrt{2}} =  \dfrac{4\sqrt{2} + 3}{2}$ ,即 $P\left( {\dfrac{4\sqrt{2} + 3}{2},\dfrac{4\sqrt{2} + 3}{2}}\right)$ ,由 $\left( {\vv{OA} + \vv{OB}}\right)  \cdot  \vv{i} = (x +  y - 3,y - x + 3) \cdot  \left( {1,0}\right)  = x + y - 3$ ,令 $m = x + y - 3$
+            
+            要使 $\left( {\vv{OA} + \vv{OB}}\right)  \cdot  \vv{i}$ 最大,只需 $y =  - x + m + 3$ 的截距最大,即 $m$ 最大,结合图知,该直线过 $P$ 点即可，此时有 $m = \dfrac{4\sqrt{2} + 3}{2} + \dfrac{4\sqrt{2} + 3}{2} - 3 = 4\sqrt{2}$.
+
+            \begin{center}
+            \includegraphics[width=0.3\textwidth]{bodyxb/src/97_1292_1930_239_219_0.jpg}
+            \end{center}
+            
+
+            \ps 首先得到 $A$ 的轨迹为一个椭圆及其右顶点坐标,再应用向量数量积的坐标表示化为求 $m = x + y - 3$ 最大为关键.
+        \end{jieda}
     \end{enumerate}
     
     \item 直线与椭圆的位置关系

@@ -851,6 +851,46 @@
             故 $\sqrt{5} < a < \sqrt{11}$ ,即 $a$ 的取值范围是 $\left( {\sqrt{5},\sqrt{11}}\right)$ .
         \end{enumerate}
     \end{jieda}
+    \item 已知椭圆 $\Gamma : \dfrac{x^2}{4} + y^2 = 1$ 的左顶点为 $A$ ,过点 $S(1,0)$ 的直线 $l$ 与 $\Gamma$ 交于 $P\text{ 、 }Q$ 两点.
+    \begin{enumerate}
+        \item 求 $\Gamma$ 的离心率
+        \item 若点 $P$ 在第一象限，且 $\bigtriangleup ASP$ 是直角三角形，求点 $P$ 的坐标
+        \item 若 $t > 1$ ， $l$ 与两坐标轴均不垂直. 设 $l$ 与直线 $x = t$ 交于点 $T$ ，直线 $AP$ 、 $AQ$ 与直线 $OT$ 分别交于 $M$ 、 $N$ 两点. 试问: 是否存在 $t$ ,使得 $|OM| = |ON|$ 对任意 $l$ 恒成立? 若存在，求 $t$ 的值；若不存在，说明理由.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $e = \dfrac{\sqrt{3}}{2}$
+            \item 易知$A$不是直角
+            \begin{dingautolist}{172}
+                \item $\angle{S}$是直角，则$P\left(1, \dfrac{\sqrt{3}}{2}\right)$
+                \item $\angle{P}$是直角，则设$P\left(2cos\theta, sin\theta\right)$，则$\vv{AP} = (2cos\theta + 2, sin\theta)$，$\vv{AP} = (2cos\theta - 1, sin\theta)$，故$\vv{AP} \cdot \vv{SP} = 3cos^2\theta + 2cos\theta - 1 = 0$，解得$cos\theta = -1$或$\dfrac{1}{3}$，故$P\left(\dfrac{2}{3}, \dfrac{2\sqrt{2}}{3}\right)$
+            \end{dingautolist}
+            \item 设$PQ: x = my + 1, m \neq 0$，$P(x_1, y_1), Q(x_2, y_2)$
+            
+            令$x = t$，$y_T = \dfrac{t-1}{m}$，故$OT: y = \left(\dfrac{t-1}{mt}\right)x$
+
+            $AP: x = \left(\dfrac{x_1+2}{y_1}\right)y - 2$，则$\left(\dfrac{my_1+3}{y_1}\right)y_M - 2 = \left(\dfrac{mt}{t-1}\right)y_M$
+            
+            去分母有$(t-1)(my_1+3)y_M - 2(t-1)y_1 = mty_1y_M$，故$y_M = \dfrac{2(t-1)y_1}{(t-1)(my_1+3)-mty_1}$
+
+
+            同理$y_N = \dfrac{2(t-1)y_2}{(t-1)(my_2+3)-mty_2}$
+
+            因为$y_N \neq y_M$，故$|OM| = |ON| \Longleftrightarrow y_M = -y_N \Longleftrightarrow \left[(t-1)(my_2+3)-mty_2\right]y_1 + \left[(t-1)(my_1+3)-mty_1\right]y_2 = 0 \Longleftrightarrow 3(t-1)(y_1+y_2) = 2my_1y_2$
+
+            联立直线和椭圆$\left\{\begin{array}{l}
+                x = my+1 \\
+                \dfrac{x^2}{4} + y^2 = 1
+            \end{array}\right.$，即$(my+1)^2+4y^2 - 4 = 0$，即$(m^2+4)y^2 + 2my -3 = 0$
+
+            $\Delta > 0$，根据韦达定理有$\left\{\begin{array}{l}
+                y_1+y_2 = -\dfrac{2m}{m^2+4} \\
+                y_1y_2 = -\dfrac{3}{m^2+4}
+            \end{array}\right.$
+
+            故当$t = 2$时$|OM| = |ON|$恒成立.
+        \end{enumerate}
+    \end{jieda}
     \item 已知椭圆 $\Gamma  : \dfrac{{x}^{2}}{6} + \dfrac{{y}^{2}}{3} = 1,O$ 为坐标原点
     \begin{enumerate}
         \item 求$\Gamma$的离心率 $e$
