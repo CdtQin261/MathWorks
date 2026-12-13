@@ -1,80 +1,99 @@
-
-\begin{enumerate}
-    \item 已知向量 $\vv{a}$ 与 $\vv{b}$ 的夹角为 ${60}^{ \circ  }$ ,且 $\left| \vv{b}\right|  = 2\left| \vv{a}\right|  = 2$ ,若 $\vv{c} = \lambda \vv{a} +$  $\mu \vv{b}$ ,其中 $\lambda  + {2\mu } = 2$ ,则向量 $\vv{a}$ 在 $\vv{c}$ 上的数量投影的取值范围为\blkda{$\left(-\dfrac{1}{2}, 1\right]$}.
-    \begin{jieda}
-        $\vv{c} = \dfrac{\lambda}{2}(2\vv{a})+\mu \vv{b}$，则$\vv{c}$的终点$C$在$2\vv{a}$的终点和$\vv{b}$的终点连线上
-
-        以$O$为原点，以$\vv{OA'} = 2\vv{a}$为$x$轴正方向建立平面直角坐标系，则$C$在$y = -\sqrt{3}(x-2)$上
-        \begin{enumerate}
-            \item 方法1 \\
-            $\vv{a}$在$\vv{c}$上的数量投影为$|\vv{a}|\cdot cos<\vv{a}, \vv{c}>$
-            
-            数形结合可知$<\vv{a}, \vv{c}> \in \left[0, \dfrac{2\pi}{3}\right)$，故$cos<\vv{a}, \vv{c}> \in \left(-\dfrac{1}{2}, 1\right]$，故$\vv{a}$ 在 $\vv{c}$ 上的数量投影的取值范围为$\left(-\dfrac{1}{2}, 1\right]$.
-            \item 方法2 \\
-            设$C(x_0, -\sqrt{3}(x_0-2))$
-            
-            $\vv{a}$在$\vv{c}$上的数量投影为$\dfrac{\vv{a}\cdot \vv{c}}{|\vv{c}|} = \dfrac{x_0}{\sqrt{x_0^2+3(2-x_0)^2}} = \left\{\begin{array}{ll}
-                 \dfrac{1}{\sqrt{1+3\left(\dfrac{2}{x_0}-1\right)^2}}, & x_0 > 0  \\
-                 0, & x_0 = 0 \\
-                 -\dfrac{1}{\sqrt{1+3\left(\dfrac{2}{x_0}-1\right)^2}}, & x_0 < 0  
-            \end{array}\right.$
-
-            \begin{dingautolist}{172}
-                \item $x_0 > 0, \dfrac{2}{x_0} \in (0, +\infty), \sqrt{1+3\left(\dfrac{2}{x_0}-1\right)^2} \in [1, +\infty), \dfrac{x_0}{\sqrt{x_0^2+3(2-x_0)^2}} \in (0, 1]$
-                \item $x_0 = 0, \dfrac{x_0}{\sqrt{x_0^2+3(2-x_0)^2}} = 0$
-                \item $x_0 > 0, \dfrac{2}{x_0} \in (-\infty, 0), \sqrt{1+3\left(\dfrac{2}{x_0}-1\right)^2} \in [2, +\infty), \dfrac{x_0}{\sqrt{x_0^2+3(2-x_0)^2}} \in \left(-\dfrac{1}{2}, 0\right]$
-            \end{dingautolist}
-
-            综上，$\vv{a}$ 在 $\vv{c}$ 上的数量投影的取值范围为$\left(-\dfrac{1}{2}, 1\right]$.
-        \end{enumerate}
-    \end{jieda}
+\begin{enumerate}    
+    \item 如图，在四棱锥 $P - {ABCD}$ 中， ${PA}\bot$ 平面 ${ABCD}$ ，底面 ${ABCD}$ 为正方形， ${PA} = {AB} = 4$ ， 点 $E,F$ 分别为 ${CD},{CP}$ 的中点,点 $T$ 为 $\bigtriangleup {PAB}$ 内的一个动点 (包括边界)， ${CT}//$ 平面 ${AEF}$ ，则点 $T$ 的轨迹的长度为\blkda{$\dfrac{2\sqrt{5}}{3}$}.
     
-    \item 已知向量 $\vv{a} = \left( {\cos \alpha ,\sin \alpha }\right) ,\vv{b} = \left( {\cos \beta ,\sin \beta }\right)$ ,且 $\alpha  - \beta  = \dfrac{\pi }{3}$ ,若向量 $\vv{c}$ 满足 $\left| {\vv{c} - \vv{a} - \vv{b}}\right| = 1$,则 $\left| \vv{c}\right|$ 的最大值为\blkda{$\sqrt{3}+1$}.
+    \begin{center}
+    \includegraphics[width=0.15\textwidth]{bodyxb/src/bo_d50clvjef24c73bfi5dg_2_241_611_346_340_0.jpg}
+    \end{center}
+
     \begin{jieda}
-        根据几何关系可知$|\vv{a}+\vv{b}| = \sqrt{3}$，设$\vv{OC} = \vv{c}$，$\vv{OP} = \vv{a}+\vv{b}$，因为$\left| {\vv{c} - \vv{a} - \vv{b}}\right| = 1$，则$C$在以$P$为圆心，半径为1的圆上，当$C$在$OP$连线上时，取得最值，最大值为$\sqrt{3}+1$
+        取$AB$中点$M$，则$CM // AE$，连接$BD$交$CM$于$N$，则$\dfrac{BN}{DN} = \dfrac{1}{2}$，取$BP$上靠近$B$的三等分点$Q$，则有$QN // PD // EF$，因此平面$CMQ //$平面$AEF$，故$T$的轨迹为$MQ$，根据余弦定理可求得其长度为$\dfrac{2\sqrt{5}}{3}$
     \end{jieda}
-    \item 已知平面向量 $\vv{a}\text{ 、 }\vv{b}$ 满足条件: $\vv{a} \cdot  \vv{b} = 0,\left| \vv{a}\right|  = \cos \alpha ,\left| \vv{b}\right|  = \sin \alpha ,\alpha  \in  \left( {0,\dfrac{\pi }{2}}\right)$ ,若向量 $\vv{c} =$  $\lambda \vv{a} + \mu \vv{b}\left( {\lambda ,\mu  \in  \mathbf{R}}\right)$ ,且 ${\left( 2\lambda  - 1\right) }^{2}{\cos }^{2}\alpha  + {\left( 2\mu  - 1\right) }^{2}{\sin }^{2}\alpha  = \dfrac{1}{9}$ ,则 $\left| \vv{c}\right|$ 的最小值为\blkda{$\dfrac{1}{3}$}.
+    \item 在正方体 $ABCD - A_{1}B_{1}C_{1}D_1$ 中， $E$ 为线段 $A_{1}D_1$ 的中点， $F$ 为侧面 $BAA_{1}B_1$ 上的动点. 若 $AB = 6\sqrt{2}$ ，且 $C_{1}F \bot CE$ ，则点 $F$ 的轨迹长度为\blkda{6}.
+
+    \item 已知菱形 $ABCD$ 的边长为 $2,\angle ABC = 60^ \circ$ . 将菱形沿对角线 $AC$ 折叠成大小为 $60^ \circ$ 的二面角 $B^\prime - AC - D$ . 设 $E$ 为 $B^\prime C$ 的中点， $F$ 为三棱锥 $B^\prime - ACD$ 表面上动点，且总满足 $AC\bot EF$ ，则点 $F$ 轨迹的长度为\blkda{$\dfrac{3\sqrt{3}}{2}$}
+
+    \begin{center}
+    \includegraphics[width=0.2\textwidth]{bodyxb//src/2_150_721_453_339_0.jpg}
+    \end{center}
+
+    \item 如图，正四棱锥 $P - {ABCD}$ 的底面边长为 2,高为 2, $E$ 是边 ${BC}$ 的中点，动点 $Q$ 在表面上运动， 并且总保持 ${QE}\bot {AC}$,则动点 $Q$ 的轨迹的周长为\blkda{$\sqrt{2} + \sqrt{6}$}.
+    \begin{center}
+        \includegraphics[width=0.15\linewidth]{bodyxb//src/dongdian1.png}
+    \end{center}
     \begin{jieda}
-        设$\vv{a} = (cos\alpha, 0), \vv{b} = (0, sin\alpha)$
+        $Q$的轨迹为过$E$的$AC$的垂面在正四棱锥 $P - {ABCD}$上的截面
+
+        取$PC$和$CD$的中点$F,G$，取$EG$中点$M$，则$FM // PO$，故$FM \bot $平面$ABCD$，故$FM  \bot AC$，且$EG \bot AC$，所以$AC \bot $平面$EFG$，故$P$的轨迹为$\triangle EFG$，其周长为$\sqrt{2}+\sqrt{6}$
+    \end{jieda}
+    \item 已知正三棱锥 $P - {ABC}$ 的六条棱长均为 $6,S$ 是 $\bigtriangleup {ABC}$ 及其内部的点构成的集合. 设集合 $T = \left\{  {Q \mid  {PQ} \leq  2\sqrt{7},Q \in  S}\right\}$,则 $T$ 表示的区域的面积为\blkda{${2\pi } + 3\sqrt{3}$}
+    \begin{jieda}
+        设顶点 $P$ 在底面上的投影为 $O$,连接 ${BO}$,则 $O$ 为三角形 ${ABC}$ 的中心,
         
-        ${\left( 2\lambda  - 1\right) }^{2}{\cos }^{2}\alpha  + {\left( 2\mu  - 1\right) }^{2}{\sin }^{2}\alpha  = \dfrac{1}{9}$可以看做是横纵坐标平方和/模长平方，即有$|(2\lambda-1)\vv{a}+(2\mu-1)\vv{b}| = \dfrac{1}{3}$
-
-        整理变形有$|2(\lambda\vv{a}+\mu\vv{b})-(\vv{a}+\vv{b})| = \dfrac{1}{3}$，即$|2\vv{c}-(\vv{a}+\vv{b})| = \dfrac{1}{3}$
-
-        设$\vv{OP} = \vv{a}+\vv{b}, \vv{OC'} = \vv{c}$，则$C'$在以$P$为圆心，$\dfrac{1}{3}$为半径的圆弧上.
-
-        又因为$P(cos\alpha. sin\alpha)$在以原点为圆心的单位圆在第一象限的圆弧上，因此$|\vv{OC'}| \geq \dfrac{2}{3}$，即$|\vv{c}| \geq \dfrac{1}{3}$
+        且 ${BO} = \dfrac{2}{3} \times  6 \times  \dfrac{\sqrt{3}}{2} = 2\sqrt{3}$,故 ${PO} = \sqrt{P{B}^{2} - B{O}^{2}} = \sqrt{{6}^{2} - {\left( 2\sqrt{3}\right) }^{2}} = 2\sqrt{6}$.
+        
+        \begin{center}
+        \includegraphics[width=0.15\textwidth]{bodyxb/src/bo_d50clvjef24c73bfi5dg_10_241_286_286_391_0.jpg}
+        \end{center}
+        
+        
+        因为 ${PQ} \leq  2\sqrt{7}$,故 ${OQ} = \sqrt{P{Q}^{2} - P{O}^{2}} \leq  \sqrt{{\left( 2\sqrt{7}\right) }^{2} - {\left( 2\sqrt{6}\right) }^{2}} = 2$,
+        
+        故 $Q$ 在以 $O$ 为圆心,2 为半径的圆及其内部,
+        
+        而三角形 ${ABC}$ 内切圆的圆心为 $O$,半径为 $\dfrac{1}{3} \times  6 \times  \dfrac{\sqrt{3}}{2} = \sqrt{3}$,而 $\sqrt{3} < 2 < 2\sqrt{3}$,
+        
+        故 $T$ 表示的区域为以 $O$ 为圆心,2 为半径的圆在 $\bigtriangleup  {ABC}$ 内(包含边界)的部分，
+        
+        设该圆与 ${AB}$ 交于 $D,E$ 两点,则 ${DE} = 2\sqrt{{2}^{2} - {\left( \sqrt{3}\right) }^{2}} = 2$,
+        
+        即 $\bigtriangleup  {ODE}$ 为正三角形,则弧 ${DE}$ 所在的弓形的面积为 $\dfrac{1}{2} \times  \dfrac{\pi }{3} \times  4 - \dfrac{\sqrt{3}}{4} \times  {2}^{2} = \dfrac{2\pi }{3} - \sqrt{3}$,
+        
+        故 $T$ 表示的区域的面积为 $\pi  \times  {2}^{2} - 3\left( {\dfrac{2\pi }{3} - \sqrt{3}}\right)  = {2\pi } + 3\sqrt{3}$
     \end{jieda}
-    \item 正方形$ABCD$的边长为2，对角线$AC, BD$相交于$O$，动点$P$满足$|OP| = \dfrac{\sqrt{2}}{2}$，若$\vv{AP} = m \vv{AB} + n \vv{AD}$（$m, n \in \mathbf{R}$），则$\dfrac{2m+1}{2n+2}$的最大值是\blkda{1}
-        \begin{jieda}
-            $\vv{AP} = \vv{AO} + \vv{OP} = \dfrac{1}{2}(\vv{AB} + \vv{AD}) + \dfrac{\sqrt{2}}{4}(cos\theta \cdot \vv{AB} + sin\theta \cdot \vv{AD}) = \dfrac{2+\sqrt{2}cos\theta}{4} \cdot \vv{AB} + \dfrac{2+\sqrt{2}sin\theta}{4} \cdot \vv{AD}$（其中$\theta$为$\vv{OP}$与$\vv{AB}$的夹角）\\
-            故$m = \dfrac{2+\sqrt{2}cos\theta}{4}, n = \dfrac{2+\sqrt{2}sin\theta}{4}$，则$2m+1 = 2+\dfrac{\sqrt{2}cos\theta}{2}, 2n+2 = 3+\dfrac{\sqrt{2}sin\theta}{2}$，故$\dfrac{2m+1}{2n+2} = \dfrac{4+\sqrt{2}cos\theta}{6+\sqrt{2}sin\theta}$
-            
-            \begin{enumerate}
-                \item 方法1（看做斜率）
-                
-                即点$P'(6+\sqrt{2}sin\theta, 4+\sqrt{2}cos\theta)$与原点$O$连线的斜率（点$P'$在圆心为$M(6, 4)$， 半径为$\sqrt{2}$的圆上）.\\
-                当$OP'$斜率取最大值时，$OP'$与圆$M$相切，设$OM$的斜率为$tan\alpha = \dfrac{2}{3}$，计算可得$tan\beta = tan\angle MOP' = \dfrac{1}{5}$，故$OP'$斜率最大值为$tan(\alpha+\beta) = 1$.
-                \item 方法2（辅助角法）
-                
-                设$y = \dfrac{4+\sqrt{2}cos\theta}{6+\sqrt{2}sin\theta}$
-                
-                \ding{172}去分母：$6y+\sqrt{2}ysin\theta = 4+\sqrt{2}cos\theta$，整理有$6y-4 = \sqrt{2}cos\theta - \sqrt{2}ysin\theta$
-                
-                \ding{173}辅助角公式：$6y-4 = \sqrt{2+2y^2}sin(\theta+\varphi)$
-                
-                \ding{174}解不等式：上式可转化为$6y-4 \leq \sqrt{2+2y^2}$，两侧平方有$36y^2-48y+16 \leq 2+2y^2$，即$34y^2-48y+14 \leq 0$，解得$y \in \left[\dfrac{7}{17}, 1\right]$
-            \end{enumerate}
-            综上，$\dfrac{2m+1}{2n+2}$的最大值是1.
-        \end{jieda}
-    \item 已知 $P$ 是半径为 2,圆心角为 $\dfrac{\pi }{3}$ 的一段圆弧 ${AB}$ 上的一点,若 $\vv{AB} = 2\vv{BC}$ ,则 $\vv{PC} \cdot  \vv{PA}$ 的值域是\blkda[3]{$[5-2\sqrt{13}, 0]$}.
+    \item 已知平面 ${ABCD} \bot$ 平面 ${ADEF}$ ， ${AB} \bot  {AD},{CD} \bot  {AD}$ ，且 ${AB} = 3$ ， ${AD} = {CD} = 6$ ， ${ADEF}$ 是正方形，在正方形 ${ADEF}$ 内部(含边界)有一点 $M$ ，满足 ${MB}$ ， ${MC}$ 与平面 ${ADEF}$ 所成的角相等，则点 $M$ 的轨迹长度为\blkda{$\dfrac{4\pi }{3}$}.
+
     \begin{jieda}
-        以圆弧圆心建立平面直角坐标系，$A(-1, \sqrt{3}), B(1, \sqrt{3}), C(2, \sqrt{3})$，设$P(2cos\theta, 2sin\theta), \theta \in \left[\dfrac{\pi}{3}, \dfrac{2\pi}{3}\right]$
+        因为平面 ${ABCD} \bot$ 平面 ${ADEF}$,平面 ${ABCD} \cap$ 平面 ${ADEF} = {AD}$,
+        
+        ${AB} \bot  {AD},{CD} \bot  {AD}$,
+        
+        且 ${AB},{CD} \subset$ 平面 ${ABCD}$,所以 ${AB} \bot$ 平面 ${ADEF},{CD} \bot$ 平面 ${ADEF}$,
+        
+        可知 $\angle {BMA}$ 和 $\angle {CMD}$ 分别是直线 ${MB},{MC}$ 与平面 ${ADEF}$ 所成的角,
+        
+        则 $\angle {BMA} = \angle {CMD}$,即 $\tan \angle {BMA} = \tan \angle {CMD}$,
+        
+        可得 $\dfrac{AB}{AM} = \dfrac{CD}{MD}$,所以 ${MD} = {2AM}$.
 
-        $\vv{PC} = (2-2cos\theta, \sqrt{3}-2sin\theta), \vv{PA} = (-1-2cos\theta, \sqrt{3}-2sin\theta)$
+        故$M$的轨迹为阿氏圆（的一部分）
 
-        $\vv{PC} \cdot \vv{PA} = 5-(4\sqrt{3}sin\theta+2cos\theta) = 5-2\sqrt{13}sin\left(\theta + arctan\dfrac{\sqrt{3}}{6}\right)$
+        以 $A$ 为原点建立平面直角坐标系如下图所示,
+        \begin{center}
+        \includegraphics[width=0.15\textwidth]{bodyxb/src/bo_d50clvjef24c73bfi5dg_9_569_488_343_285_0.jpg}
+        \end{center}
 
-        因为$arctan\dfrac{\sqrt{3}}{6}$是一个很小的锐角，故显然可以取到最小值$5-2\sqrt{13}$，根据单调性可知最大值在端点取，将$\dfrac{\pi}{3}, \dfrac{2\pi}{3}$代入应用辅助角之前的式子可得其最大值为0.
+        由 ${MD} = {2AM}$ 得 $\sqrt{{\left( x - 6\right) }^{2} + {y}^{2}} = 2\sqrt{{x}^{2} + {y}^{2}}$,化简得 ${\left( x + 2\right) }^{2} + {y}^{2} = {16}$
+        
+        由于点 $M$ 在第一象限内，所以 $M$ 点的轨迹是以 $G\left( {-2,0}\right)$ 为圆心，半径为 4 的圆在第一象限的部分,
+        
+        令 $x = 0$ 代入原方程,解得 $y =  \pm  2\sqrt{3}$,故 $H\left( {0,2\sqrt{3}}\right)$,
+        
+        由于 ${GA} = 2$ ，所以 $\angle {HGA} = \dfrac{\pi }{3}$ ，
+        
+        所以点 $M$ 的轨迹长度为 $\dfrac{\pi }{3} \times  4 = \dfrac{4\pi }{3}$.
     \end{jieda}
+
+    \item 如图,在长方体 $ABCD - A_{1}B_{1}C_{1}D_1$ 中, $AB = 3,AD = 2,AA_1 = 4$ ,点 $P$ 是矩形 $ADD_{1}A_1$ (包括边界) 上的动点，点 $Q$ 是矩形 $ABCD$ (包括边界)上的动点，若 $PA \bot PC$ ，则四面体 $PAQC$ 体积的最大值为\blkda{1}.
+
+    \begin{center}
+    \includegraphics[width=0.15\textwidth]{bodyxb/src/3_150_1192_317_306_0.jpg}
+    \end{center}
+
+    \item 如图所示，正三棱柱 $ABC - A_{1}B_{1}C_1$ 的所有棱长均为 1 ，点 $P$ 、 $M$ 、 $N$ 分别为棱 $AA_1$ 、 $AB$ 、 $A_{1}B_1$ 的中点， 点 $Q$ 为线段 $MN$ 上的动点 $\cdot$ 当点 $Q$ 由点 $N$ 出发向点 $M$ 运动的过程中，以下结论中不正确的是\dotfill{(\kh{C})}
+
+    \begin{center}
+    \includegraphics[width=0.15\textwidth]{bodyxb//src/0_147_464_315_370_0.jpg}
+    \end{center}
+
+    \xx{直线 $C_{1}Q$ 与直线 $AB$ 始终垂直}{直线 $C_{1}Q$ 与直线 $CP$ 始终异面}{直线 $C_{1}Q$ 与直线 $CP$ 可能垂直}{直线 $C_{1}Q$ 与直线 $BP$ 可能垂直}
 \end{enumerate}
