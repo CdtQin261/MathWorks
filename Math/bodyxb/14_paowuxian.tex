@@ -583,6 +583,37 @@
             \end{array}\right.$，因此$x_G = 2$，$G(2, 0)$
         \end{enumerate}
     \end{jieda}
+    \item 如图所示，已知抛物线 $\Gamma  : {y}^{2} = x$ ，点 $A$ 、 $B$ 、 $C$ 、 $D$ 是抛物线上的四个点， 其中 $A$ 、 $D$ 在第一象限， $B$ 、 $C$ 在第四象限，满足 ${AB}//{CD}$ ，线段 ${AC}$ 与 ${BD}$ 交于点 $H$. 记线段 ${AB}$ 与 ${CD}$ 的中点分别为 $M,N$.
+
+    \begin{center}
+    \includegraphics[width=0.2\textwidth]{bodyxb/src/125_1128_1279_332_309_0.jpg}
+    \end{center}
+    \begin{enumerate}
+        \item 求抛物线 $\Gamma$ 的焦点坐标
+        \item 求证:点 $M$ 、 $H$ 、 $N$ 三点共线
+        \item 若 $2\left| {HM}\right|  = \left| {HN}\right|  = 2$ ，求四边形 ${ABCD}$ 的面积
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 因抛物线方程为 ${y}^{2} = x$ ，则焦点坐标为 $\left( {\dfrac{1}{4},0}\right)$
+            \item 由 $AB//CD$ 可知， $\bigtriangleup ABH \backsim \bigtriangleup CDH$ ， $\dfrac{|HA|}{|HC|} = \dfrac{|HB|}{|HD|} = k(k \neq 0)$
+            
+            设 $\vv{HA} = (-k) \cdot \vv{HC}$ 、 $\vv{HB} = (-k) \cdot \vv{HD}$ 由线段 $AB$ 的中点是 $M$ ，可得 $\vv{HM} = \dfrac{\vv{HA} + \vv{HB}}{2} = (-k) \cdot \dfrac{\vv{HC} + \vv{HD}}{2}$ ， 同理， $\vv{HN} = \dfrac{\vv{HC} + \vv{HD}}{2}$ ，则 $\vv{HM} = (-k) \cdot \vv{HN}$ ，所以点 $M$ 、 $H$ 、 $N$ 三点共线.
+
+            \item 设直线 $AB$ 的方程为 $x = my + b$，$\left\{ \begin{array}{l} x = my + b \\  y^2 = x \end{array}\right.$ ,消去 $x$ 得 $y^2 - my - b = 0$ ,则 $\left\{\begin{array}{l}
+                y_A + y_B = m \\
+                y_A \cdot y_B = - b
+            \end{array}\right.$，$y_M = \dfrac{y_A + y_B}{2} = \dfrac{m}{2}$，同理$y_N  = \dfrac{m}{2} = y_M$，故$MN$与$x$轴平行.
+
+            根据$2\left| {HM}\right|  = \left| {HN}\right|  = 2$可知$|MN| = 3$，因此$CD: x = my + b+3$
+            
+            故$|AB| = \sqrt{1+m^2}|y_A - y_B| = \sqrt{(1+m^2)(m^2 + 4b)}$，同理$|CD| = \sqrt{(1+m^2)(m^2 + 4b + 12)}$
+            
+            根据$2\left| {HM}\right|  = \left| {HN}\right|  = 2$可知$|CD| = 2|AB|$，故$(m^2 + 4b) \times 4 = (m^2 + 4b + 12)$，因此$m^2 + 4b = 4$，即$|AB| = 2\sqrt{1+m^2}, |CD| = 4\sqrt{1+m^2}$
+            
+            梯形$ABCD$的高$h = \dfrac{3}{\sqrt{1+m^2}}$，故$S =  \dfrac{\left(|AB|+|CD|\right)h}{2} = 9$
+        \end{enumerate}
+    \end{jieda}
     \item 已知抛物线 $\Gamma : y^2 = 4x$ 的焦点为 $F$ ,经过点 $F$ 的直线 $l$ 与抛物线 $\Gamma$ 交于 ${A}$ 、 $B$ 两点.
     \begin{enumerate}
         \item 设 $|AF| = 5$ ，求点 $A$ 的横坐标
@@ -617,9 +648,9 @@
 
             若以线段 $MN$ 为直径的圆经过点 $A,B$ ,
 
-            $\overrightarrow{AM} = (x_3 - x_1,y_3 - y_1) ,\overrightarrow{AN} = (x_4 - x_1,y_4 - y_1)$
+            $\vv{AM} = (x_3 - x_1,y_3 - y_1) ,\vv{AN} = (x_4 - x_1,y_4 - y_1)$
 
-            $\therefore \overrightarrow{AM} \cdot \overrightarrow{AN} = (x_3 - x_1) (x_4 - x_1) + (y_3 - y_1) (y_4 - y_1)$
+            $\therefore \vv{AM} \cdot \vv{AN} = (x_3 - x_1) (x_4 - x_1) + (y_3 - y_1) (y_4 - y_1)$
 
             $= \dfrac{(y_3 - y_1) (y_4 - y_1)}{16} \times \lbrack(y_3 + y_1) (y_4 + y_1) + 16\rbrack = 0,y_1,y_2$ 不相等, $y_3,y_4$ 不相等,
 
