@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  19 DEC 2026 11:48
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  19 DEC 2026 12:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1846,10 +1846,7 @@ LaTeX Font Info:    Trying to load font information for OMX+yhex on input line 3
  (/usr/local/texlive/2026/texmf-dist/tex/latex/yhmath/OMXyhex.fd
 File: OMXyhex.fd 
 File: OMXyhex.fd 2013/07/03 v1.1 YH's humble contribution to TeX maths (NP)
-) [1
-
-
-] [2]
+)
 
 LaTeX Font Warning: Font shape `U/wasy/b/n' in size <7> not available
 (Font)              Font shape `U/wasy/m/n' tried instead on input line 103.
@@ -1858,41 +1855,18 @@ LaTeX Font Warning: Font shape `U/wasy/b/n' in size <7> not available
 LaTeX Font Warning: Font shape `U/wasy/b/n' in size <5> not available
 (Font)              Font shape `U/wasy/m/n' tried instead on input line 103.
 
-[3] [4]
-File: bodyxb/src/2_239_1397_380_329_0.jpg Graphic file (type bmp)
-<bodyxb/src/2_239_1397_380_329_0.jpg>
- [5]
-File: bodyxb//src/tuoyuandingdian3.png Graphic file (type bmp)
-<bodyxb//src/tuoyuandingdian3.png>
+[1
+
+
+]
 File: bodyxb/src/0_92_183_382_263_0.jpg Graphic file (type bmp)
 <bodyxb/src/0_92_183_382_263_0.jpg>
- [6] [7] [8] [9]
 File: bodyxb//src/25jiechangningyimo20.png Graphic file (type bmp)
 <bodyxb//src/25jiechangningyimo20.png>
+ [2]
 File: bodyxb//src/tuoyuan9.png Graphic file (type bmp)
 <bodyxb//src/tuoyuan9.png>
- [10] [11] [12]
-File: bodyxb/src/1_89_183_389_347_0.jpg Graphic file (type bmp)
-<bodyxb/src/1_89_183_389_347_0.jpg>
- [13] [14] [15]
-File: bodyxb/src/1_90_1859_368_332_0.jpg Graphic file (type bmp)
-<bodyxb/src/1_90_1859_368_332_0.jpg>
- [16]
-File: bodyxb/src/0_1117_855_382_302_0.jpg Graphic file (type bmp)
-<bodyxb/src/0_1117_855_382_302_0.jpg>
- [17]
-File: bodyxb/src/1_1161_1412_351_228_0.jpg Graphic file (type bmp)
-<bodyxb/src/1_1161_1412_351_228_0.jpg>
- [18]
-File: bodyxb//src/tuoyuanfeiduichenweida2.png Graphic file (type bmp)
-<bodyxb//src/tuoyuanfeiduichenweida2.png>
- [19]
-File: bodyxb/src/bo_d42u9js601uc738mlqp0_3_241_198_468_302_0.jpg Graphic file (type bmp)
-<bodyxb/src/bo_d42u9js601uc738mlqp0_3_241_198_468_302_0.jpg>
- [20] [21]
-File: bodyxb/src/1_91_1242_405_267_0.jpg Graphic file (type bmp)
-<bodyxb/src/1_91_1242_405_267_0.jpg>
- [22]) [23] (./mainxb.aux (./bodyxb/tuoyuanjiedati.aux))
+ [3] [4] [5]) [6] (./mainxb.aux (./bodyxb/tuoyuanjiedati.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/07/14>
@@ -1901,12 +1875,12 @@ Package rerunfilecheck Info: File `mainxb.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 49666 strings out of 468168
- 1168719 string characters out of 5432816
- 1748487 words of memory out of 5000000
- 77385 multiletter control sequences out of 15000+600000
+ 49546 strings out of 468168
+ 1162920 string characters out of 5432816
+ 1751487 words of memory out of 5000000
+ 77274 multiletter control sequences out of 15000+600000
  656622 words of font info for 114 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 107i,20n,128p,889b,1412s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,16n,128p,889b,1327s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on mainxb.pdf (23 pages).
+Output written on mainxb.pdf (6 pages).
