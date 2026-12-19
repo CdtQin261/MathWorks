@@ -640,6 +640,43 @@
                     设切点为$(x_0, y_0)$，则该处切线为$100y_0y = 2(10x-9+10x_0-9)$，即$100y_0y = 20x+(20x_0-36)$，根据切线过原点可知$x_0 = \dfrac{9}{5}$，代入切线方程可知$y_0 = \pm \dfrac{3}{5}$，故切线为$y = \pm \dfrac{1}{3}x$，故最大值为$\dfrac{1}{3}$.
             \end{enumerate}
         \end{jieda}
+        \item 已知抛物线 $\Gamma : y^2 = 2px$ ,过其焦点 $F(2,0)$ 作两条互相垂直的直线 $l_1\text{ 、 }l_2$ ,直线 $l_1$ 与 $\Gamma$ 交于 $A$ 、 $B$ 两点，直线 $l_2$ 与 $\Gamma$ 交于 $C$ 、 $D$ 两点，线段 $AB$ 、 $CD$ 的中点分别为 $M$ 、 $N$ .
+
+        \begin{center}
+        \includegraphics[width=0.15\textwidth]{bodyxb/src/0_146_1244_390_428_0.jpg}
+        \end{center}
+        \begin{enumerate}
+            \item 求 $p$ 的值，并写出抛物线的准线方程
+            \item 求四边形 $ACBD$ 的面积的最小值
+            \item 设原点 $O$ 到直线 $MN$ 的距离为 $d$ . 问: 是否存在正实数 $\lambda$ ，使得对于任意满足条件的直线 $l_1$ 、 $l_2$ ，恒有 $|MN| \geq \lambda d$ 成立? 若存在，求 $\lambda$ 的最大值；若不存在，请说明理由.
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item $p = 4$，$y^2 = 8x$
+                \item 设$AB: x = my+2 (m \neq 0)$，与抛物线联立得$y^2-8my-16=0$，$\Delta > 0$，根据韦达定理有$\left\{\begin{array}{l}
+                    y_A + y_B = 8m \\
+                    y_Ay_B = -16
+                \end{array}\right.$，则$|AB| = x_A+x_B+4 = \dfrac{y_A^2+y_B^2}{8}+4 = \dfrac{64m^2+32}{8}+4 = 8(1+m^2)$
+
+                设$CD: x = -\dfrac{1}{m}y+2 (m \neq 0)$同理可得$|CD| = 8\left(1+\dfrac{1}{m^2}\right)$
+
+                故$S = \dfrac{1}{2}|AB|\cdot|CD| = 32\left(2+m^2+\dfrac{1}{m^2}\right)\geq 128$，当$m = \pm 1$时取等号.
+
+                \item $S_{\triangle MON} = \dfrac{1}{2}|MN|d$，故$\lambda \leq \dfrac{|MN|^2}{2S_{\triangle MON}}$
+                
+                $2S_{\triangle MON} = |x_My_N - x_Ny_M| = \left|\dfrac{y_A^2+y_B^2}{16} \cdot \dfrac{y_C+y_D}{2} - \dfrac{y_C^2+y_D^2}{16} \cdot \dfrac{y_A+y_B}{2}\right| = \left|(4m^2+2) \cdot \left(-\dfrac{8}{m}\right) - \left(\dfrac{4}{m^2}+2\right) \cdot (8m)\right| = 16\left|2m+\dfrac{1}{m}+\dfrac{2}{m}+m\right| = 24\left|m+\dfrac{1}{m}\right|$
+
+                $|MN|^2 = \left[\dfrac{y_A^2+y_B^2}{16} - \dfrac{y_C^2+y_D^2}{16}\right]^2 + \left[\dfrac{y_A+y_B}{2} - \dfrac{y_C+y_D}{2}\right]^2 \\
+                = \left[\left(4m^2+2\right)-\left(\dfrac{4}{m^2}+2\right)\right]^2 + \left[4m+\dfrac{4}{m}\right]^2 = 16\left[\left(m^2-\dfrac{1}{m^2}\right)^2+\left(m+\dfrac{1}{m}\right)^2\right]\\
+                = 16\left[m^4+\dfrac{1}{m^4}+m^2+\dfrac{1}{m^2}\right]$
+
+                故$\lambda \leq \dfrac{2}{3} \cdot \dfrac{m^4+\dfrac{1}{m^4}+m^2+\dfrac{1}{m^2}}{\left|m+\dfrac{1}{m}\right|}$
+
+                令$t = \left|m+\dfrac{1}{m}\right|, t \geq 2$，故$\lambda \leq \dfrac{2}{3} \cdot \dfrac{(t^2-2)+(t^2-2)^2-2}{t} = \dfrac{2}{3}(t^3-3t)$
+                
+                当$t = 2$时右侧取最小值$\dfrac{4}{3}$，故$\lambda$最大值为$\dfrac{4}{3}$
+            \end{enumerate}
+        \end{jieda}
         \item 已知抛物线 $E : {y}^{2} = {2px}\left( {p > 0}\right)$ 的焦点为 $F$ ,点 $M\left( {4,m}\right)$ 在抛物线 $E$ 上,且 $\bigtriangleup {OMF}$ 的面积为 $\dfrac{1}{2}{p}^{2}(O$ 为坐标原点).
         \begin{enumerate}
             \item 求抛物线 $E$ 的方程
@@ -654,17 +691,13 @@
                 
                 联立 $\left\{  \begin{array}{l} x = {ty} + 1, \\  {y}^{2} = {4x}, \end{array}\right.$，消去 $x$ 得 ${y}^{2} - {4ty} - 4 = 0$，所以根据韦达定理有$\left\{  \begin{array}{l} {y}_{1} + {y}_{2} = {4t}, \\  {y}_{1}{y}_{2} =  - 4, \end{array}\right.$.
                 
-                设$C\left( {{x}_{3},{y}_{3}}\right)$由 ${AC}$ 垂直于 $l$ ,得直线 ${AC}$ 的方程为 $y - {y}_{1} =  - t\left( {x - {x}_{1}}\right)$ ,
+                设$C\left( {{x}_{3},{y}_{3}}\right)$由 ${AC}$ 垂直于 $l$，设直线 ${AC}$ 的方程为 $x = -\dfrac{1}{t}y+n$，其中$n = \dfrac{y_1^2}{4}+\dfrac{y_1}{t}$
                 
-                联立 $\left\{  \begin{array}{l} y - {y}_{1} =  - t\left( {x - {x}_{1}}\right) , \\  {y}^{2} = {4x}, \end{array}\right.$ 消去 $x$ 得 $t{y}^{2} + {4y} - {4t}{x}_{1} - 4{y}_{1} = 0$，所以根据韦达定理有$\left\{  \begin{array}{l} {y}_{1} + {y}_{3} =  - \dfrac{4}{t}, \\  {y}_{1}{y}_{3} = \dfrac{-{4t}{x}_{1} - 4{y}_{1}}{t}, \end{array}\right.$.
+                联立 $\left\{  \begin{array}{l} x = -\dfrac{1}{t}y+n , \\  {y}^{2} = {4x}, \end{array}\right.$ 消去 $x$ 得 $y^2+\dfrac{4}{t}y-4n = 0$，由韦达定理有$\left\{  \begin{array}{l} {y}_{1} + {y}_{3} =  - \dfrac{4}{t}, \\  {y}_{1}{y}_{3} = -4n, \end{array}\right.$.
                 
-                所以 $\left| {AC}\right|  = \sqrt{1+\dfrac{1}{t^2}}|y_1-y_3| = \sqrt{\left( {1 + \dfrac{1}{{t}^{2}}}\right) \left\lbrack  {{\left( {y}_{1} + {y}_{3}\right) }^{2} - 4{y}_{1}{y}_{3}}\right\rbrack  }$
+                所以 $\left| {AC}\right|  = \sqrt{1+\dfrac{1}{t^2}}|y_1-y_3|  = \sqrt{\left( {1 + \dfrac{1}{{t}^{2}}}\right) \left\lbrack \dfrac{16}{t^2} + 16n\right\rbrack} = \sqrt{16\left( {1 + \dfrac{1}{{t}^{2}}}\right)\left[\dfrac{y_1^2}{4}+\dfrac{y_1}{t}+\dfrac{1}{t^2}\right]}$
                 
-                $= \sqrt{\left( {1 + \dfrac{1}{{t}^{2}}}\right)  \cdot  \dfrac{{16} + {16}{t}^{2}{x}_{1} + {16t}{y}_{1}}{{t}^{2}}} = \sqrt{\left( {1 + \dfrac{1}{{t}^{2}}}\right)  \cdot  \dfrac{{16} + 4{t}^{2}{y}_{1}^{2} + {16t}{y}_{1}}{{t}^{2}}}$
-                
-                $= \dfrac{2\sqrt{{t}^{2} + 1}}{{t}^{2}} \cdot  \left| {t{y}_{1} + 2}\right| = \dfrac{2\sqrt{{t}^{2} + 1}}{{t}^{2}} \cdot  \left( {t{y}_{1} + 2}\right) .$
-                
-                同理可得 $\left| {BD}\right|  = \dfrac{2\sqrt{{t}^{2} + 1}}{{t}^{2}} \cdot  \left( {t{y}_{2} + 2}\right)$ ,
+                $= \dfrac{2\sqrt{{t}^{2} + 1}}{{t}^{2}} \cdot  \left| {t{y}_{1} + 2}\right| = \dfrac{2\sqrt{{t}^{2} + 1}}{{t}^{2}} \cdot  \left( {t{y}_{1} + 2}\right).$ 同理可得 $\left| {BD}\right|  = \dfrac{2\sqrt{{t}^{2} + 1}}{{t}^{2}} \cdot  \left( {t{y}_{2} + 2}\right)$
                 
                 所以 $\left| {AC}\right|  + \left| {BD}\right|  = \dfrac{2\sqrt{{t}^{2} + 1}}{{t}^{2}} \cdot  \left\lbrack  {t\left( {{y}_{1} + {y}_{2}}\right)  + 4}\right\rbrack   = \dfrac{8\sqrt{{t}^{2} + 1}}{{t}^{2}}\left( {{t}^{2} + 1}\right)  = 8\sqrt{\dfrac{{\left( {t}^{2} + 1\right) }^{3}}{{t}^{4}}}$ ,
                 
