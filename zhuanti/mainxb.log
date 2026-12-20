@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  19 DEC 2026 12:07
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  20 DEC 2026 08:01
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1722,7 +1722,7 @@ LaTeX Info: Redefining \GenericWarning on input line 433.
 LaTeX Info: Redefining \GenericError on input line 601.
 ))
 Package translations Info: No language package found. I am going to use `english' as default language. on input line 18.
- (./mainxb.aux (./bodyxb/tuoyuanjiedati.aux))
+ (./mainxb.aux (./bodyxb/tuoyuanjiedati.aux) (./bodyxb/13_tuoyuan.aux))
 \openout1 = `mainxb.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 18.
@@ -1875,10 +1875,10 @@ Package rerunfilecheck Info: File `mainxb.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 49546 strings out of 468168
- 1162920 string characters out of 5432816
- 1751487 words of memory out of 5000000
- 77274 multiletter control sequences out of 15000+600000
+ 49553 strings out of 468168
+ 1163082 string characters out of 5432816
+ 1751839 words of memory out of 5000000
+ 77278 multiletter control sequences out of 15000+600000
  656622 words of font info for 114 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  107i,16n,128p,889b,1327s stack positions out of 10000i,1000n,20000p,200000b,200000s
