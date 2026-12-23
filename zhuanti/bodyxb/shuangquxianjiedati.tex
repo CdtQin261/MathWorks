@@ -1,0 +1,531 @@
+\begin{enumerate}
+    \item 已知双曲线 $\Gamma  : {x}^{2} - \dfrac{{y}^{2}}{{b}^{2}} = 1\left( {b > 0}\right)$ ,左、右顶点分别为 ${A}_{1},{A}_{2}$ ,过点 $M\left( {-2,0}\right)$ 的直线交双曲线 $\Gamma$ 于 $P,Q$ 两点.
+    \begin{enumerate}
+        \item 若 $\Gamma$ 的离心率为 2 ,求 $b$
+        \item 若 $b = \dfrac{2\sqrt{6}}{3}$ , ${\Delta M}{A}_{2}P$ 为等腰三角形,且点 $P$ 在第一象限,求点 $P$ 的坐标
+        \item 连接 ${QO}$ ( $O$ 为坐标原点)并延长交 $\Gamma$ 于点 $R$ ,若 $\vv{{A}_{1}R} \cdot  \vv{{A}_{2}P} = 1$ ,求 $b$ 的最大值
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 由双曲线的方程知 $a = 1,c = \sqrt{1 + {b}^{2}}$，因为离心率为2,所以 $\dfrac{c}{a} = \dfrac{\sqrt{1 + {b}^{2}}}{1} = 2$ ,得 $b = \sqrt{3}$ .
+            \item 当 $b = \dfrac{2\sqrt{6}}{3}$ 时,双曲线 $\Gamma  : {x}^{2} - \dfrac{3{y}^{2}}{8} = 1$ ,且 ${A}_{2}\left( {1,0}\right)$ .
+            因为点 $P$ 在第一象限,所以 $\angle P{A}_{2}M$ 为钝角.
+            又 ${\triangle M}{A}_{2}P$ 为等腰三角形,所以 $\left| {{A}_{2}P}\right|  = \left| {{A}_{2}M}\right|  = 3$ .
+            设点 $P\left( {{x}_{0},{y}_{0}}\right)$ ,且 ${x}_{0} > 0,{y}_{0} > 0$ ,则 $\left\{  \begin{matrix} \sqrt{{\left( {x}_{0} - 1\right) }^{2} + {y}_{0}^{2}} = 3, \\  {x}_{0}^{2} - \dfrac{3{y}_{0}^{2}}{8} = 1, \end{matrix}\right.$
+            得 $\left\{  \begin{matrix} {x}_{0} = 2 \\  {y}_{0} = 2\sqrt{2} \end{matrix}\right.$ ,所以 $P\left( {2,2\sqrt{2}}\right)$ .
+            
+            \item 由双曲线的方程知 ${A}_{1}\left( {-1,0}\right) ,{A}_{2}\left( {1,0}\right)$ ,且由题意知 $Q,R$ 关于原点对称.
+            
+            设 $P\left( {{x}_{1},{y}_{1}}\right) ,Q\left( {{x}_{2},{y}_{2}}\right)$ ,则 $R\left( {-{x}_{2}, - {y}_{2}}\right)$. 易知直线 ${PQ}$ 与 $y$ 轴垂直时不符合题意，故可设直线 ${PQ}$ 的方程为 $x = {my} - 2$ .
+
+            $\vv{{A}_{1}R} = \left( {-{x}_{2} + 1, - {y}_{2}}\right) ,\vv{{A}_{2}P} = \left( {{x}_{1} - 1,{y}_{1}}\right) .$
+            由 $\vv{{A}_{1}R} \cdot  \vv{{A}_{2}P} = 1$ ,得 $\left( {-{x}_{2} + 1}\right) \left( {{x}_{1} - 1}\right)  - {y}_{1}{y}_{2} = 1$ ,
+            所以 $\left( {{x}_{2} - 1}\right) \left( {{x}_{1} - 1}\right)  + {y}_{1}{y}_{2} =  - 1$ ,即 $\left( {m{y}_{2} - 3}\right) \left( {m{y}_{1} - 3}\right)  + {y}_{1}{y}_{2} =  - 1$，整理得 $\left(m^2 + 1\right) {y}_{1}{y}_{2} - {3m}\left( {{y}_{1} + {y}_{2}}\right)  + {10} = 0$
+
+            联立直线与双曲线的方程得 $\left\{  \begin{array}{l} x = {my} - 2, \\  {x}^{2} - \dfrac{{y}^{2}}{{b}^{2}} = 1, \end{array}\right.$
+            消去 $x$ ,得 $\left( {{b}^{2}{m}^{2} - 1}\right) {y}^{2} - 4{b}^{2}{my} + 3{b}^{2} = 0$ ,
+            且 ${b}^{2}{m}^{2} - 1 \neq  0$ ,即 ${m}^{2} \neq  \dfrac{1}{{b}^{2}}$ ,根据韦达定理有$\left\{\begin{array}{l}
+                 {y}_{1} + {y}_{2} = \dfrac{4{b}^{2}m}{{b}^{2}{m}^{2} - 1}  \\
+                 {y}_{1}{y}_{2} = \dfrac{3{b}^{2}}{{b}^{2}{m}^{2} - 1} 
+            \end{array}\right.$ .
+            
+            代入方程$\left(m^2 + 1\right) {y}_{1}{y}_{2} - {3m}\left( {{y}_{1} + {y}_{2}}\right)  + {10} = 0$，得$\left( {{m}^{2} + 1}\right)  \cdot  \dfrac{3{b}^{2}}{{b}^{2}{m}^{2} - 1} - {3m} \cdot  \dfrac{4{b}^{2}m}{{b}^{2}{m}^{2} - 1} + {10} = 0$ ,
+            整理得 ${b}^{2}m^2 + 3{b}^{2} - {10} = 0$ ,所以 ${b}^{2} = \dfrac{10}{{m}^{2} + 3} \leq \dfrac{10}{3}$，取最大值时$b = \dfrac{\sqrt{30}}{3}, m = 0$，满足要求，故 $b$ 的最大值为 $\dfrac{\sqrt{30}}{3}$ .
+        \end{enumerate}
+    \end{jieda}
+
+    \item 已知双曲线 $\Gamma  : \dfrac{{x}^{2}}{2} - \dfrac{{y}^{2}}{2} = 1$ ,过点 $M\left( {m,0}\right)$ 作不垂直于 $x$ 轴的直线 $l$ 交双曲线 $\Gamma$ 于 $A$ 、 $B$ 两点.
+    \begin{enumerate}
+        \item 求双曲线离心率
+        \item 若点 $A\left( {\sqrt{3},1}\right)$ ,点 $B$ 在双曲线的右支上,且 $B$ 是 ${AM}$ 的中点,求直线 $l$ 的斜率
+        \item 若 $m > 0,{F}_{1},{F}_{2}$ 分别是双曲线 $\Gamma$ 的左右焦点, ${A}^{\prime }$ 是 $A$ 关于 $y$ 轴的对称点,若存在直线 $l$使得 $\vv{{F}_{1}{A}^{\prime }} \cdot  \vv{{F}_{2}B} = 0$ ,求 $m$ 的取值范围.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $c = 2, a = \sqrt{2}, e = \dfrac{c}{a} = \sqrt{2}$
+            \item $B\left(\dfrac{\sqrt{3}+m}{2}, \dfrac{1}{2}\right)$在双曲线上，$\left(\dfrac{\sqrt{3}+m}{2}\right)^2 - \dfrac{1}{4} = 2$，故$(\sqrt{3}+m)^2 =9$又因为$B$在右支上，所以$\dfrac{\sqrt{3}+m}{2} > 0$，因此$m = 3-\sqrt{3}$，即$B\left(\dfrac{3}{2}, \dfrac{1}{2}\right)$，因此$k_l = \dfrac{1-\dfrac{1}{2}}{\sqrt{3}-\dfrac{3}{2}} = \dfrac{1}{2\sqrt{3}-3} = \dfrac{2\sqrt{3}+3}{3}$
+            \item $F_1(-2, 0)$，$F_2(2, 0)$
+            
+            当$l$为$y = 0$时不满足要求，故设直线$l:  x = ty + m$，设$A(x_1, y_1), B(x_2, y_2)$，因此$A'(-x_1, y_1)$
+
+            $\vv{F_1A'} = (2-x_1, y_1)$，$\vv{F_2A} = (x_2-2, y_2)$，$\vv{F_1A'} \cdot \vv{F_2A} =(2-x_1)(x_2-2)+y_1y_2 = 0$，即$(2-m-ty_1)(ty_2+m-2)+y_1y_2 = 0$，即$(1-t^2)y_1y_2+(2-m)t(y_1+y_2)-(m-2)^2 = 0$
+
+            联立直线与双曲线$\left\{\begin{array}{l}
+                 x = ty+m  \\
+                 x^2-y^2 = 2
+            \end{array}\right.$，消去$x$得$(ty+m)^2-y^2 = 2$，即$(t^2-1)y^2+2tmy+(m^2-2) = 0$，$t \neq \pm 1$，$\Delta = 4t^2m^2 - 4(m^2-2)(t^2-1) = 4m^2+8t^2-8 > 0$
+
+            根据韦达定理有$\left\{\begin{array}{l}
+                 y_1+y_2 = \dfrac{2tm}{1-t^2} \\
+                 y_1y_2 = \dfrac{2-m^2}{1-t^2}
+            \end{array}\right.$，代入$(1-t^2)y_1y_2+(2-m)t(y_1+y_2) -(m-2)^2 = 0$得$(1-t^2)\cdot\dfrac{2-m^2}{1-t^2}+(2-m)t\cdot\dfrac{2tm}{1-t^2}-(m-2)^2 = 0$，即$\dfrac{t^2-m^2+2m-1}{1-t^2} = 0$，故$t^2 = (m-1)^2$
+
+            代入$4m^2+8t^2-8 > 0$可得$m^2+2(m-1)^2-2>0$，解得$m < 0$或$m > \dfrac{4}{3}$，又因为$m > 0, t^2 \neq 1$，所以$m \in \left(\dfrac{4}{3}, 2\right) \cup (2, +\infty)$
+        \end{enumerate}
+    \end{jieda}
+
+
+    \item 已知过点 $P\left( 3,\sqrt{2}\right)$ 的双曲线 $C$ 的渐近线方程为 $x \pm \sqrt{3}y = 0$ . 如图所示，过双曲线 $C$ 的右焦点 $F$ 作与坐标轴都不垂直的直线 $l$ 交 $C$ 的右支于 $A,B$ 两点.
+
+    \begin{center}
+    \includegraphics[width=0.4\textwidth]{bodyxb/src/0_146_460_468_296_0.jpg}
+    \end{center} 
+    \begin{enumerate}
+        \item 求双曲线 $C$ 的标准方程
+        \item 已知点 $Q\left( \dfrac{3}{2},0\right)$ ，求证: $\angle AQF = \angle BQF$
+        \item 若以 $AB$ 为直径的圆被直线 $x = \dfrac{3}{2}$ 截得的劣弧为 $\overset{\frown}{MN}$ ，则 $\overset{\frown}{MN}$ 所对圆心角的大小是否为定值？若是，求出该定值；若不是，请说明理由.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $\dfrac{x^2}{3}-y^2=1$
+            \item 设$AB: x = my+2$，和双曲线联立得$(my+2)^2-3y^2 = 3$，即$(m^2-3)y^2+4my+1=0$，$\Delta > 0$，根据韦达定理有$\left\{\begin{array}{l}
+                y_A+y_B = \dfrac{-4m}{m^2-3} \\
+                y_Ay_B = \dfrac{1}{m^2-3}                
+            \end{array}\right.$
+            
+            $\angle AQF = \angle BQF \Longleftrightarrow k_{AQ} = -k_{BQ}$，故$\dfrac{y_A}{x_A - \dfrac{3}{2}} + \dfrac{y_B}{x_B - \dfrac{3}{2}} = \dfrac{y_A}{my_A + \dfrac{1}{2}} + \dfrac{y_B}{my_B + \dfrac{1}{2}} = 0$，即$2my_Ay_B + \dfrac{1}{2}(y_A+y_B) = 0$，代入韦达可知恒成立.
+            \item $|FA| = \sqrt{(x_A-2)^2+y^2} = \dfrac{2\sqrt{3}}{3}x_A-\sqrt{3}$，同理$|FB| = \dfrac{2\sqrt{3}}{3}x_B-\sqrt{3}$，故$r = \dfrac{|AB|}{2} = \dfrac{\sqrt{3}}{3}(x_A+x_B)-\sqrt{3}$
+            
+            圆心到$x = \dfrac{3}{2}$的距离$d = \dfrac{1}{2}(x_A+x_B)-\dfrac{3}{2}$
+            
+            设$\overset{\frown}{MN}$ 所对圆心角为$\theta$，故$cos\dfrac{\theta}{2} = \dfrac{d}{r} = \dfrac{\sqrt{3}}{2}$，即$\theta = \dfrac{\pi}{3}$
+        \end{enumerate}
+    \end{jieda}
+
+    \item 定义 $\Gamma  : {x}^{2} - {y}^{2} = 1,{F}_{1}\text{、}{F}_{2}$ 为 $\Gamma$ 的左右焦点 
+    \begin{enumerate}
+        \item 求点$(2,0)$到 $\Gamma$ 渐近线的距离
+        \item ${P}$ 为 $\Gamma$ 上一点, $\vv{P{F}_{1}} \cdot  \vv{P{F}_{2}} = 1$ ,求 $\bigtriangleup P{F}_{1}{F}_{2}$ 的面积
+        \item 设 $\Omega  : {x}^{2} - {y}^{2} = 1$ ,其中 $\left\{  \begin{array}{l} x < 0 \\  y \leq   - 1 \end{array}\right.$ 或 $\left\{  \begin{array}{l} x > 0 \\  y \geq   - 1 \end{array}\right.$ ,过点 ${F}_{2}$ 的直线 $l$ 交 $\Omega$ 于 $P\text{、}Q$ 两点(分别位于一、四象限),过点 ${F}_{2}$ 直线 $m$ 交$\Omega$ 于 $M\text{、}N$ 两点 (分别位于三、四象限),是否存在正数 $\lambda$ ,对于任意的 $l$ ,都存在唯一的 $m$ ,使 $\left| {MN}\right|  = \lambda \left| {PQ}\right|$ 成立,若存在,求出所有的 $\lambda$ ,若不存在,请说明理由.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 渐近线为$y = \pm x$，$(2, 0)$到渐近线的距离为$d = \sqrt{2}$
+            \item $F_1(-\sqrt{2}, 0), F_2(\sqrt{2}, 0)$
+            \begin{dingautolist}{172}
+                \item 设$P(x_0, y_0)$，$\vv{PF_1} \cdot \vv{PF_2} = |\vv{OP}|^2 - 2 = 1$，故$\left\{\begin{array}{l}
+                     x_0^2 + y_0^2 = 3 \\
+                     x_0^2 - y_0^2 = 1
+                \end{array}\right.$，故$y_0 = \pm 1$
+                \item 设$P\left(\dfrac{1}{cos\theta}, tan\theta\right), \theta \in \left[0, 2\pi\right)$且$\theta \neq \dfrac{\pi}{2}, \dfrac{3\pi}{2}$，则$\vv{PF_1} = \left(-\sqrt{2} - \dfrac{1}{cos\theta}, -tan\theta\right)$，$\vv{PF_2} = \left(\sqrt{2} - \dfrac{1}{cos\theta}, -tan\theta\right)$，$1 = \vv{PF_1} \cdot \vv{PF_2} = \dfrac{1}{cos^2\theta} - 2 + tan^2\theta$，即$3cos^2\theta = 1 + sin^2\theta$，即$cos^2\theta = \dfrac{1}{2}$，故$y_P = \pm 1$
+            \end{dingautolist}
+            故$S_{\triangle{PF_1F_2}} = \sqrt{2}$
+            
+            \item 由题可知$x_M < 0 < x_N$，$x_Q < \sqrt{2} < x_P$，$k_l \in (1, +\infty)$，或$k_l$不存在，$k_m \in \left[\dfrac{\sqrt{2}}{4}, 1\right)$
+            
+            $|F_2M| = \sqrt{(x_M-\sqrt{2})^2+y_M^2} = -\sqrt{2}x_M+1$，同理$|F_2N| = \sqrt{2}x_N - 1$，故$|MN| = 2-\sqrt{2}(x_M+x_N)$
+
+            $|F_2P| = \sqrt{2}x_P - 1$，$|F_2Q| = \sqrt{2}x_Q - 1$，故$|PQ| = \sqrt{2}(x_P + x_Q) - 2$
+
+            设直线$PQ: y = k_l(x-\sqrt{2})$，与双曲线联立得$(1-k_l^2)x^2+2\sqrt{2}k_l^2x-(2k_l^2+1)=0$
+
+            $\Delta>0$, $x_P+x_Q=-\dfrac{2\sqrt{2}k_l^2}{1-k_l^2}$，故$|PQ|= \dfrac{-4k_l^2}{1-k_l^2}-2 \in (2,+\infty)$, 当$k_l$不存在时，$|PQ|=2$，故$|PQ|\in [2,+\infty)$
+
+            同理可得$|MN|=2+\dfrac{4k_m^2}{1-k_m^2}$，故$|MN|$随$k_m$增大严增，$|MN|\in \left[\dfrac{18}{7},+\infty\right)$
+
+            因此当$\lambda \geq \dfrac{9}{7}$满足要求.
+        \end{enumerate}
+    \end{jieda}
+
+    \item 已知 $F\left( {2,0}\right)$ 为双曲线 $C : \dfrac{{x}^{2}}{{a}^{2}} - \dfrac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)$ 的右焦点,且点 $F$ 到双曲线 $C$ 的一条渐近线的距离为 $\sqrt{3}$ .
+    \begin{enumerate}
+        \item 求双曲线 $C$ 的方程
+        \item 设过点 $F$ 的直线 $l$ 与双曲线 $C$ 相交于点 $P$ 、 $Q$ ,线段 ${PQ}$ 的垂直平分线与 $x$ 轴交于点 $M$ ,若 $\left| {MF}\right|  = 6$ ,求直线 $l$ 的方程.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 因为 ${bx} - {ay} = 0$ 是双曲线 $C$ 的一条渐近线方程,则 $\dfrac{\left| 2b\right| }{\sqrt{{a}^{2} + {b}^{2}}} = \sqrt{3}$ ,所以 $b = \sqrt{3}$ , 又因为 $c = 2$ ,所以 ${a}^{2} = {c}^{2} - {b}^{2} = 1$ ,即 $a = 1$ .
+            
+            所以双曲线 $C$ 的方程为 ${x}^{2} - \dfrac{{y}^{2}}{3} = 1$ .
+            \item 
+            设$P\left( {{x}_{1},{y}_{1}}\right)$ 、 $Q\left( {{x}_{2},{y}_{2}}\right)$，其中点为$N(x_0, y_0)$则$\left\{\begin{array}{l}
+                x_1^{2} - \dfrac{y_1^{2}}{3} = 1 \\
+                x_2^{2} - \dfrac{y_2^{2}}{3} = 1
+            \end{array}\right.$
+            两式做差可得$(x_1+x_2)(x_1-x_2) - \dfrac{(y_1+y_2)(y_1-y_2)}{3} = 0$，易知$k_{PQ}$存在，故$k_{PQ} = \dfrac{y_1-y_2}{x_1-x_2} = \dfrac{3(x_1+x_2)}{y_1+y_2} = \dfrac{3x_0}{y_0}$，故$PQ$为$y = \dfrac{3x_0}{y_0}(x-2)$，代入$N(x_0, y_0)$有$y_0^2= 3x_0^2-6x_0$
+            
+            $PQ$的垂直平分线为$y = -\dfrac{1}{k_{PQ}}(x-x_0)+y_0 = -\dfrac{y_0}{3x_0}(x-x_0)+y_0 = -\dfrac{y_0}{3x_0}x+\dfrac{4y_0}{3}$
+            \begin{dingautolist}{172}
+                \item $PQ$的垂直平分线过$(8, 0)$，则有$-\dfrac{8y_0}{3x_0}+\dfrac{4y_0}{3} = 0$，故$x_0 = 2$，根据$y_0^2= 3x_0^2-6x_0$可知$y_0 = 0$(舍)
+                \item $PQ$的垂直平分线过$(-4, 0)$，则有$\dfrac{4y_0}{3x_0}+\dfrac{4y_0}{3} = 0$，故$x_0 = -1$，根据$y_0^2= 3x_0^2-6x_0$可知$y_0 = \pm 3$，故直线 $l$ 的方程为 $x + y - 2 = 0$ 或 $x - y - 2 = 0$ .
+            \end{dingautolist}
+        \end{enumerate}
+    \end{jieda}
+
+
+    \item 已知双曲线 $C : \dfrac{{x}^{2}}{{a}^{2}} - \dfrac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)$ 过点 $\left( {2\sqrt{2},1}\right)$ ,渐近线方程为 $y =  \pm  \dfrac{1}{2}x$ ,直线 $l$ 是双曲线 $C$ 右支的一条切线,且与 $C$ 的渐近线交于 $A,B$ 两点.
+    \begin{enumerate}
+        \item 求双曲线 $C$ 的方程
+        \item 设点 $A,B$ 的中点为 $M$ ,求点 $M$ 到 $y$ 轴的距离的最小值.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 题设可知 $\left\{  \begin{array}{l} \dfrac{8}{{a}^{2}} - \dfrac{1}{{b}^{2}} = 1, \\  \dfrac{b}{a} = \dfrac{1}{2}, \end{array}\right.$，解得 $\left\{  \begin{array}{l} a = 2, \\  b = 1, \end{array}\right.$，因此$C : \dfrac{{x}^{2}}{4} - {y}^{2} = 1$ .
+            \item 
+            \begin{dingautolist}{172}
+                \item 当直线 $l$ 的斜率不存在时,则直线 $l : x = 2$，易知点 $M$ 到 $y$ 轴的距离为 ${x}_{M} = 2$
+                \item 当直线 $l$ 的斜率存在时，设 $l : y = {kx} + m\left( {k \neq   \pm  \dfrac{1}{2}}\right) ,A\left( {{x}_{1},{y}_{1}}\right) ,B\left( {{x}_{2},{y}_{2}}\right)$ ,
+                
+                联立 $\left\{  \begin{array}{l} \dfrac{{x}^{2}}{4} - {y}^{2} = 1, \\  y = {kx} + m, \end{array}\right.$ 整理得 $\left( {4{k}^{2} - 1}\right) {x}^{2} + {8kmx} + 4{m}^{2} + 4 = 0$ ,
+                
+                $\Delta  = {64}{k}^{2}{m}^{2} - {16}\left( {4{k}^{2} - 1}\right) \left( {{m}^{2} + 1}\right)  = 0$，整理得 $4{k}^{2} = {m}^{2} + 1$ ,
+                
+                联立 $\left\{  \begin{array}{l} \dfrac{{x}^{2}}{4} - {y}^{2} = 0, \\  y = {kx} + m, \end{array}\right.$ 整理得 $\left( {4{k}^{2} - 1}\right) {x}^{2} + {8kmx} + 4{m}^{2} = 0$ ,
+                
+                则 ${x}_{1} + {x}_{2} =  - \dfrac{8km}{4{k}^{2} - 1} =  - \dfrac{8km}{{m}^{2}} =  - \dfrac{8k}{m}$ ,则 ${x}_{M} = \dfrac{{x}_{1} + {x}_{2}}{2} =  - \dfrac{4k}{m}$
+                
+                则 ${x}_{M}^{2} = \dfrac{{16}{k}^{2}}{{m}^{2}} = 4 + \dfrac{4}{{m}^{2}} > 4$，即 $|{x}_{M}| > 2$（事实上$x_M$为正），此时点 $M$ 到 $y$ 轴的距离大于 2 .
+            \end{dingautolist}
+            综上所述，点 $M$ 到 $y$ 轴的最小距离为 2 .
+        \end{enumerate}
+    \end{jieda}
+
+    \item 已知双曲线 $\Gamma  : {x}^{2} - {y}^{2} = 1$ ,直线 $l$ 过点 $M\left( {m,0}\right) ,m \in  \mathbf{R}$ ,且与 $\Gamma$ 的右支交于 $P\text{、}Q$ 两点，与 $\Gamma$ 的两条渐近线分别交于 $A$ 、 $B$ 两点,其中 $A$ 、 $P$ 在第一象限, $B$ 、 $Q$ 在第四象限.
+    \begin{enumerate}
+        \item 求 $\Gamma$ 的两条渐近线的夹角
+        \item 若 $M$ 为 $\Gamma$ 的右焦点,求 $\bigtriangleup {OAB}$ 的面积的最小值
+        \item 若 $\left| {AP}\right|  = \left| {PQ}\right|  = \left| {QB}\right|$ ,求 $m$ 的取值范围.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{dingautolist}{172}
+            \item         
+            \begin{enumerate}
+                \item 两条渐近线为$y = \pm x$，故夹角为$\dfrac{\pi}{2}$
+                \item 当直线$l$斜率为0时不符合要求，故设直线$l: x = ty+\sqrt{2}$
+                
+                $y_A = \dfrac{\sqrt{2}}{1-t}, y_B = \dfrac{-\sqrt{2}}{1+t}$，故$S = \dfrac{1}{2} \times \sqrt{2} \times \left(\dfrac{\sqrt{2}}{1-t} - \dfrac{-\sqrt{2}}{1+t}\right) = \left(\dfrac{1}{1-t} + \dfrac{1}{1+t}\right) = \dfrac{2}{1-t^2} \geq 2 (t=0)$
+
+                \item 当直线$l$斜率为0时不符合要求，故设直线$l: x = ty+m$，由$l$与 $\Gamma$ 的右支交于 $P\text{、}Q$两点，且$P$在第一象限，$Q$在第四象限，易知$t \in (-1, 1), m > 1$
+                
+                $y_A = \dfrac{m}{1-t}, y_B = \dfrac{-m}{1+t}$，$y_A + y_B = \dfrac{2tm}{1-t^2}$
+                
+                联立两条渐近线和直线$l$：$\left\{\begin{array}{l}
+                    x^2-y^2 = 1 \\
+                    x = ty+m
+                \end{array} \right.$，$(t^2-1)y^2+2tmy+m^2 - 1 = 0$，必有$\Delta > 0$，故$\left\{\begin{array}{l}
+                    y_P + y_Q = \dfrac{-2tm}{t^2-1} \\
+                    y_Py_Q = \dfrac{m^2-1}{t^2-1}
+                \end{array}\right.$
+                
+                因为$y_P + y_Q = y_A + y_B$，所以$|AB|, |PQ|$共中点，因此$\left| {AP}\right|  = \left| {PQ}\right|  = \left| {QB}\right|$即$|AB| = 3|PQ|$，即$|y_A-y_B| = 3|y_P - y_Q|$，即$\left|\dfrac{m}{1-t} + \dfrac{m}{1+t}\right| = 3\dfrac{\sqrt{4t^2m^2 - 4(m^2-1)(t^2-1)}}{1-t^2}$，即$2|m|  = 3\sqrt{4(m^2+t^2-1)}$，即$m^2 = \dfrac{9(1-t^2)}{8} \in \left(0, \dfrac{9}{8}\right]$，又因为$m > 1$，所以$m \in \left(1, \dfrac{3\sqrt{2}}{4}\right]$
+            \end{enumerate}
+            \item 
+            \begin{enumerate}
+                \item 两条渐近线为$y = \pm x$，故夹角为$\dfrac{\pi}{2}$
+                \item 当直线$l$斜率为0时不符合要求，故设直线$l: x = ty+m$，由$l$与 $\Gamma$ 的右支交于 $P\text{、}Q$两点，且$P$在第一象限，$Q$在第四象限，易知$t \in (-1, 1), m > 1$（第三问相同约束）
+                
+                联立两条渐近线和直线$l$：$\left\{\begin{array}{l}
+                    x^2-y^2 = 0 \\
+                    x = ty+m
+                \end{array} \right.$，$(t^2-1)y^2+2tmy+m^2 = 0$，必有$\Delta > 0$，故$\left\{\begin{array}{l}
+                    y_A + y_B = \dfrac{-2tm}{t^2-1} \\
+                    y_Ay_B = \dfrac{m^2}{t^2-1}
+                \end{array}\right.$
+
+                $S_{\triangle OAB} = S_{\triangle MOA} + S_{\triangle MOB} = \dfrac{m}{2} \cdot |y_A - y_B| = \dfrac{|m|}{2} \cdot \dfrac{\sqrt{4t^2m^2 - 4m^2(t^2-1)}}{t^2-1} = \dfrac{m^2}{1-t^2}$
+
+                因为$l$过右焦点，所以$m = \sqrt{2}$，因此$S_{\triangle OAB} = \dfrac{2}{1-t^2} \geq 2$（$t = 0$）
+
+                \item 联立两条渐近线和直线$l$：$\left\{\begin{array}{l}
+                    x^2-y^2 = 1 \\
+                    x = ty+m
+                \end{array} \right.$，$(t^2-1)y^2+2tmy+m^2 - 1 = 0$，必有$\Delta > 0$，故$\left\{\begin{array}{l}
+                    y_P + y_Q = \dfrac{-2tm}{t^2-1} \\
+                    y_Py_Q = \dfrac{m^2-1}{t^2-1}
+                \end{array}\right.$
+                
+                因为$y_P + y_Q = y_A + y_B$，所以$|AB|, |PQ|$共中点，因此$\left| {AP}\right|  = \left| {PQ}\right|  = \left| {QB}\right|$即$|AB| = 3|PQ|$，即$|y_A-y_B| = 3|y_P - y_Q|$，即$\dfrac{\sqrt{4t^2m^2 - 4m^2(t^2-1)}}{1-t^2} = 3\dfrac{\sqrt{4t^2m^2 - 4(m^2-1)(t^2-1)}}{t^2-1}$，即$\sqrt{4m^2}  = 3\sqrt{4(m^2+t^2-1)}$，即$m^2 = \dfrac{9(1-t^2)}{8} \in \left(0, \dfrac{9}{8}\right]$，又因为$m > 1$，所以$m \in \left(1, \dfrac{3\sqrt{2}}{4}\right]$
+            \end{enumerate}
+        \end{dingautolist}
+    \end{jieda}
+
+
+    \item 已知圆 $O : {x}^{2} + {y}^{2} = 1$ ，双曲线 $\Gamma  : {x}^{2} - \dfrac{{y}^{2}}{{b}^{2}} = 1$ ，直线 $l : y = {kx} + b$ ，其中 $k \in  \mathbf{R}$ ， $b > 0$ .
+    \begin{enumerate}
+        \item 当 $b = 2$ 时，求双曲线 $\Gamma$ 的离心率
+        \item 若 $l$ 与圆 $O$ 相切，证明: $l$ 与双曲线 $\Gamma$ 的左右两支各有一个公共点
+        \item 设 $l$ 与 $y$ 轴交于点 $P$ ，与圆 $O$ 交于点 $\mathrm{A}$ 、 $B$ ，与双曲线 $\Gamma$ 的左右两支分别交于点 $C$ 、 $D$ ， 四个点从左至右依次为 $C\text{ 、 }A\text{ 、 }B\text{ 、 }D$ . 当 $k = \dfrac{\sqrt{2}}{2}$ 时，是否存在实数 $b$ ，使得 $\vv{PA} \cdot  \vv{PC} = \vv{PB} \cdot  \vv{PD}$ 成立? 若存在,求出 $b$ 的值; 若不存在,说明理由.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 由题意， ${a}^{2} = 1,{b}^{2} = 4$ ，所以， ${c}^{2} = {a}^{2} + {b}^{2} = 5$ ，因此，双曲线 $\Gamma$ 的离心率 $e = \dfrac{c}{a} = \sqrt{5}$ .
+            \item 由直线 $l$ 与圆 $O$ 相切，得 $\dfrac{\left| b\right| }{\sqrt{{k}^{2} + 1}} = 1$ ，即 ${b}^{2} = {k}^{2} + 1 > 0$ ，联立 $\left\{  \begin{array}{l} {x}^{2} - \dfrac{{y}^{2}}{{b}^{2}} = 1, \\  y = {kx} + b \end{array}\right.$ 得 $\left( {{b}^{2} - {k}^{2}}\right) {x}^{2} - {2kbx} - 2{b}^{2} = 0$ .即 ${x}^{2} - {2kbx} - 2{b}^{2} = 0$ .
+            
+            该一元二次方程的判别式 $\Delta  = 4{k}^{2}{b}^{2} + 8{b}^{2} = 4{b}^{2}\left( {{k}^{2} + 2}\right)  > 0$ .因此有两个不相等的实数根，且两根之积为 $- 2{b}^{2} < 0$ ，因此两根一正一负，即 $l$ 与双曲线 $\Gamma$ 的左右两支各有一个公共点.
+            \item 设 $A\left( {{x}_{1},{y}_{1}}\right) ,B\left( {{x}_{2},{y}_{2}}\right) ,C\left( {{x}_{3},{y}_{3}}\right) ,D\left( {{x}_{4},{y}_{4}}\right)$ .
+            
+            联立 $\left\{  \begin{array}{l} {x}^{2} + {y}^{2} = 1 \\  y = {kx} + b \end{array}\right.$ ，得 $\left( {1 + {k}^{2}}\right) {x}^{2} + {2kbx} + {b}^{2} - 1 = 0$ ，得 $\left\{  \begin{array}{l} {x}_{1} + {x}_{2} = \dfrac{-{2kb}}{1 + {k}^{2}} \\  {x}_{1}{x}_{2} = \dfrac{{b}^{2} - 1}{1 + {k}^{2}} \end{array}\right.$ ，
+
+            由 $\Delta  > 0$ 可得 ${b}^{2} - {k}^{2} < 1$ .联立 $\left\{  \begin{array}{l} {x}^{2} - \dfrac{{y}^{2}}{{b}^{2}} = 1, \\  y = {kx} + b \end{array}\right.$ 得 $\left( {{b}^{2} - {k}^{2}}\right) {x}^{2} - {2kbx} - 2{b}^{2} = 0$ ，得 $\left\{  \begin{array}{l} {x}_{3} + {x}_{4} = \dfrac{2kb}{{b}^{2} - {k}^{2}}, \\  {x}_{3}{x}_{4} = \dfrac{-2{b}^{2}}{{b}^{2} - {k}^{2}}. \end{array}\right.$
+
+            ${\Delta }_{2} > 0$ 且分别交于左右两支可得 $\left\{  \begin{array}{l} 2{b}^{2} - {k}^{2} > 0 \\  {b}^{2} - {k}^{2} > 0 \end{array}\right.$ .
+
+            又 $\vv{PA} \cdot  \vv{PC} = \vv{PB} \cdot  \vv{PD}$ ，又 $C$ ，A，B，D 四个点在同一直线上，
+            
+            $\therefore \left| \vv{PA}\right|  \cdot  \left| \vv{PC}\right|  = \left| \vv{PB}\right|  \cdot  \left| \vv{PD}\right|  \Rightarrow  \dfrac{\left| PA\right| }{\left| PB\right| } = \dfrac{\left| PD\right| }{\left| PC\right| } \Rightarrow  \dfrac{\left| {x}_{1}\right| }{\left| {x}_{2}\right| } = \dfrac{\left| {x}_{4}\right| }{\left| {x}_{3}\right| }$ .
+            
+            $\therefore \dfrac{{x}_{1}}{{x}_{2}} = \dfrac{{x}_{4}}{{x}_{3}}$ ，还可得 $\dfrac{{x}_{2}}{{x}_{1}} = \dfrac{{x}_{3}}{{x}_{4}}$ ，
+            
+            $\therefore \dfrac{{x}_{1}}{{x}_{2}} + \dfrac{{x}_{2}}{{x}_{1}} = \dfrac{{x}_{4}}{{x}_{3}} + \dfrac{{x}_{3}}{{x}_{4}},\dfrac{{x}_{1}^{2} + {x}_{2}^{2}}{{x}_{1}{x}_{2}} = \dfrac{{x}_{3}^{2} + {x}_{4}^{2}}{{x}_{3}{x}_{4}},\dfrac{{\left( {x}_{1} + {x}_{2}\right) }^{2}}{{x}_{1}{x}_{2}} = \dfrac{{\left( {x}_{3} + {x}_{4}\right) }^{2}}{{x}_{3}{x}_{4}}$ .
+            
+            即 $\dfrac{{\left( \dfrac{-{2kb}}{1 + {k}^{2}}\right) }^{2}}{\dfrac{{b}^{2} - 1}{1 + {k}^{2}}} = \dfrac{{\left( \dfrac{2kb}{{b}^{2} - {k}^{2}}\right) }^{2}}{\dfrac{-2{b}^{2}}{{b}^{2} - {k}^{2}}}$ . 化简后可得: $\dfrac{2{b}^{2}}{{k}^{2} + 1} = \dfrac{{b}^{2} - 1}{{k}^{2} - {b}^{2}}$ .
+            
+            $k = \dfrac{\sqrt{2}}{2}$ 代入后化简可得: $4{b}^{4} + {b}^{2} - 3 = 0$ ,解得 $b =  \pm  \dfrac{\sqrt{3}}{2}$ ,由 $b > 0$ ,得 $b = \dfrac{\sqrt{3}}{2}$ .
+            
+            经检验，此时 $l$ 与 $\Gamma$ 两支分别有交点.
+            
+            $\therefore b = \dfrac{\sqrt{3}}{2}$ 为唯一满足条件的实数 $b$ .
+            
+            \begin{center}
+            \includegraphics[width=0.3\textwidth]{bodyxb/src/1_238_1408_379_351_0.jpg}
+            \end{center}
+        \end{enumerate}
+    \end{jieda}
+        
+
+    \item 已知双曲线 $C : \dfrac{{x}^{2}}{{a}^{2}} - \dfrac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)$ 的离心率为 $\dfrac{\sqrt{6}}{2}$ ,右顶点为 $E\left( {\sqrt{2},0}\right) .A,B$ 为双曲线 $C$ 右支上两点,且点 $A$ 在第一象限,以 ${AB}$ 为直径的圆经过点 $E$.
+    \begin{center}
+    \includegraphics[width=0.2\textwidth]{bodyxb/src/0_1147_1875_368_354_0.jpg}
+    \end{center}
+    \begin{enumerate}
+        \item 求 $C$ 的方程
+        \item 证明:直线 ${AB}$ 恒过定点
+        \item 若直线 ${AB}$ 与 $x,y$ 轴分别交于点 $M,P$ ,且 $M$ 为 ${PA}$ 中点,求 $\dfrac{{S}_{\bigtriangleup {PBE}}}{{S}_{\bigtriangleup {MBE}}}$ 的值
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $\dfrac{x^2}{2} - y^2 = 1$
+            \item 设 $A\left( {{x}_{1},{y}_{1}}\right) ,B\left( {{x}_{2},{y}_{2}}\right)$ ,可设直线 ${AB} : x = {my} + t$ . 联立 $\left\{  \begin{array}{l} x = {my} + t \\  \dfrac{{x}^{2}}{2} - {y}^{2} = 1 \end{array}\right.$ ,得 $\left( {{m}^{2} - 2}\right) {y}^{2} + {2mty} + {t}^{2} -2 = 0$ ,则 $\left\{  \begin{matrix} {m}^{2} - 2 \neq  0 \\  \Delta  =  - 8\left( {{m}^{2} + {t}^{2} - 2}\right)  > 0 \end{matrix}\right.$ ,即 $\left\{ \begin{matrix} {m}^{2} \neq  2 \\  {m}^{2} + {t}^{2} < 2 \end{matrix}\right.$
+            
+            根据韦达定理有$\left\{\begin{array}{l}
+                {y}_{1} + {y}_{2} =  - \dfrac{2mt}{{m}^{2} - 2} \\
+                {y}_{1}{y}_{2} = \dfrac{{t}^{2} - 2}{{m}^{2} - 2}
+            \end{array}\right.$.
+            
+            $\vv{AE} \cdot  \vv{BE} = 0$，即$\left( {{m}^{2} + 1}\right) {y}_{1}{y}_{2} + m\left( {t - \sqrt{2}}\right) \left( {{y}_{1} + {y}_{2}}\right)  + {\left( t - \sqrt{2}\right) }^{2} = 0$
+
+            代入得$\dfrac{\left( {{m}^{2} + 1}\right) \left( {{t}^{2} - 2}\right) }{{m}^{2} - 2} - \dfrac{m\left( {t - \sqrt{2}}\right)  \cdot  {2mt}}{{m}^{2} - 2} + {\left( t - \sqrt{2}\right) }^{2} = 0$，即$\left( {t - \sqrt{2}}\right) \left( {3\sqrt{2} - t}\right)  = 0$
+            
+            当 $t = \sqrt{2}$ 时,直线 ${AB} : x = {my} + \sqrt{2}$ 经过点 $E$ ,不符条件,舍去.
+            
+            故直线 ${AB} : x = {my} + 3\sqrt{2}$ 必过定点 $M\left( {3\sqrt{2},0}\right)$ .
+            
+            \item $P\left( {0, - \dfrac{3\sqrt{2}}{m}}\right) ,M\left( {3\sqrt{2},0}\right) ,M$ 为 ${PA}$ 中点, $\therefore A\left( {6\sqrt{2},\dfrac{3\sqrt{2}}{m}}\right)$ ,代入双曲线得 ${m}^{2} = \dfrac{18}{35}$.
+            
+            由 ${y}_{1}{y}_{2} = \dfrac{3\sqrt{2}}{m}{y}_{2} = \dfrac{16}{{m}^{2} - 2}$ 得 ${y}_{2} = \dfrac{8\sqrt{2}m}{3\left( {{m}^{2} - 2}\right) }$.
+
+            $\dfrac{{S}_{\bigtriangleup {PBE}} + {S}_{\bigtriangleup {MBE}}}{{S}_{\bigtriangleup {MBE}}} = \dfrac{{S}_{\bigtriangleup {PEM}}}{{S}_{\bigtriangleup {MBE}}} = \dfrac{\left| {y}_{P}\right| }{\left| {y}_{2}\right| } = \dfrac{\left| \dfrac{3\sqrt{2}}{m}\right| }{\left| {y}_{2}\right| } = \left| \dfrac{9\left( {{m}^{2} - 2}\right) }{8{m}^{2}}\right|  = \dfrac{13}{4},\therefore \dfrac{{S}_{\bigtriangleup {BEP}}}{{S}_{\bigtriangleup {BEM}}} = \dfrac{9}{4}$
+        \end{enumerate}
+    \end{jieda}
+
+    \item 已知双曲线 $C : \dfrac{{x}^{2}}{{a}^{2}} - \dfrac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)$ 的左、右顶点分别为 $P,Q$ ,右焦点 $F$ 到渐近线的距离为 1,且离心率为 $\dfrac{2\sqrt{3}}{3}$.
+    \begin{enumerate}
+        \item 求双曲线 $C$ 的标准方程
+        \item 过点 $F$ 的直线 $l$ (直线 $l$ 的斜率不为 0 $)$ 与双曲线 $C$ 交于 $A$ ， $B$ 两点，若 $M$ ， $N$ 分别为直线 ${AP},{BQ}$ 与 $y$ 轴的交点,记 $\bigtriangleup {OPM},\bigtriangleup {OQN}$ 的面积分别记为 ${S}_{\bigtriangleup {OPM}}$ , ${S}_{\bigtriangleup {QQN}}$ ,求 $\dfrac{{S}_{\bigtriangleup {OPM}}}{{S}_{\bigtriangleup {OQN}}}$ 的值.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $\dfrac{x^2}{3} - y^2 = 1$
+            \item $\dfrac{S_{\bigtriangleup {OPM}}}{S_{\bigtriangleup {OQN}}} = \dfrac{|OP| \cdot |OM|}{|OQ| \cdot |ON|} = \left|\dfrac{y_M}{y_N}\right|$
+            \begin{center}
+                \includegraphics[width=0.3\textwidth]{bodyxb/src/0_1186_533_385_309_0.jpg}
+            \end{center}
+            $F\left( {2,0}\right)$ ,设直线 $l : x = {my} + 2,A\left( {{x}_{1},{y}_{1}}\right) ,B\left( {{x}_{2},{y}_{2}}\right)$
+            联立 $\left\{  \begin{array}{l} \dfrac{{x}^{2}}{3} - {y}^{2} = 1 \\  x = {my} + 2 \end{array}\right.$ ,得 $\left( {{m}^{2} - 3}\right) {y}^{2} + {4my} + 1 = 0,{m}^{2} - 3 \neq  0$,
+            $\left\{\begin{array}{l}
+                {y}_{1} + {y}_{2} = \dfrac{-{4m}}{{m}^{2} - 3} \\
+                {y}_{1}{y}_{2} = \dfrac{1}{{m}^{2} - 3}
+            \end{array}\right. $
+
+            直线 ${AP}$ 的方程为 $y = \dfrac{{y}_{1}}{{x}_{1} + \sqrt{3}}\left( {x + \sqrt{3}}\right)$ ,当 $x = 0$ 时, $y = \dfrac{\sqrt{3}{y}_{1}}{{x}_{1} + \sqrt{3}} = \dfrac{\sqrt{3}{y}_{1}}{m{y}_1 + 2 + \sqrt{3}}$
+
+            直线 ${BQ}$ 的方程为 $y = \dfrac{{y}_{2}}{{x}_{2} - \sqrt{3}}\left( {x - \sqrt{3}}\right)$ ,当 $x = 0$ 时, $y = \dfrac{-\sqrt{3}{y}_{2}}{{x}_{2} - \sqrt{3}} = \dfrac{\sqrt{3}{y}_2}{m{y}_2 + 2 + \sqrt{3}}$
+
+            即 $M\left(0, \dfrac{\sqrt{3}{y}_{1}}{m{y}_1 + 2 + \sqrt{3}}\right) ,N\left(0, \dfrac{\sqrt{3}{y}_2}{m{y}_2 + 2 + \sqrt{3}}\right)$
+
+            $\dfrac{{S}_{\bigtriangleup {OPM}}}{{S}_{\bigtriangleup {OQN}}} = \left| \dfrac{{y}_{M}}{{y}_{N}}\right| = \left| \dfrac{{y}_{l}\left( {m{y}_{2} + 2 - \sqrt{3}}\right) }{{y}_{2}\left( {m{y}_1 + 2 + \sqrt{3}}\right) }\right| = \left| \dfrac{m{y}_{1}{y}_{2} + \left( {2 - \sqrt{3}}\right) {y}_{1}}{m{y}_{1}{y}_{2} + \left( {2 + \sqrt{3}}\right) {y}_{2}}\right|$
+            
+            因为$m{y}_{1}{y}_{2} = -\dfrac{1}{4}(y_1+y_2)$，所以$\dfrac{{S}_{\bigtriangleup {OPM}}}{{S}_{\bigtriangleup {OQN}}} = \left| \dfrac{-\dfrac{1}{4}(y_1+y_2) + \left( {2 - \sqrt{3}}\right) {y}_{1}}{-\dfrac{1}{4}(y_1+y_2) + \left( {2 + \sqrt{3}}\right) {y}_{2}}\right| = \left|\dfrac{\left(\dfrac{7}{4}-\sqrt{3}\right)y_1-\dfrac{1}{4}y_2}{-\dfrac{1}{4}y_1+\left(\dfrac{7}{4}+\sqrt{3}\right)y_2}\right|= 7 - 4\sqrt{3}$.
+        \end{enumerate}
+    \end{jieda}
+
+
+    \item 已知双曲线 $\dfrac{{x}^{2}}{{a}^{2}} - \dfrac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)$ 的渐近线上一点与右焦点 $F\left( {2,0}\right)$ 的最短距离为 $\sqrt{2}$.
+    \begin{enumerate}
+        \item 求双曲线的方程
+        \item $O$ 为坐标原点，直线 $x = {ty} + 2$ 与双曲线的右支交于 $A$ 、 $B$ 两点，与渐近线交于 $C$ 、 $D$ 两点, $A$ 与 $C$ 在 $x$ 轴的上方, $B$ 与 $D$ 在 $x$ 轴的下方
+        \begin{dingautolist}{172}
+            \item 求实数 $t$ 的取值范围.
+            \item 设 ${S}_{1}\text{ 、 }{S}_{2}$ 分别为 $\bigtriangleup {AOC}$ 的面积和 $\bigtriangleup {BOD}$ 的面积,求 ${S}_{1} + {S}_{2}$ 的最大值.
+        \end{dingautolist}
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $\dfrac{x^2}{2} - \dfrac{y^2}{2} = 1$
+            \item \begin{dingautolist}{172}
+                \item $t \in (-1, 1)$
+                \item 设$A(x_1, y_1), B(x_2, y_2), C(x_3, y_3), D(x_4, y_4)$
+                
+                ${S}_{1} + {S}_{2} = S_{OCD} - S_{OAB} = \dfrac{1}{2}\left(|x_3y_4-x_4y_3|-|x_1y_2-x_2y_1|\right) = |y_3-y_4|-|y_1-y_2|$
+
+                联立直线和双曲线得 $\left( {{t}^{2} - 1}\right) {y}^{2} + {4ty} + 2 = 0$，${t}^{2} - 1 \neq  0$，$\Delta > 0$，则$\left\{\begin{array}{l}
+                    {y}_{1} + {y}_{2} = \dfrac{-{4t}}{{t}^{2} - 1} \\
+                    {y}_{1} \cdot  {y}_{2} = \dfrac{2}{{t}^{2} - 1}
+                \end{array}\right.$.
+            
+                联立直线和渐近线$\left\{  \begin{array}{l} x = {ty} + 2 \\  {x}^{2} - {y}^{2} = 0 \end{array}\right.$，得$\left( {{t}^{2} - 1}\right) {y}^{2} + {4ty} + 4 = 0$，$\Delta > 0$，$\left\{\begin{array}{l}
+                {y}_{3} + {y}_{4} = \dfrac{-{4t}}{{t}^{2} - 1} \\
+                {y}_{3}{y}_{4} = \dfrac{4}{{t}^{2} - 1}
+            \end{array}\right.$
+
+            ${S}_{1} + {S}_{2} = \dfrac{\sqrt{16t^2-16(t^2-1)}}{t^2-1} - \dfrac{\sqrt{16t^2-8(t^2-1)}}{t^2-1} = \dfrac{4 - 2\sqrt{2t^2+2}}{t^2-1}$
+
+            令$m = \sqrt{2t^2+2} \in [\sqrt{2},2)$，则$S_1+S_2 = \dfrac{4-2m}{1-\dfrac{m^2-2}{2}} = \dfrac{4}{2+m} \leq 4-2\sqrt{2}$
+            \end{dingautolist}
+            \begin{center}
+                \includegraphics[width=0.2\textwidth]{bodyxb/src/1_1248_548_340_330_0.jpg}
+            \end{center}
+        \end{enumerate}
+    \end{jieda}
+
+    \item 已知双曲线 $E : \dfrac{{x}^{2}}{3} - {y}^{2} = 1$ 的左、右焦点分别为 ${F}_{1}\text{ 、 }{F}_{2}$ ,过点 ${F}_{1}$ 作斜率为 ${k}_{1}\left( {{k}_{1} \neq  0}\right)$ 的直线 $l$ 交双曲线 $E$ 于 $M,N$ 两点.
+    \begin{enumerate}
+        \item 若 ${k}_{1} = 1$ ，求点 ${F}_{2}$ 到直线 $l$ 的距离
+        \item 若 $\vv{{F}_{2}M} \cdot  \vv{{F}_{2}N} =  - 1$ ，求直线 $l$ 的方程
+        \item 若点 $D\left( {1,0}\right)$ ，直线 ${MD},{ND}$ 分别交双曲线 $E$ 于 $P,Q$ 两点，设直线 ${PQ}$ 的斜率为 ${k}_{2}$ ， 问: 是否存在实数 $\lambda$ ,使得 ${k}_{1} + \lambda {k}_{2} = 0$ ? 若存在,求出 $\lambda$ 的值; 若不存在,说明理由.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $2\sqrt{2}$
+            \item $y = \pm \dfrac{1}{5}(x+2)$
+            \item 设$M(x_1, y_1), N(x_2, y_2), P(x_3, y_3), Q(x_4, y_4)$，设$MP: x = m_1y+1, NQ: x = m_2y+1$
+            
+            $\vv{F_1M} = (x_1+2, y_1), \vv{F_1N} = (x_2+2, y_2)$，$\vv{F_1M} // \vv{F_1N} \Longleftrightarrow (x_1+2)y_2 = (x_2+2)y_1 \Longleftrightarrow (m_1y_1+3)y_2  = (m_2y_2+3)y_1 \Longleftrightarrow (m_1-m_2)y_1y_2 = 3(y_1-y_2)$
+
+            联立$MP$和双曲线，$\left\{\begin{array}{l}
+                x = m_1y+1 \\
+                \dfrac{x^2}{3} - y^2 = 1
+            \end{array}\right.$，即$(m_1y+1)^2-3y^2=3$，即$(m_1^2-3)y^2+2m_1y-2 = 0$
+
+            应满足$m_1^2 \neq 3, \Delta > 0$，根据韦达定理有$\left\{\begin{array}{l}
+                y_1+y_3 = \dfrac{-2m_1}{m_1^2-3} \\
+                y_1y_3 = \dfrac{-2}{m_1^2-3}
+            \end{array}\right.$，因此$\dfrac{1}{y_1} + \dfrac{1}{y_3} = m_1$，即$y_3 = \dfrac{1}{m_1-\dfrac{1}{y_1}} = \dfrac{y_1}{m_1y_1-1}$，同理可得$y_4 = \dfrac{y_2}{m_2y_2-1}$
+
+            $k_1 = \dfrac{y_1-y_2}{x_1-x_2} = \dfrac{y_1-y_2}{m_1y_1-m_2y_2}$，$k_2 = \dfrac{y_3-y_4}{x_3-x_4} = \dfrac{y_3-y_4}{m_1y_3-m_2y_4} = \dfrac{\dfrac{y_1}{m_1y_1-1}-\dfrac{y_2}{m_2y_2-1}}{\dfrac{m_1y_1}{m_1y_1-1}-\dfrac{m_2y_2}{m_2y_2-1}} = \dfrac{(m_2-m_1)y_1y_2+(y_2-y_1)}{m_2y_2-m_1y_1} = \dfrac{4(y_2-y_1)}{m_2y_2-m_1y_1} = 4k_1$
+
+            故存在$\lambda = -\dfrac{1}{4}$满足要求.
+        \end{enumerate}
+    \end{jieda}
+
+
+    \item 设 $a > 0,b > 0,m\text{、}t \in  \mathbf{R}$ ,双曲线 $\Gamma  : \dfrac{{x}^{2}}{{a}^{2}} - \dfrac{{y}^{2}}{{b}^{2}} = 1$ 的一条渐近线方程是 $y = 2\sqrt{2}x$ ,点 $P$为 $\Gamma$ 右支上的一点,直线 $l$ 的方程是 $x - {my} - t = 0,O$ 是坐标原点.
+    \begin{enumerate}
+        \item 若点 $P$ 的坐标为(3,8),求双曲线 $\Gamma$ 的方程
+        \item 若直线 $l$ 经过点 $O$，且与 $\Gamma$ 交于 $A$ 、 $B$ 两点,直线 ${PA}$ 、 ${PB}$ 的斜率分别为 ${k}_{1}$ 、 ${k}_{2}$，求 ${k}_{1} \cdot  {k}_{2}$ 的值
+        \item 设点 ${F}_{1}$ 是 $\Gamma$ 的左焦点,点 ${A}_{1}$ 、 ${A}_{2}$ 是 $\Gamma$ 的左、右两个顶点,直线 ${A}_{1}P$ 与直线 $x = 1$ 交于点 $M$ ,直线 $l$ 经过点 $P$ 与 $\Gamma$ 的右支交于另外一点 $Q$ ,若 $a = 3$ ,且直线 ${MQ}$ 恒过点 ${A}_{2}$ ,求$\bigtriangleup {F}_{1}{PQ}$ 周长的取值范围.
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $\dfrac{x^2}{a^2} - \dfrac{y^2}{8a^2} = 1$，代入$P(3, 8)$，$\dfrac{9}{a^2} - \dfrac{64}{8a^2} = 1$，解得$a = 1$，故$x^2 - \dfrac{y^2}{8} = 1$.
+            \item \ps 背景为第三定义$k_1k_2 = e^2 - 1 = k^2 = 8$
+
+            设$A(x_0, y_0), B(-x_0, -y_0), P(x_p, y_p)$，故$k_1 = \dfrac{y_p - y_0}{x_p - x_0}, k_2 = \dfrac{y_p + y_0}{x_p + x_0}$，$k_1k_2 = \dfrac{y_p^2-y_0^2}{x_p^2-x_0^2}$
+
+            $\dfrac{x^2}{a^2} - \dfrac{y^2}{8a^2} = 1$即$x^2 = a^2 + \dfrac{y^2}{8}$
+
+            $k_1k_2 = \dfrac{y_p^2-y_0^2}{x_p^2-x_0^2} = \dfrac{y_p^2-y_0^2}{\left(a^2+\dfrac{y_p^2}{8}\right) - \left(a^2+\dfrac{y_0^2}{8}\right)} = 8$
+
+            \item \ps 背景为极点极线，$M$在极线（准线$x = 1$）上，则$PQ$过极点($F_2(9, 0)$)，故可以先证明$PQ$过$F_2$，再利用双曲线的第一定义将$\bigtriangleup {F}_{1}{PQ}$ 周长转化到$|PQ|$上.
+
+            根据$a = 3$可知双曲线方程为$\dfrac{x^2}{9} - \dfrac{y^2}{72} = 1$
+
+            设$M(1, n)$，$n \in (-8\sqrt{2}, -4\sqrt{2}) \cup (4\sqrt{2}, 8\sqrt{2})$
+
+            $A_1M: x = \dfrac{4y}{n} - 3$，$A_2M: x = -\dfrac{2y}{n}+3$
+
+            联立$A_1M$和$\dfrac{x^2}{9} - \dfrac{y^2}{72} = 1$可得$\left(\dfrac{4y}{n}-3\right)^2 - \dfrac{y^2}{8} = 9$，一解为$y = 0$，另一解为$P$的纵坐标$y_p = \dfrac{192n}{128-n^2}$，代入直线方程可得$P\left(\dfrac{768}{128-n^2}-3, \dfrac{192n}{128-n^2}\right)$
+
+            联立$A_2M$和$\dfrac{x^2}{9} - \dfrac{y^2}{72} = 1$可得$\left(3-\dfrac{2y}{n}\right)^2 - \dfrac{y^2}{8} = 9$，同理可得$Q\left(\dfrac{-192}{32-n^2}+3, \dfrac{96n}{32-n^2}\right)$
+
+            故$\vv{F_2P} = \left(\dfrac{12n^2-768}{128-n^2}, \dfrac{192n}{128-n^2}\right), \vv{F_2Q} = \left(\dfrac{6n^2-384}{32-n^2}, \dfrac{96n}{32-n^2}\right)$
+
+            故$\vv{F_2P} // \vv{F_2Q}$，故$P,F_2,Q$三点共线
+
+            $C_{\bigtriangleup {F}_{1}{PQ}} = |PQ| + |PQ| + 12$
+
+            设$PQ: x = my + 9$，和$\dfrac{x^2}{9} - \dfrac{y^2}{72} = 1$ 得 $\left( {8{m}^{2} - 1}\right) {y}^{2} + {144my} + 576 = 0$
+            
+            $\left\{  \begin{array}{l} 8{m}^{2} - 1 \neq  0 \\  \Delta  > 0 \end{array}\right.$，且$P,Q$均在右一支可得$m \in \left(-\dfrac{\sqrt{2}}{4}, \dfrac{\sqrt{2}}{4}\right)$
+            
+            由韦达定理可得 $\left\{\begin{array}{l}
+                 {y}_{1} + {y}_{2} =  - \dfrac{144m}{8{m}^{2} - 1}  \\
+                 {y}_{1}{y}_{2} = \dfrac{576}{8{m}^{2} - 1}
+            \end{array}\right.$
+
+            $|PQ| = \sqrt{1+m^2} \sqrt{(y_1+y_2)^2 - 4y_1y_2} = \sqrt{1 + {m}^{2}} \cdot  \dfrac{{48}\sqrt{1 + {m}^{2}}}{\left| 8{m}^{2} - 1\right| } = \dfrac{{48}\left( {1 + {m}^{2}}\right) }{1 - 8{m}^{2}} = \dfrac{-6\left( {1 - 8{m}^{2}}\right)  + {54}}{1 - 8{m}^{2}} = \dfrac{54}{1 - 8{m}^{2}} - 6 \in  \lbrack {48}, + \infty )$
+
+            因此$C_{\bigtriangleup {F}_{1}{PQ}} = |PQ| + |PQ| + 12 \in [108, +\infty)$
+        \end{enumerate}
+    \end{jieda}
+
+    \item 已知双曲线 $C : \dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = 1(a > 0,b > 0)$ 的离心率为 2,右焦点 $F_2$ 到渐近线的距离为 $\sqrt{3}$ ,左焦点为 $F_1$ ,过 $F_2$ 的直线 $l$ 与 $C$ 的右支交于 $A$ 、 $B$ 两点,且点 $A$ 在第一象限. 
+    \begin{enumerate}
+        \item 求 $C$ 的标准方程
+        \item 若 $\dfrac{S_{\bigtriangleup AF_{1}F_2}}{S_{\bigtriangleup BF_{1}F_2}} = 3$ ,求 $l$ 的方程
+        \item 记 $\bigtriangleup AF_{1}F_2$ 的内心为 $I_1$ ， $\bigtriangleup BF_{1}F_2$ 的内心为 $I_2$ ， $\bigtriangleup I_{1}I_{2}F_2$ 的面积为 $S_1$ ， $\bigtriangleup AF_{1}B$ 的面积为 $S_2$ ，求 $\dfrac{S_1}{S_2}$ 的最大值
+    \end{enumerate}
+    
+    \begin{jieda}
+        \begin{enumerate}
+            \item 因为右焦点 $F_2(c,0)$ 到渐近线 $bx \pm ay = 0$ 的距离 $d = \dfrac{bc}{\sqrt{a^2 + b^2}} = b$ ,
+
+            所以 $b = \sqrt{3}$ .
+
+            又离心率 $e = \dfrac{c}{a} = 2$ ，且 $c^2 = a^2 + b^2$ ，解得 $c = 2,a = 1$ .
+
+            所以 $C$ 的标准方程为 $x^2 - \dfrac{y^2}{3} = 1$ .
+
+            \item 设直线 $l : x = my + 2,A(x_1,y_1) ,B(x_2,y_2)$ ,点 $A$ 在第一象限,故 $x_1 > 0,y_1 > 0$ ,
+
+            联立 $\left\{ \begin{array}{l} x^2 - \dfrac{y^2}{3} = 1, \\  x = my + 2, \end{array}\right.$，得 $(3m^2 - 1) y^2 + 12my + 9 = 0$，由韦达定理，$\left\{\begin{array}{l}
+                y_1 + y_2 = \dfrac{12m}{1 - 3m^2} \\
+                y_{1}y_2 = \dfrac{9}{3m^2 - 1}
+            \end{array}\right.$.
+
+            因为 $l$ 与 $C$ 的右支交于两点,所以 $y_{1}y_2 = \dfrac{9}{3m^2 - 1} < 0$ ,即 $m^2 \in \left\lbrack 0,\dfrac{1}{3}\right)$ .
+
+            因为 $\dfrac{S_{\bigtriangleup AF_{1}F_2}}{S_{\bigtriangleup BF_{1}F_2}} = \dfrac{\dfrac{1}{2}|F_{1}F_2| \cdot |y_1|}{\dfrac{1}{2}|F_{1}F_2| \cdot |y_2|} = \dfrac{\dfrac{1}{2} \times 4 \cdot |y_1|}{\dfrac{1}{2} \times 4 \cdot |y_2|} = 3$ ，且 $y_{1}y_2 < 0$ ，所以 $\dfrac{y_1}{y_2} = -3$.
+
+            故$-\dfrac{10}{3} = \dfrac{y_1}{y_2} + \dfrac{y_2}{y_1} = \dfrac{(y_1+y_2)^2}{y_1y_2} - 2$，故$-\dfrac{4}{3} = \dfrac{144m^2}{9(3m^2-1)}$，即$3-9m^2 = 36m^2$，故$m^2 = \dfrac{1}{15}$
+
+            由$|y_1| > |y_2|$易知$m > 0$，故 $m = \dfrac{\sqrt{15}}{15}$，所以 $l$ 的方程为 $x = \dfrac{\sqrt{15}}{15}y + 2$ .
+
+            \item 由已知得 $y_1 > 0,y_2 < 0$ .
+
+            过 $\bigtriangleup AF_{1}F_2$ 的内心 $I_1$ 作 $AF_1,F_{1}F_2,F_{2}A$ 的垂线,垂足分别为 $C,E,D$ ,如图所示.
+
+            \begin{center}
+            \includegraphics[width=0.2\textwidth]{bodyxb/src/0_147_1837_341_358_0.jpg}
+            \end{center}
+
+            $|AC| = |AD| ,|F_{1}C| = |F_{1}E| ,|F_{2}E| = |F_{2}D|$，由 $|AF_1| - |AF_2| = 2a$ ，得 $|EF_1| - |EF_2| = 2a$，又 $|EF_1| + |EF_2| = 2c$ ，所以 $|EF_1| = a + c$，而 $|OF_1| = c$ ，则 $|OE| = a$ .
+
+            所以 $x_{I_1} = a = 1$ . 同理 $x_{I_2} = a = 1$.
+
+            $|AF_1| = \sqrt{\left( x_1 + 2\right)^2 + y_1^2} = 2x_1 + 1,|AF_2| = \sqrt{\left( x_1 - 2\right)^2 + y_1^2} = 2x_1 - 1$ .
+
+            因为 $S_{\bigtriangleup AF_{1}F_2} = S_{\bigtriangleup AF_{1}I_1} + S_{\bigtriangleup AF_{2}I_1} + S_{\bigtriangleup I_{1}F_{1}F_2}$，所以 $2y_1 = \dfrac{1}{2}(|AF_1| + |AF_2| + |F_{1}F_2|) y_{I_1}$
+            
+            故$I_1\left( 1,\dfrac{y_1}{x_1 + 1}\right)$ ,同理 $I_2\left( 1,\dfrac{y_2}{x_2 + 1}\right)$ . 所以 $|I_{1}I_2| = \left| \dfrac{y_1}{x_1 + 1} - \dfrac{y_2}{x_2 + 1}\right|$ .
+
+            $|I_{1}I_2| = \left| \dfrac{y_1(x_2 + 1) - y_2(x_1 + 1)}{(x_1 + 1) (x_2 + 1)}\right| = \left| \dfrac{y_1(my_2 + 3) - y_2(my_1 + 3)}{(my_1 + 3) (my_2 + 3)}\right| = \dfrac{3|y_1 - y_2|}{(my_1 + 3) (my_2 + 3)}$ .
+
+            所以 $S_{\bigtriangleup I_{1}I_{2}F_2} = \dfrac{1}{2} \times |EF_2| \times |I_{1}I_2| = \dfrac{1}{2} \times 1 \times |I_{1}I_2| = \dfrac{3|y_1 - y_2|}{2(my_1 + 3) (my_2 + 3)}$ .
+
+            又 $S_{\bigtriangleup AF_{1}B} = \dfrac{1}{2} \times 4 \times |y_1 - y_2| = 2|y_1 - y_2|$，所以 $\dfrac{S_1}{S_2} = \dfrac{3}{4(my_1 + 3) (my_2 + 3)} = \dfrac{1 - 3m^2}{12}$ .
+
+            因为 $m^2 \in \left\lbrack 0,\dfrac{1}{3}\right)$ ,所以当 $m = 0$ 时, $\dfrac{S_1}{S_2}$ 取最大值 $\dfrac{1}{12}$ .
+        \end{enumerate}
+    \end{jieda}
+\end{enumerate}

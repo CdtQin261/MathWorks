@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.28)  22 DEC 2026 07:35
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.28)  23 DEC 2026 13:47
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1891,22 +1891,36 @@ Package fontspec Info:
 (fontspec)             - 'normal' (m/n) with NFSS spec.:
 (fontspec)             <->"STFangsong/OT:script=hani;language=dflt;"
 
-File: bodyxb/src/bo_d5nlf73ef24c73bmm510_4_143_1619_379_287_0.jpg Graphic file (type bmp)
-<bodyxb/src/bo_d5nlf73ef24c73bmm510_4_143_1619_379_287_0.jpg>
+File: bodyxb/src/185_1287_575_158_267_0.jpg Graphic file (type bmp)
+<bodyxb/src/185_1287_575_158_267_0.jpg>
  [1
 
 
 
 ]
+File: bodyxb/src/bo_d5nlf73ef24c73bmm510_4_143_1619_379_287_0.jpg Graphic file (type bmp)
+<bodyxb/src/bo_d5nlf73ef24c73bmm510_4_143_1619_379_287_0.jpg>
 File: bodyxb/src/bo_d5nlf73ef24c73bmm510_10_142_1485_349_326_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5nlf73ef24c73bmm510_10_142_1485_349_326_0.jpg>
 File: bodyxb/src/bo_d5nlf73ef24c73bmm510_8_140_1394_322_292_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5nlf73ef24c73bmm510_8_140_1394_322_292_0.jpg>
 File: bodyxb/src/bo_d5nlf73ef24c73bmm510_9_138_577_303_330_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5nlf73ef24c73bmm510_9_138_577_303_330_0.jpg>
+ [2]
 File: bodyxb/src/bo_d5nlf73ef24c73bmm510_10_143_271_358_241_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5nlf73ef24c73bmm510_10_143_271_358_241_0.jpg>
- [2] [3]
+File: bodyxb/src/185_1090_1516_355_183_0.jpg Graphic file (type bmp)
+<bodyxb/src/185_1090_1516_355_183_0.jpg>
+
+
+LaTeX Font Warning: Font shape `U/wasy/b/n' in size <7> not available
+(Font)              Font shape `U/wasy/m/n' tried instead on input line 236.
+
+
+LaTeX Font Warning: Font shape `U/wasy/b/n' in size <5> not available
+(Font)              Font shape `U/wasy/m/n' tried instead on input line 236.
+
+[3]
 File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_7_247_1844_285_275_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_7_247_1844_285_275_0.jpg>
 File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_7_763_1839_295_279_0.jpg Graphic file (type bmp)
@@ -1919,6 +1933,7 @@ File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_7_247_1844_285_275_0.jpg Graphic file (
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_7_247_1844_285_275_0.jpg>
 File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_7_763_1839_295_279_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_7_763_1839_295_279_0.jpg>
+ [4]
 File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_8_243_210_286_272_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_8_243_210_286_272_0.jpg>
 File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_8_767_206_292_276_0.jpg Graphic file (type bmp)
@@ -1963,16 +1978,7 @@ File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_649_1210_222_258_0.jpg Graphic file (
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_649_1210_222_258_0.jpg>
 File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_922_1210_222_258_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_922_1210_222_258_0.jpg>
- [4]
-
-LaTeX Font Warning: Font shape `U/wasy/b/n' in size <7> not available
-(Font)              Font shape `U/wasy/m/n' tried instead on input line 522.
-
-
-LaTeX Font Warning: Font shape `U/wasy/b/n' in size <5> not available
-(Font)              Font shape `U/wasy/m/n' tried instead on input line 522.
-
-[5] [6] [7] [8] [9] [10] [11] [12] [13] [14]) [15] (./mainxb.aux (./bodyxb/18_daoshu.aux))
+ [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15]) [16] (./mainxb.aux (./bodyxb/18_daoshu.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/07/14>
@@ -1981,12 +1987,12 @@ Package rerunfilecheck Info: File `mainxb.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 49694 strings out of 468168
- 1172525 string characters out of 5432815
- 1743816 words of memory out of 5000000
- 77387 multiletter control sequences out of 15000+600000
+ 49712 strings out of 468168
+ 1173274 string characters out of 5432815
+ 1741817 words of memory out of 5000000
+ 77403 multiletter control sequences out of 15000+600000
  656702 words of font info for 124 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 107i,14n,128p,1038b,1396s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,14n,128p,1581b,1414s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on mainxb.pdf (15 pages).
+Output written on mainxb.pdf (16 pages).
