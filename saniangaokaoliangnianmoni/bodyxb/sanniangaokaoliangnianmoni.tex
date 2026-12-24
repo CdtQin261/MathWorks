@@ -8470,6 +8470,17 @@ C. 双曲线的一支 D. 直线
         \item 已知 $f\left( x\right)  = a\cos x + b\sin x$ ，当 $a$ 与 $b$ 满足什么条件时，存在非零实数 $k$ ，对任意的实数 $x$ 使得 $f\left( {-x}\right)  =  - k{f}^{\prime }\left( x\right)$ 恒成立?
         \item 若函数 $y = f\left( x\right)$ 是奇函数，且满足 $f\left( x\right)  + f\left( {2 - x}\right)  = 3$. 试判断 ${f}^{\prime }\left( {x + 2}\right)  = {f}^{\prime }\left( {2 - x}\right)$ 对任意的实数 $x$ 是否恒成立，请说明理由.
     \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 由题可知, ${f}^{\prime }\left( x\right)  = {{e}}^{x} - {{e}}^{-x}$ ,所以切线的斜率为 ${f}^{\prime }\left( 0\right)  = 0$ ,且 $f\left( 0\right)  = 2$ ,所以函数在点 $\left( {0,f\left( 0\right) }\right)$ 切线方程为 $y - 2 = 0\left( {x - 0}\right)$ ,即 $y = 2$ ;
+
+            \item 由题可知 ${f}^{\prime }\left( x\right)  =  - a\sin x + b\cos x$ ，又因为定义域上对任意的实数 $x$ 满足 $f\left( {-x}\right)  =  - k{f}^{\prime }\left( x\right)$ ，所以 $a\cos x - b\sin x =  {ak}\sin x - {bk}\cos x$ ,即 $\left\{  \begin{array}{l}  - b = {ak} \\  a =  - {bk} \end{array}\right.$，因此当$|a| = |b|$时，存在非零实数 $k$ ，对任意的实数 $x$ 使得 $f\left( {-x}\right)  =  - k{f}^{\prime }\left( x\right)$ 恒成立.
+
+            \item $f(x)$为奇函数，故$f'(x)$关于$x = 0$轴对称.
+            
+            $f\left( x\right)  + f\left( {2 - x}\right)  = 3$即$f(x)$关于$\left(1, \dfrac{3}{2}\right)$中心对称，故$f'(x)$关于$x = 1$轴对称，故$f'(x)$是以$2$为周期的函数，故${f}^{\prime }\left( {2 - x}\right)  =  {f}^{\prime }\left( {-x}\right)  = {f}^{\prime }\left( x\right)  = {f}^{\prime }\left( {x + 2}\right) .$
+        \end{enumerate}
+    \end{jieda}
     
     \item (2025$\cdot$崇明区二模$\cdot$21)已知函数 $y = f\left( x\right)$ ， $P$ 为坐标平面上一点. 若函数 $y = f\left( x\right)$ 的图像上存在与 $P$ 不同的一点 $Q$ ,使得直线 ${PQ}$ 是函数 $y = f\left( x\right)$ 在点 $Q$ 处的切线,则称点 $P$ 具有性质 ${M}_{f}$.
     \begin{enumerate}
@@ -8477,6 +8488,23 @@ C. 双曲线的一支 D. 直线
         \item 若 $f\left( x\right)  = 2{x}^{3} - 4{x}^{2} + {2x}$ ，证明:线段 $x = \dfrac{1}{2}\left( {-1 \leq  y \leq  1}\right)$ 上的所有点均具有性质 ${M}_{f}$
         \item 若 $f\left( x\right)  = {{e}}^{x}$ ，证明: “点 $P\left( {x,y}\right)$ 具有性质 ${M}_{f}$ ”的充要条件是“$y < {{e}}^{x}$ ”
     \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 点 $P\left( {1,0}\right)$ 具有性质 ${M}_{f}$ ，理由如下:设 $Q\left( {q,{q}^{2}}\right)$ ，因为 ${f}^{\prime }\left( x\right)  = {2x}$ ,所以曲线 $y = f\left( x\right)$ 在点 $Q$ 处的切线方程为: $y = {2qx} - {q}^{2}$ ,将点 $P\left( {1,0}\right)$ 坐标代入,得: ${2q} - {q}^{2} = 0$ ,所以 $q = 0$ 或 2,即函数 $y = f\left( x\right)$ 的图像上存在与 $P$ 不同的一点 $Q\left( {0,0}\right)$ ,使得直线 ${PQ}$ 是函数 $y = f\left( x\right)$ 图像在点 $Q$ 处的切线,故点 $P\left( {1,0}\right)$ 具有性质 ${M}_{f}$ ;
+
+            \item ${f}^{\prime }\left( x\right)  = 6{x}^{2} - {8x} + 2$ ，设 $P\left( {\dfrac{1}{2},y}\right) \left( {-1 \leq  y \leq  1}\right) ,Q(q$ , $\left. {2{q}^{3} - 4{q}^{2} + {2q}}\right)$ ,函数 $y = f\left( x\right)$ 的图像在 $Q$ 处的切线方程为: $y = \left( {6{q}^{2} - {8q} + 2}\right) \left( {x - q}\right)  + 2{q}^{3} - 4{q}^{2} + {2q}$  \ding{172}
+            
+            当 $y = \dfrac{1}{4}$ 时,点 $P$ 在函数 $y = f\left( x\right)$ 的图像上,将 $x = \dfrac{1}{2},y = \dfrac{1}{4}$ 代入  \ding{172}  式,得: $4{q}^{3} - 7{q}^{2} + {4q} - \dfrac{3}{4} = 0$  \ding{173} ,令 $g\left( q\right)  = 4{q}^{3} - 7{q}^{2} +  {4q} - \dfrac{3}{4}$ ,则 $g\left( {0.6}\right)  =  - \dfrac{3}{500} < 0,g\left( 1\right)  = \dfrac{1}{4} > 0$ ,所以关于 $q$ 的方程 \ding{173} 必有实数解 $x = q$ ，且 $q \neq  \dfrac{1}{2}$ ，故函数 $y = f\left( x\right)$ 的图像上存在与 $P$ 不同的一点 $Q$ ,使得直线 ${PQ}$ 是函数 $y = f\left( x\right)$ 图像在点 $Q$ 处的切线,即点 $\left( {\dfrac{1}{2},\dfrac{1}{4}}\right)$ 具有性质 ${M}_{f}$
+            
+            当 $y \neq  \dfrac{1}{4}$ 时,点 $P$ 不在函数 $y = f\left( x\right)$ 的图像上,将 $x = \dfrac{1}{2}$ 代入  \ding{172}  式,得: $y =  - 4{q}^{3} + 7{q}^{2} - {4q} + 1$  \ding{174} ,令 $h\left( q\right)  =  - 4{q}^{3} + 7{q}^{2} -  {4q} + 1$ ,则 $h\left( 0\right)  = 1,h\left( 2\right)  =  - {11} <  - 1$ ,所以当 $- 1 \leq  y \leq  1$ 时, 关于 $q$ 的方程 \ding{174} 必有解，故函数 $y = f\left( x\right)$ 的图像上存在与 $P$ 不同的一点 $Q$ ,使得直线 ${PQ}$ 是函数 $y = f\left( x\right)$ 图像在点 $Q$ 处的切线,即点 $P\left( {\dfrac{1}{2},y}\right) \left( {-1 \leq  y \leq  1,y \neq  \dfrac{1}{4}}\right)$ 具有性质 ${M}_{f}$ , 综上所述,线段 $x = \dfrac{1}{2}\left( {-1 \leq  y \leq  1}\right)$ 上的所有点均具有性质 ${M}_{f}$
+
+            \item 设 $Q\left( {q,{{e}}^{q}}\right)$ ，函数 $y = f\left( x\right)$ 的图像在 $Q$ 处的切线方程为: $y = {{e}}^{q}x - {{e}}^{q} \cdot  q + {{e}}^{q}$
+            
+            必要性: 若点 $P\left( {x,y}\right)$ 具有性质 ${M}_{f}$ ,则点 $P\left( {x,y}\right)$ 应满足方程 $y = {{e}}^{q}x - {{e}}^{q} \cdot  q + {{e}}^{q}$ ,令 $g\left( x\right)  = {{e}}^{x} -  y = {{e}}^{x} - {{e}}^{q}x + {{e}}^{q} \cdot  q - {{e}}^{q}$ ,则由 ${g}^{\prime }\left( x\right)  = {{e}}^{x} - {{e}}^{q} = 0$ ,得: $x = q$ , 当 $x < q$ 时, ${g}^{\prime }\left( x\right)  < 0$ ,当 $x > q$ 时, ${g}^{\prime }\left( x\right)  > 0$ ,故函数 $y = g\left( x\right)$ 在 $x = q$ 时取得最小值 $g\left( q\right)  = 0$ ,因为 $P$ 与 $Q$ 是不相同的点, 所以点 $P$ 的横坐标 $x \neq  q$ ，因此 ${{e}}^{x} - y > 0$ ，即 $y < {{e}}^{x}$.
+            
+            充分性: 当 $y < {{e}}^{x}$ 时，令 $h\left( q\right)  = x{{e}}^{q} - q{{e}}^{q} + {{e}}^{q} - y = \left( {x - q + 1}\right) {{e}}^{q} - y$ ， 对于函数 $t = h\left( q\right)$ ,当 $q$ 趋向 $+ \infty$ 时, $h\left( q\right)$ 趋向 $- \infty$ ,又 $h\left( x\right)  = {{e}}^{x} - y > 0$ ,故关于 $q$ 的方程 $h\left( q\right)  = 0$ 必然有解,即存在点 $Q\left( {q,{{e}}^{q}}\right)$ 使得直线 ${PQ}$ 是函数 $y = f\left( x\right)$ 的图像的切线, 所以点 $P\left( {x,y}\right)$ 具有性质 ${M}_{f}$ ,综上所述,“点 $P\left( {x,y}\right)$ 具有性质 ${M}_{f}$ ”的充要条件是“ $y < {{e}}^{x}$ ”.
+        \end{enumerate}
+    \end{jieda}
     
     \item (2024$\cdot$宝山区二模$\cdot$21)函数 $y = g\left( x\right)$ 的表达式为 $g\left( x\right)  = \sin \left( {\omega x}\right) \left( {\omega  > 0}\right)$.
     \begin{enumerate}
