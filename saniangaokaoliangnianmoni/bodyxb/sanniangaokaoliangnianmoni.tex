@@ -8512,6 +8512,31 @@ C. 双曲线的一支 D. 直线
         \item 函数 $y = g\left( x\right)$ 的最小正周期是 ${2\pi }$ ,令 $h\left( x\right)  = x \cdot  g\left( x\right)  - \ln x$ ,将函数 $y = h\left( x\right)$ 的零点由小到大依次记为 ${x}_{1},{x}_{2},\cdots ,{x}_{n},\cdots \left( {n \geq  1,n \in  \mathbf{N}}\right)$ ,证明: 数列 $\left\{  {\sin {x}_{n}}\right\}$ 是严格减数列
         \item 已知定义在 $\mathbf{R}$ 上的奇函数 $y = f\left( x\right)$ 满足 $f\left( {x + {2a}}\right)  =  - f\left( x\right) \left( {a > 0}\right)$ ，对任意 $x \in  \left\lbrack  {0,{2a}}\right\rbrack$ ，当 $x \neq  a$ 时,都有 $f\left( x\right)  < f\left( a\right)$ 且 $f\left( a\right)  = 1$. 记 $F\left( x\right)  = f\left( x\right)  + g\left( x\right) ,G\left( x\right)  = f\left( x\right)  +  g\left( {x + \dfrac{1}{2}}\right)$. 当 $\omega  = \pi$ 时,是否存在 ${x}_{1},{x}_{2} \in  \mathbf{R}$ ,使得 $F\left( {x}_{1}\right)  = G\left( {x}_{2}\right)  + 4$ 成立? 若存在,求出符合题意的 ${x}_{1},{x}_{2}$ ; 若不存在,请说明理由
     \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $\omega  = 1$ 时， $g\left( x\right)  = \sin x$ ，则 ${g}^{\prime }\left( x\right)  = \cos x$ ，从而 $k =  {g}^{\prime }\left( \dfrac{\pi }{2}\right)  = \cos \dfrac{\pi }{2} = 0$ ,所以直线 $l$ 的方程是 $y = 1$ ;
+            
+            \item 由 $\dfrac{2\pi }{\omega } = {2\pi }$ ，可知 $\omega  = 1$ ，则 $h\left( x\right)  = x\sin x - \ln x\left( {x > 0}\right)$ ，当 $h\left( x\right)  = 0$ 时, $\sin x = \dfrac{\ln x}{x}$
+            
+            当 $0 < x < 1$ 时, $\sin x > 0,\dfrac{\ln x}{x} < 0$ , 此时函数 $y = h\left( x\right)$ 没有零点
+            
+            当 $x \geq  1$ 时,因为 ${\left( \dfrac{\ln x}{x}\right) }^{\prime } =  \dfrac{1 - \ln x}{{x}^{2}}$ ,可知 $y = \dfrac{\ln x}{x}$ 在 $\left\lbrack  {1,{e}}\right\rbrack$ 上严格增,在 $\lbrack {e}, + \infty )$ 严格减, 又 $y = \sin x$ 在 $\left\lbrack  {1,\dfrac{\pi }{2}}\right\rbrack$ 上严格增,在 $\left\lbrack  {\dfrac{\pi }{2},{e}}\right\rbrack$ 严格减,所以 $x \in  \left\lbrack  {1,{e}}\right\rbrack$ 时, $y = \sin x$ 在 $x = {e}$ 时有最小值 $\sin {e},y = \dfrac{\ln x}{x}$ 在 $x = {e}$ 时有最大值 $\dfrac{{lne}}{{e}} = \dfrac{1}{{e}}$ ,因为 $\sin e  \geq  \dfrac{1}{{e}}$ ,所以 $\sin x = \dfrac{\ln x}{x}$ 在 $\left\lbrack  {1,{e}}\right\rbrack$ 上没有交点,即 $h\left( x\right)  = x\sin x - \ln x$ 在 $\left\lbrack  {1,{e}}\right\rbrack$ 上没有零点
+            
+            又因为$\dfrac{lnx}{x} > 0$在$[e, +\infty)$恒成立，所以函数 $y = h\left( x\right)$ 的零点 ${x}_{n}$ 满足 ${e} < {x}_{1} < {x}_{2} < \cdots  < {x}_{n} < \cdots$ ,因为 $y =  \dfrac{\ln x}{x}$ 在 $\lbrack {e}, + \infty )$ 严格减，所以 $\dfrac{\ln {x}_{1}}{{x}_{1}} > \dfrac{\ln {x}_{2}}{{x}_{2}} > \cdots  > \dfrac{\ln {x}_{n}}{{x}_{n}} > \cdots$ 又因为 $\sin {x}_{n} = \dfrac{\ln {x}_{n}}{{x}_{n}}$ ,所以数列 $\left\{  {\sin {x}_{n}}\right\}$ 是严格减数列
+
+            \item 因为 $f\left( x\right)  =  - f\left( {x + {2a}}\right)  =  - \left\lbrack  {-f\left( {x + {4a}}\right) }\right\rbrack   = f(x +  {4a})$ ,所以 $y = f\left( x\right)$ 是以 ${4a}$ 为周期的周期函数
+            
+            因为任意 $x \in  \left\lbrack  {0,{2a}}\right\rbrack$ ,当 $x \neq  a$ 时,都有 $f\left( x\right)  < f\left( a\right)$ 且 $f\left( a\right)  = 1$ ,所以当 $x = a$ 时, $y = f\left( x\right)$ 在 $\left\lbrack  {0,{2a}}\right\rbrack$ 上有唯一的最大值 1
+            
+            由 $\omega  = \pi$ 得 $g\left( x\right)  = \sin {\pi x},F\left( x\right)  = f\left( x\right)  + \sin {\pi x},G\left( x\right)  = f\left( x\right)  +  \cos {\pi x}$
+            
+            假设存在 ${x}_{1},{x}_{2} \in  \mathbf{R}$ ,使得 $F\left( {x}_{1}\right)  = G\left( {x}_{2}\right)  + 4$ 成立,即 $f\left( {x}_{1}\right)  + \sin \pi {x}_{1} - \left\lbrack  {f\left( {x}_{2}\right)  + \cos \pi {x}_{2}}\right\rbrack   = 4$ 成立，故当 ${x}_{1} = a +  {4ka}\left( {k \in  \mathbf{Z}}\right)$ 时, $f\left( {x}_{1}\right)$ 取得最大值 1; 当 ${x}_{1} = \dfrac{1}{2} + {2m}\left( {m \in  \mathbf{Z}}\right)$ 时, $\sin \pi {x}_{1}$ 取得最大值 1,由 $a + {4ka} = \dfrac{1}{2} + {2m}$ ,可知 $a =  \dfrac{{4m} + 1}{{8k} + 2}$  \ding{172}  时， ${\left( f\left( {x}_{1}\right)  + \sin \pi {x}_{1}\right) }_{\max } = 2$
+            
+            又因为 $y = f\left( x\right)$ 是奇函数,所以当 $x =  - a$ 时, $f\left( x\right)$ 在 $\left\lbrack  {-{2a},0}\right\rbrack$ 上有唯一的最小值 $-1$,故当 ${x}_{2} =  - a + {4na}\left( {n \in  \mathbf{Z}}\right)$ 时, $f\left( {x}_{2}\right)$ 取得最小值$-1$; 当 ${x}_{2} = 1 + {2t}\left( {t \in  \mathbf{Z}}\right)$ 时, $\cos \pi {x}_{2}$ 取得最小值$-1$,由 $- a + {4na} =  1 + {2t}$ ,可知 $a = \dfrac{{2t} + 1}{{4n} - 1}$  \ding{173} 时， ${\left( f\left( {x}_{2}\right)  + \cos \pi {x}_{2}\right) }_{\min } =  - 2$
+            
+            若 $f\left( {x}_{1}\right)  + \sin \pi {x}_{1} - \left\lbrack  {f\left( {x}_{2}\right)  + \cos \pi {x}_{2}}\right\rbrack   = 4$ 成立,则由 \ding{172}  \ding{173} 得 $\dfrac{{4m} + 1}{{8k} + 2} = \dfrac{{2t} + 1}{{4n} - 1}$ ,即 $\left( {{4m} + 1}\right) \left( {{4n} - 1}\right)  = \left( {{2t} + 1}\right) \left( {{8k} + 2}\right)$ ,因为 $m,n,k,t \in  \mathbf{Z}$ ,此时等式左边为奇数,等式右边为偶数,所以等式不成立. 故当 $w = \pi$ 时,不存在 ${x}_{1},{x}_{2} \in  \mathbf{R}$ ,使得 $F\left( {x}_{1}\right)  =  G\left( {x}_{2}\right)  + 4$ 成立. 
+        \end{enumerate}
+    \end{jieda}
     
     \item (2025$\cdot$崇明区一模$\cdot$21)定义:若曲线 ${C}_{1}$ 和曲线 ${C}_{2}$ 有公共点 $P$ ，且曲线 ${C}_{1}$ 在点 $P$ 处的切线与曲线 ${C}_{2}$ 在点 $P$ 处的切线重合,则称 ${C}_{1}$ 与 ${C}_{2}$ 在点 $P$ 处 “一线切”.
     \begin{enumerate}
@@ -8519,6 +8544,17 @@ C. 双曲线的一支 D. 直线
         \item 设 $f\left( x\right)  = {x}^{2} + {2x} + a,g\left( x\right)  = \ln \left( {x + 1}\right)$ ,若曲线 $y = f\left( x\right)$ 与曲线 $y = g\left( x\right)$ 在点 $P$ 处“一线切”,求实数 $a$ 的值
         \item 定义在 $\mathbf{R}$ 上的函数 $y = f\left( x\right)$ 的图像为连续曲线，函数 $y = f\left( x\right)$ 的导函数为 $y = {f}^{\prime }\left( x\right)$ ，对任意的 $x \in  \mathbf{R}$ ,都有 $\left\{  \begin{array}{l} \left| {{f}^{\prime }\left( x\right) }\right|  \geq  \left| {f\left( x\right) }\right| \\  \left| {f\left( x\right) }\right|  < \sqrt{2} \end{array}\right.$ 成立. 是否存在点 $P$ 使得曲线 $y = f\left( x\right) \sin x$ 和曲线 $y = 1$ 在点 $P$ 处“一线切”? 若存在,请求出点 $P$ 的坐标; 若不存在,请说明理由.
     \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item ${y}^{\prime } = {2x}$ ，所以曲线 $y = {x}^{2}$ 在点 $\left( {1,1}\right)$ 处的切线方程为 $y - 1 = 2\left( {x - 1}\right)$ ,即 ${2x} - y - 1 = 0$ ,因为圆 ${\left( x - a\right) }^{2} + {y}^{2} =  {r}^{2}\left( {r > 0}\right)$ 与曲线 $y = {x}^{2}$ 在点 $\left( {1,1}\right)$ 处 “一线切”,所以直线 ${2x} - y - 1 = 0$ 与圆 ${\left( x - a\right) }^{2} + {y}^{2} = {r}^{2}\left( {r > 0}\right)$ 在点 $\left( {1,1}\right)$ 处相切,所以 $\left\{  \begin{array}{l} {\left( 1 - a\right) }^{2} + 1 = {r}^{2} \\  \dfrac{\left| 2a - 1\right| }{\sqrt{5}} = r \end{array}\right.$ ,解得 $a = 3$ ;
+
+            \item 设 $P\left( {{x}_{0},{y}_{0}}\right)$ ， ${f}^{\prime }\left( x\right)  = {2x} + 2,{g}^{\prime }\left( x\right)  = \dfrac{1}{x + 1}$ ，由题意， $\left\{  \begin{array}{l} f\left( {x}_{0}\right)  = g\left( {x}_{0}\right) \\  {f}^{\prime }\left( {x}_{0}\right)  = {g}^{\prime }\left( {x}_{0}\right)  \end{array}\right.$ ,所以 $\left\{  \begin{array}{l} {x}_{0}^{2} + 2{x}_{0} + a = \ln \left( {{x}_{0} + 1}\right) \\  2{x}_{0} + 2 = \dfrac{1}{{x}_{0} + 1} \end{array}\right.$ ,解得 ${x}_{0} =  - 1 + \dfrac{\sqrt{2}}{2},a = \dfrac{1}{2} - \dfrac{1}{2}\ln 2;$
+
+            \item 假设存在 $P\left( {{x}_{0},1}\right)$ 满足题意，则有 $f\left( {x}_{0}\right) \sin {x}_{0} = 1$ ，对函数 $y = f\left( x\right) \sin x$ 求导得: ${y}^{\prime } = {f}^{\prime }\left( x\right) \sin x + f\left( x\right) \cos x$ ,于是 ${f}^{\prime }\left( {x}_{0}\right) \sin {x}_{0} + f\left( {x}_{0}\right) \cos {x}_{0} = 0$ ,即 ${f}^{\prime }\left( {x}_{0}\right) \sin {x}_{0} =  - f\left( {x}_{0}\right) \cos {x}_{0}$ , 平方得 ${\left\lbrack  {f}^{\prime }\left( {x}_{0}\right) \right\rbrack  }^{2}{\sin }^{2}{x}_{0} = {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}{\cos }^{2}{x}_{0} = {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}(1 -  \left. {{\sin }^{2}{x}_{0}}\right)$ ,即有 ${\left\lbrack  {f}^{\prime }\left( {x}_{0}\right) \right\rbrack  }^{2}{\sin }^{2}{x}_{0} + {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}{\sin }^{2}{x}_{0} = {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}$ , 因此 ${\left\lbrack  {f}^{\prime }\left( {x}_{0}\right) \right\rbrack  }^{2} \cdot  \dfrac{1}{{\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}} + 1 = {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}$ ,整理得 ${\left\lbrack  {f}^{\prime }\left( {x}_{0}\right) \right\rbrack  }^{2}  + {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2} = {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{4}$
+            
+            又因为恒有 $\left| {{f}^{\prime }\left( x\right) }\right|  \geq  \left| {f\left( x\right) }\right|$ 成立,则有 ${\left\lbrack  {f}^{\prime }\left( {x}_{0}\right) \right\rbrack  }^{2} \geq  {\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}$ ,从而 ${\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{4} \geq  2{\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2}$ ,显然 $f\left( {x}_{0}\right)  \neq  0$ ,于是 ${\left\lbrack  f\left( {x}_{0}\right) \right\rbrack  }^{2} \geq  2$ ,即 $\left| {f\left( {x}_{0}\right) }\right|  \geq  \sqrt{2}$ 与 $\left| {f\left( x\right) }\right|  < \sqrt{2}$ 恒成立矛盾，所以假设不成立，即不存在点 $P$ 满足条件.
+        \end{enumerate}
+    \end{jieda}
     
     \item (2025$\cdot$奉贤区一模$\cdot$21)若函数 $y = f\left( x\right)$ 的图像上存在 $k$ 个不同点 ${P}_{1}$ 、 ${P}_{2}$ 、 $\cdots$ 、 ${P}_{k}\left( {k \geq  2,k \in  \mathbf{N}}\right)$ 处的切线重合,则称该切线为函数 $y = f\left( x\right)$ 的一条 $k$ 点切线,该系数具有 $k$ 点切线性质.
     \begin{enumerate}
@@ -8526,6 +8562,19 @@ C. 双曲线的一支 D. 直线
         \item 设 $f\left( x\right)  = {{e}}^{x} - \ln x$ ，判断函数 $y = f\left( x\right)$ 是否具有 $k$ 点切线性质，并说明理由
         \item 设 $g\left( x\right)  = \cos x + {2x}$ ，证明:对任意的 $m \geq  3$ ， $m \in  \mathbf{N}$ ，函数 $y = g\left( x\right)$ 具有 $m$ 点切线性质，并求出所有相应的切线方程
     \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 函数 $y = {x}^{2} - 2\left| x\right| ,x \in  \mathbf{R}$ 是偶函数，其一条 2 点切线方程为: $y =  - 1$
+
+            \item 因为 $f\left( x\right)  = {{e}}^{x} - \ln x$ ，所以 ${f}^{\prime }\left( x\right)  = {{e}}^{x} - \dfrac{1}{x}$ . 记 $h\left( x\right)  =  {{e}}^{x} - \dfrac{1}{x}$ ,则 ${h}^{\prime }\left( x\right)  = {{e}}^{x} + \dfrac{1}{{x}^{2}}$ ,由 ${h}^{\prime }\left( x\right)  = {{e}}^{x} + \dfrac{1}{{x}^{2}} > 0$ ,知函数 $y = {f}^{\prime }\left( x\right)$ 在 $\left( {0, + \infty }\right)$ 上为严格增函数,因此,对于函数 $y =  f\left( x\right)$ 的图像上任意两点, ${P}_{1}\left( {{x}_{1},f\left( {x}_{1}\right) }\right) ,{P}_{2}\left( {{x}_{2},f\left( {x}_{2}\right) }\right)$ , ${f}^{\prime }\left( {x}_{1}\right)  \neq  {f}^{\prime }\left( {x}_{2}\right)$ ,所以其切线斜率不相等,切线不可能重合,因此函数 $y = f\left( x\right)$ 不具有 $k$ 点切线性质;
+
+            \item $g\left( x\right)  = \cos x + {2x},{g}^{\prime }\left( x\right)  = 2 - \sin x$ ，故函数在 $x = {x}_{0}$ 处的切线方程为: $y - \cos {x}_{0} - 2{x}_{0} = \left( {2 - \sin {x}_{0}}\right) \left( {x - {x}_{0}}\right)$ ,即 $y = (2 -  \left. {\sin {x}_{0}}\right) x + {x}_{0}\sin {x}_{0} + \cos {x}_{0}$ 
+            
+            若在点 ${P}_{i}\left( {{a}_{i},f\left( {a}_{i}\right) }\right) \left( {i = 1,2,\cdots ,m}\right)$ 处的切线重合. 则有 $\begin{cases} 2 - \sin {a}_{1} = 2 - \sin {a}_{2}  = 2 - \sin {a}_{3} = \cdots  = 2 - \sin {a}_{m} \\  {a}_{1}\sin {a}_{1} + \cos {a}_{1} = {a}_{2}\sin {a}_{2} + \cos {a}_{2} = {a}_{3}\sin {a}_{3} + \cos {a}_{3} = \cdots = {a}_{m}\sin {a}_{m} + \cos {a}_{m} \end{cases}$
+            
+            由 $\sin {a}_{1} = \sin {a}_{2} = \sin {a}_{3}$ 可以知道角 ${a}_{1}$ 与 ${a}_{2}$ 终边相同或关于 $y$ 轴对称、角 ${a}_{1}$ 与 ${a}_{3}$ 终边相同或关于 $y$ 轴对称、角 ${a}_{2}$ 与 ${a}_{3}$ 终边相同或关于 $y$ 轴对称,因 ${a}_{1},{a}_{2},{a}_{3}$ 中至少 2 个角终边相同,不妨设角 ${a}_{1}$ 与 ${a}_{2}$ 终边相同,则 ${a}_{2} = {a}_{1} + {2t\pi }\left( {t \neq  0}\right)$ . 此时 $\cos {a}_{2} = \cos {a}_{1}$ ,且 ${a}_{1}\sin {a}_{1} = {a}_{2}\sin {a}_{2} = \left( {{a}_{1} + {2t\pi }}\right) \sin \left( {{a}_{1} + {2t\pi }}\right)  =  \left( {{a}_{1} + {2t\pi }}\right) \sin {a}_{1}$ ,则 ${2t\pi }\sin {a}_{1} = 0$ ,故 $\sin {a}_{1} = 0$ ,则 ${a}_{1} = {2n\pi }$ 或 ${a}_{1} = {2n\pi } + \pi$ ,此时切线方程为 $y = {2x} + 1$ 或 $y = {2x} - 1$ .
+        \end{enumerate}
+    \end{jieda}
     
     \item (2024$\cdot$宝山区一模$\cdot$21)已知函数 $f\left( x\right)  = {{e}}^{x} - x,g\left( x\right)  = {{e}}^{-x} + x$ ，其中 ${e}$ 为自然对数的底数.
     \begin{enumerate}
@@ -8536,6 +8585,76 @@ C. 双曲线的一支 D. 直线
 
         \ding{173}  当 $0 < a < 1$ 时， ${x}_{1}$ 、 ${x}_{2}$ 分别为函数 $y = F\left( x\right)$ 的极大值点和极小值点，且不等式 $F\left( {x}_{1}\right)  +  {tF}\left( {x}_{2}\right)  > 0$ 对任意 $a \in  \left( {0,1}\right)$ 恒成立,求实数 $t$ 的取值范围.
     \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item 由导函数 ${f}^{\prime }\left( x\right)  = {{e}}^{x} - 1$ ，得 ${f}^{\prime }\left( 1\right)  = {e} - 1$ ，故切线方程为 $y - f\left( 1\right)  = \left( {{e} - 1}\right) \left( {x - 1}\right)$ ,即 $y = \left( {{e} - 1}\right) x$
+
+            \item $F\left( x\right)  = a\left( {{{e}}^{x} - x}\right)  - {{e}}^{-x} - x$ ,
+
+            导函数 ${F}^{\prime }\left( x\right)  = a\left( {{{e}}^{x} - 1}\right)  + {{e}}^{-x} - 1 = \dfrac{\left( {a{{e}}^{x} - 1}\right) \left( {{{e}}^{x} - 1}\right) }{{{e}}^{x}}$
+            
+            \begin{dingautolist}{172}
+                \item 当 $a = {e}$ 时，令 ${F}^{\prime }\left( x\right)  = \dfrac{\left( {{{e}}^{x + 1} - 1}\right) \left( {{{e}}^{x} - 1}\right) }{{{e}}^{x}} = 0$ ,得 $x = 0$ 或 $x =  - 1$ ,
+
+                \begin{center}
+                \begin{tabular}{|c|c|c|c|c|c|}
+                \hline
+                $x$ & $(-\infty,-1)$ & $-1$ & $(-1,0)$ & 0 & $(0，+\infty)$ \\
+                \cline{1-6}
+                ${F}^{\prime }\left( x\right)$ & + & 0 & - & 0 & + \\
+                \cline{1-6}
+                $F\left( x\right)$ & 增 & 极大值 & 减 & 极小值 & 增 \\
+                \cline{1-6}
+                \hline
+                \end{tabular}
+                \end{center}
+
+                所以 $F\left( x\right)$ 的单调增区间为 $\left( {-\infty , - 1}\right)$ 和 $\left( {0, + \infty }\right)$ ,单调减区间为 $\left( {-1,0}\right)$ ; 极大值 $F\left( {-1}\right)  = 2$ ,极小值 $F\left( 0\right)  = {e} - 1$ ,又 $F\left( 4\right)  = {{e}}^{5} - 4{e} - \dfrac{1}{{{e}}^{4}} - 4 > 2,F\left( {-4}\right)  = {{e}}^{-3} + 4{e} - {{e}}^{4} + 4 < {e} - 1,$ 结合单调性,故函数 $y = F\left( x\right)  - m$ 有三个零点时 $m$ 的取值范围为 $\left( {F\left( 0\right) ,F\left( {-1}\right) }\right)$ 即 $\left( {{e} - 1,2}\right)$
+
+                \item 令 ${F}^{\prime }\left( x\right)  = 0$ 得 $x = 0$ 或 $x = \ln \dfrac{1}{a} =  - \ln a > 0$
+
+                \begin{center}
+                    \begin{tabular}{|c|c|c|c|c|c|}
+                    \hline
+                    $x$ & $\left( {-\infty ,0}\right)$ & 0 & $(0,-lna)$ & $- \ln a$ & $\left( {-\ln a, + \infty }\right)$ \\
+                    \cline{1-6}
+                    ${F}^{\prime }\left( x\right)$ & + & 0 & - & 0 & + \\
+                    \cline{1-6}
+                    $F\left( x\right)$ & 增 & 极大值 & 减 & 极小值 & 增 \\
+                    \cline{1-6}
+                    \hline
+                    \end{tabular}
+                \end{center}
+
+                所以 ${x}_{1} = 0,{x}_{2} =  - \ln a$ ,故 $F\left( {x}_{1}\right)  = F\left( 0\right)  = a - 1 < 0,F\left( {x}_{2}\right)  =  F\left( {-\ln a}\right)  = a\left( {\dfrac{1}{a} + \ln a}\right)  - a + \ln a = \left( {a + 1}\right) \ln a + 1 - a <  F\left( {x}_{1}\right)  < 0$
+                
+                所以 $t < 0$ ,设 $\varphi \left( a\right)  = F\left( {x}_{1}\right)  + {tF}\left( {x}_{2}\right)  = a - 1 +  t\left\lbrack  {\left( {a + 1}\right) \ln a + 1 - a}\right\rbrack  ,a \in  \left( {0,1}\right)$ ,可知 $\varphi \left( 1\right)  = 0,{\varphi }^{\prime }\left( a\right)  = 1 +  t\left( {\ln a + \dfrac{a + 1}{a} - 1}\right)  = 1 + t\left( {\ln a + \dfrac{1}{a}}\right) ,a \in  \left( {0,1}\right)$
+                
+                令 $m\left( a\right)  =  \ln a + \dfrac{1}{a},a \in  \left( {0,1}\right)$ ,其导函数为 ${m}^{\prime }\left( a\right)  = \dfrac{1}{a} - \dfrac{1}{{a}^{2}} = \dfrac{a - 1}{{a}^{2}}$ ,可得 ${m}^{\prime }\left( a\right)  < 0$ ,所以在 $a \in  \left( {0,1}\right)$ 上 $m\left( a\right)$ 严格减,且 $m\left( a\right)  >  m\left( 1\right)  = 1,$
+
+                若$t \leq   - 1$，则${\varphi }^{\prime }\left( a\right)  \leq  1 - \left( {\ln a + \dfrac{1}{a}}\right)  < 1 - 1 = 0$ ,所以 $\varphi \left( a\right)$ 在 $a \in  \left( {0,1}\right)$ 上严格减, $\varphi \left( a\right)  > \varphi \left( 1\right)  = 0$ ,符合题意;
+
+                若$- 1 < t < 0$，则存在 ${a}_{0} \in  \left( {0,1}\right)$ ,使得 ${\varphi }^{\prime }\left( {a}_{0}\right)  = 0$ ,
+
+                \begin{center}
+                \begin{tabular}{|c|c|c|c|}
+                \hline
+                $a$ & $\left( {0,{a}_{0}}\right)$ & ${a}_{0}$ & ( ${a}_{0},1$ ) \\
+                \cline{1-4}
+                ${\varphi }^{\prime }\left( a\right)$ & - & 0 & + \\
+                \cline{1-4}
+                $\varphi \left( a\right)$ & 减 & 极小值 & 增 \\
+                \cline{1-4}
+                \hline
+                \end{tabular}
+                \end{center}
+
+                所以在 $a \in  \left( {{a}_{0},1}\right)$ 上 $\varphi \left( a\right)$ 严格增,且 $\varphi \left( a\right)  < \varphi \left( 1\right)  = 0$ ,不符合题意
+                
+                综上所述,实数 $t$ 的取值范围为 $( - \infty , - 1\rbrack$.
+            \end{dingautolist}
+        \end{enumerate}
+    \end{jieda}
 
     \item (2024$\cdot$黄浦区一模$\cdot$21)设函数 $f\left( x\right)$ 与 $g\left( x\right)$ 的定义域均为 $D$ ，若存在 ${x}_{0} \in  D$ ，满足 $f\left( {x}_{0}\right)  =  g\left( {x}_{0}\right)$ 且 ${f}^{\prime }\left( {x}_{0}\right)  = {g}^{\prime }\left( {x}_{0}\right)$ ,则称函数 $f\left( x\right)$ 与 $g\left( x\right)$ “局部趋同”.
     \begin{enumerate}
@@ -8543,6 +8662,29 @@ C. 双曲线的一支 D. 直线
         \item 已知函数 ${g}_{1}\left( x\right)  =  - {x}^{2} + {ax}\left( {x > 0}\right) ,{g}_{2}\left( x\right)  = b{{e}}^{x}\left( {x > 0}\right)$. 求证:对任意的正数 $a$ ，都存在正数 $b$ ,使得函数 ${g}_{1}\left( x\right)$ 与 ${g}_{2}\left( x\right)$ “局部趋同”
         \item 对于给定的实数 $m$ ，若存在实数 $n$ ，使得函数 ${h}_{1}\left( x\right)  = {mx} + \dfrac{n}{x}\left( {x > 0}\right)$ 与 ${h}_{2}\left( x\right)  = \ln x$ “局部趋同”,求实数 $m$ 的取值范围
     \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $\left\{  {\begin{array}{l} {f}_{1}\left( x\right)  = {f}_{2}\left( x\right) , \\  {f}_{1}^{\prime }\left( x\right)  = {f}_{2}^{\prime }\left( x\right) , \end{array}}\right.$ 即为 $\left\{  \begin{array}{l} {5x} + 1 = {x}^{3} + {2x}, \\  5 = 3{x}^{2} + 2, \end{array}\right.$ 也即 $\left\{  \begin{array}{l} {x}^{3} - {3x} - 1 = 0, \\  x =  \pm  1, \end{array}\right.$ 由 $x = 1$ 与 $x =  - 1$ 都不满足方程 ${x}^{3} -  {3x} - 1 = 0$ ,故方程组无解,所以 ${f}_{1}\left( x\right)$ 与 ${f}_{2}\left( x\right)$ 非 “局部趋同”
+
+            \item $\left\{  \begin{array}{l} {g}_{1}^{\prime }\left( x\right)  = {g}_{2}^{\prime }\left( x\right) , \\  {g}_{1}^{\prime }\left( x\right)  = {g}_{2}^{\prime }\left( x\right) , \end{array}\right.$ 即 $\left\{  \begin{array}{l}  - {x}^{2} + {ax} = b{{e}}^{x}, \\   - {2x} + a = b{{e}}^{x}, \end{array}\right.$，即$\left\{\begin{array}{l} {x}^{2} - \left( {a + 2}\right) x + a = 0, \\   - {2x} + a = b{{e}}^{x}, \end{array}\right.$
+            
+            令$g\left( x\right)  = {x}^{2} - \left( {a + 2}\right) x + a$ 对于任意正数 $a$ ,由 $g\left( 0\right)  = a > 0,g\left( \dfrac{a}{2}\right)  =  - \dfrac{{a}^{2}}{4} < 0$ ,又 $g\left( x\right)$ 在 $\left\lbrack  {0,\dfrac{a}{2}}\right\rbrack$ 上的图像是连续不间断的,故 $g\left( x\right)$ 在 $\left( {0,\dfrac{a}{2}}\right)$ 上至少有一个零点
+            
+            设 ${x}_{0}$ 是其中一个零点,则存在正数 $b =  \dfrac{-2{x}_{0} + a}{{{e}}^{{x}_{0}}}$ ,使得方程组在 $\left( {0, + \infty }\right)$ 上有解 ${x}_{0}$ ,故对任意的正数 $a$ ,都存在正数 $b$ ,使得函数 ${g}_{1}\left( x\right)$ 与 ${g}_{2}\left( x\right)$ “局部趋同”
+
+            \item $\left\{  {\begin{array}{l} {h}_{1}\left( x\right)  = {h}_{2}\left( x\right) , \\  {h}_{1}^{\prime }\left( x\right)  = {h}_{2}^{\prime }\left( x\right) , \end{array}}\right.$ 即为 $\left\{  \begin{array}{l} {mx} + \dfrac{n}{x} = \ln x, \\  m - \dfrac{n}{{x}^{2}} = \dfrac{1}{x}, \end{array}\right.$ 等价于 $\left\{\begin{array}{l} {2mx} - 1 = \ln x, \\  n = m{x}^{2} - x, \end{array}\right.$
+            
+            令$h\left( x\right)  = \ln x,\text{ 则 }{h}^{\prime }\left( x\right)  = \dfrac{1}{x},h\left( x\right) $ 的图像在点 $\left( {t,\ln t}\right)$ 处的切线的方程为 $y - \ln t = \dfrac{1}{t}\left( {x - t}\right)$ , 即 $y = \dfrac{1}{t}x + \ln t - 1$ ,令 $\ln t - 1 =  - 1$ ,可得 $t = 1$ ,此时上述切线方程为 $y = x - 1$
+            
+            由图像可知，当且仅当 ${2m} \leq  1$ 时,直线 $y = {2mx} - 1$ 与 $h\left( x\right)$ 的图像有公共点 (在 $y$ 轴右侧)，即${2mx} - 1  = \ln x$ 有正数解 ${x}_{0}$ ,此时存在 $n =  m{x}_{0}^{2} - {x}_{0}$ ,使得方程组有正数解,从而 ${h}_{1}\left( x\right)$ 与 ${h}_{2}\left( x\right)$ “局部趋同”. 
+            
+            所以满足条件的实数 $m$ 的取值范围是 $\left( {-\infty ,\dfrac{1}{2}}\right\rbrack$ .
+
+            \begin{center}
+            \includegraphics[width=0.2\textwidth]{bodyxb/src/137_1288_1074_242_239_0.jpg}
+            \end{center}
+        \end{enumerate}
+    \end{jieda}
 \end{enumerate}
 \subsection*{考点3 公切线问题}
 
