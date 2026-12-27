@@ -808,18 +808,6 @@
 
 \subsection*{非对称韦达与极点极线}
     \begin{enumerate}
-        \item 已知椭圆 $C : \dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1(a > b > 0)$ 的右焦点为 $F$ ，长轴长为 4，离心率为 $\dfrac{1}{2}$ . 过点 $Q(4,0)$ 的直线 $l$ 与椭圆 $C$ 交于 $A\text{ ， }B$ 两点.
-        \begin{enumerate}
-            \item 求椭圆 $C$ 的标准方程
-            \item 设直线 $AF$ 、 $BF$ 的斜率分别为 $k_1$ 、 $k_2(k_2 \neq 0)$ ，求证: $\dfrac{k_1}{k_2}$ 为定值.
-        \end{enumerate}
-        \begin{jieda}
-            \begin{enumerate}
-                \item $\dfrac{x^2}{4} + \dfrac{y^2}{3} = 1$
-                \item $-1$
-            \end{enumerate}
-        \end{jieda}
-
         \item 已知椭圆 $C : \dfrac{{x}^{2}}{2} + {y}^{2} = 1$，$A,B$ 分别为椭圆 $C$ 的上、下顶点, $O$ 为坐标原点,直线 $y = {kx} + 2$ 与椭圆 $C$ 交于不同的两点 $P,Q$，证明: 直线 ${BP}$ 与直线 ${AQ}$ 的交点 $D$ 在定直线上.
         \begin{jieda}
             根据对称性可知若存在定直线，则为平行于$x$轴的直线（根据极线的几何定义可知该直线为$y = \dfrac{1}{2}$）
@@ -842,10 +830,10 @@
         \end{jieda}
 
         \item 已知 $A\text{ 、 }B$ 分别为椭圆 $E : \dfrac{{x}^{2}}{{a}^{2}} + {y}^{2} = 1\left( {a > 1}\right)$ 的左、右顶点, $G$ 为 $E$ 的上顶点, $\vv{AG} \cdot  \vv{GB} = 8,P$ 为直线 $x = 6$ 上的动点, ${PA}$ 与 $E$ 的另一交点为 $C,{PB}$ 与 $E$ 的另一交点为 $D$ .
-        \begin{enumerate}
+        \begin{enumerate*}
             \item 求 $E$ 的方程
             \item 证明:直线 ${CD}$ 过定点
-        \end{enumerate}
+        \end{enumerate*}
         \begin{jieda}
         \begin{enumerate}
             \item 由椭圆方程 $E : \dfrac{{x}^{2}}{{a}^{2}} + {y}^{2} = 1\left( {a > 1}\right)$ 可得: $A\left( {-a,0}\right) ,B\left( {a,0}\right) ,G\left( {0,1}\right)$
@@ -942,33 +930,6 @@
             
         \end{jieda}
 
-        \item 已知 $A,B$ 是椭圆 $C : \dfrac{{x}^{2}}{25} + \dfrac{{y}^{2}}{9} = 1$ 的左、右顶点，直线 $l$ 交椭圆 $C$ 于 $M,N$ 两点， 记 ${AM}$ 的斜率为 ${k}_{1},{BN}$ 的斜率为 ${k}_{2}$ ,且 ${k}_{1} : {k}_{2} = 1 : 9$.
-        \begin{enumerate}
-            \item 求证:直线 $l$ 过定点
-            \item 记 $\bigtriangleup  {AMN}$ 的面积为 ${S}_{1}$ ， $\bigtriangleup  {BMN}$ 的面积为 ${S}_{2}$ ，求 ${S}_{1} + {S}_{2}$ 的最大值.
-        \end{enumerate}
-
-        \begin{jieda}
-            \begin{enumerate}
-                \item 设$AM, BN$交于$P$，${k}_{1} : {k}_{2} = 1 : 9$即$\dfrac{y_P}{x_P - x_B} = 9 \times \dfrac{y_P}{x_P - x_A}$，故$x_P = \dfrac{25}{4}$
-                \begin{center}
-                \includegraphics[width=0.2\textwidth]{bodyxb/src/1_91_1242_405_267_0.jpg}
-                \end{center}
-
-                $l$过点$(4, 0)$
-                \item 设直线 $l : x = {ty} + 4$ ,代入椭圆 $C : \dfrac{{x}^{2}}{25} + \dfrac{{y}^{2}}{9} = 1$ ,得 $9{\left( ty + 4\right) }^{2} + {25}{y}^{2} = {225}$，即 $\left( {9{t}^{2} + {25}}\right) {y}^{2} + {72ty} - {81} = 0, \Delta>0$，根据韦达定理有$\left\{\begin{array}{l}
-                    y_1+y_2 = \dfrac{-72t}{9t^2+25} \\
-                    y_1y_2 = \dfrac{-81}{9t^2+25}
-                \end{array}\right.$
-                
-                设 $M\left( {{x}_{1},{y}_{1}}\right) ,N\left( {{x}_{2},{y}_{2}}\right)$ ,
-                则 ${S}_{1} + {S}_{2} = \dfrac{1}{2} \times  \left| {AB}\right|  \times  \left| {{y}_{1} - {y}_{2}}\right|  = 5\left| {{y}_{1} - {y}_{2}}\right| = \dfrac{{450}\sqrt{{t}^{2} + 1}}{9{t}^{2} + {25}}$.
-
-                令 $\sqrt{{t}^{2} + 1} = m$ ,则 ${S}_{1} + {S}_{2} = \dfrac{450m}{9{m}^{2} + {16}} \leq  \dfrac{450m}{2\sqrt{9{m}^{2} \cdot  {16}}} = \dfrac{450}{2 \times  3 \times  4} = \dfrac{75}{4}$
-                
-                故 $m = \dfrac{4}{3}$ 时, ${S}_{1} + {S}_{2}$ 取得最大值为 $\dfrac{75}{4}$ .
-            \end{enumerate}
-        \end{jieda}
         \item 已知椭圆 $C : \dfrac{{y}^{2}}{{a}^{2}} + \dfrac{{x}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)$ 的右顶点为 $P\left( {1,0}\right) ,C$ 的两个焦点为 ${F}_{1},{F}_{2}$ ,且 $\sin \angle P{F}_{1}{F}_{2} + \sin \angle P{F}_{2}{F}_{1} = \dfrac{2\sqrt{3}}{3}\sin \angle {F}_{1}P{F}_{2}.$
         \begin{enumerate}
             \item 求 $C$ 的方程
@@ -1013,6 +974,18 @@
                 \end{dingautolist}
             \end{enumerate}
         \end{jieda}
+        \item 已知椭圆 $C : \dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1(a > b > 0)$ 的右焦点为 $F$ ，长轴长为 4，离心率为 $\dfrac{1}{2}$ . 过点 $Q(4,0)$ 的直线 $l$ 与椭圆 $C$ 交于 $A\text{ ， }B$ 两点.
+        \begin{enumerate}
+            \item 求椭圆 $C$ 的标准方程
+            \item 设直线 $AF$ 、 $BF$ 的斜率分别为 $k_1$ 、 $k_2(k_2 \neq 0)$ ，求证: $\dfrac{k_1}{k_2}$ 为定值.
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item $\dfrac{x^2}{4} + \dfrac{y^2}{3} = 1$
+                \item $-1$
+            \end{enumerate}
+        \end{jieda}
+
         \item 已知椭圆 $\Gamma : \dfrac{x^2}{4} + y^2 = 1$ 的两个焦点分别为 $F_1$ 、 $F_2$.
         \begin{enumerate}
             \item 求 $\Gamma$ 的离心率
