@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  27 DEC 2026 12:14
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  28 DEC 2026 06:19
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1972,7 +1972,7 @@ Package rerunfilecheck Info: File `mainxb.out' has not changed.
 Here is how much of TeX's memory you used:
  49800 strings out of 468168
  1174054 string characters out of 5432816
- 1735487 words of memory out of 5000000
+ 1735486 words of memory out of 5000000
  77491 multiletter control sequences out of 15000+600000
  645709 words of font info for 116 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
