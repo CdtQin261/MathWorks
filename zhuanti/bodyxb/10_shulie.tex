@@ -592,4 +592,54 @@
             \end{array}\right. $ 
         \end{jieda}
     \end{enumerate}
+    \item 数列的极限
+    \begin{enumerate}
+        \item 数列 $\left\{  {a}_{n}\right\}$ 中， ${a}_{1} = 1$ ， ${a}_{n} = 2{a}_{n + 1}$ ，则 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}{a}_{i} =$ \blkda[2]{2}.
+        \begin{jieda}
+            ${a}_{1} = 1,{a}_{n} = 2{a}_{n + 1}$ ,即 $\dfrac{{a}_{n + 1}}{{a}_{n}} = \dfrac{1}{2},\left\{  {a}_{n}\right\}$ 是等比数列, 公比为 $\dfrac{1}{2}$ ,所以 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}{a}_{i} = \dfrac{1}{1 - \dfrac{1}{2}} = 2$.
+        \end{jieda}
+        \item 已知数列 $\left\{  {a}_{n}\right\}$ 为无穷等比数列，若 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}{a}_{i} =  - 2$ ，则 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}\left| {a}_{i}\right|$ 的取值范围为\blkda[2]{$[2, + \infty)$}.
+        \begin{jieda}
+            因为 $\left\{  {a}_{n}\right\}$ 为无穷等比数列, $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}{a}_{i} =  - 2$ ,所以 $0 <  \left| q\right|  < 1$ ,则 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}{a}_{i} = \dfrac{{a}_{1}}{1 - q} =  - 2$ ,则 ${a}_{1} =  - 2\left( {1 - q}\right)$ ,因为 $\dfrac{\left| {a}_{n + 1}\right| }{\left| {a}_{n}\right| } = \left| \dfrac{{a}_{n + 1}}{{a}_{n}}\right|  = \left| q\right|$ ,所以 $\left| {a}_{n}\right|$ 是以 $\left| q\right|$ 为公比的等比数列,且 $0 < \left| q\right|  < 1$ ,此时 $1 - |q| > 0$ ,所以 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}\left| {a}_{i}\right|  = \dfrac{\left| {a}_{1}\right| }{1 - \left| q\right| } =  \dfrac{\left| -2\left( 1 - q\right) \right| }{1 - \left| q\right| } = \dfrac{2\left( {1 - q}\right) }{1 - \left| q\right| }$
+            
+            当 $0 < q < 1$ 时, $\dfrac{2\left( {1 - q}\right) }{1 - \left| q\right| } = \dfrac{2\left( {1 - q}\right) }{1 - q}  = 2$
+            
+            当 $- 1 < q < 0$ 时, $\dfrac{2\left( {1 - q}\right) }{1 - \left| q\right| } = \dfrac{2\left( {1 - q}\right) }{1 + q} = \dfrac{4 - 2\left( {1 + q}\right) }{1 + q} =  \dfrac{4}{1 + q} - 2$ ,因为 $- 1 < q < 0$ ,所以 $0 < 1 + q < 1$ ,故 $\dfrac{4}{1 + q} > 4$ ,则 $\dfrac{4}{1 + q} - 2 > 2$
+            
+            综上: $\dfrac{2\left( {1 - q}\right) }{1 - \left| q\right| } \geq  2$ ,即 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}\left| {a}_{i}\right|  \geq  2$ ,故 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}\left| {a}_{i}\right|$ 的取值范围为 $\lbrack 2, + \infty )$ .
+        \end{jieda}
+        \item 已知等比数列 $a_n$ 的首项 $a_1 = 1$ ，其前 $n$ 项和为 $S_n$ 。若对任意正整数 $n$ ，均有 $S_n <$ 2，则数列 $a_n$ 的公比 $q$ 的取值范围是\blkda[2]{$[-1, 0) \cup \left(0, \dfrac{1}{2}\right]$}
+        \begin{jieda}
+            根据数列的散敛性讨论
+            \begin{dingautolist}{172}
+                \item $q > 1$
+                
+                $S_n = \dfrac{1-q^n}{1-q}$，当$n \rightarrow +\infty$时$S_n \rightarrow +\infty$
+
+                \item $q < -1$
+                
+                $S_{2n+1} = 1 + (q + q^2) + (q^3 + q^4) + ... + (q^{2n-1} + q^{2n}) = 1 + (q + q^2) \cdot \left[\dfrac{1-q^{2n}}{1-q^2}\right]$
+
+                $q+q^2 > 1$，当$n \rightarrow +\infty$时$\left[\dfrac{1-q^{2n}}{1-q^2}\right] \rightarrow +\infty$，故必存在充分大的$n$使得$(q + q^2) \cdot \left[\dfrac{1-q^{2n}}{1-q^2}\right] > 1$，即$S_n > 2$
+
+                \item $q = 1$
+                
+                $S_n = n$，当$n \rightarrow +\infty$时$S_n \rightarrow +\infty$
+
+                \item $q = -1$
+                
+                $S_n = 1$或$0$，满足要求.
+
+                \item $q \in (0, 1)$
+                
+                $S_n = \dfrac{1-q^n}{1-q}$，严增，当$n \rightarrow +\infty$时$S_n \rightarrow \dfrac{1}{1-q} \leq 2$，故$q \in \left(0, \dfrac{1}{2}\right]$
+
+                \item $q \in (-1, 0)$
+                
+                $S_{2n} = (1 + q) + (q^2 + q^3) + ... + (q^{2n-2} + q^{2n-1}) = (1+q)\left[\dfrac{1-q^{2n}}{1-q^2}\right] < 0$
+
+                $S_{2n+1} = 1 + \left[(q + q^2) + (q^3 + q^4) + ... + (q^{2n-1} + q^{2n})\right]$，每个小括号都是负值，因此奇数项严减，满足.
+            \end{dingautolist}
+        \end{jieda}
+    \end{enumerate}
 \end{enumerate}

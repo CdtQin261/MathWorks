@@ -1544,6 +1544,47 @@
 \end{enumerate}
 \subsection*{函数新定义}
 \begin{enumerate}
+    \item 设函数 $y = f(x)$ 的定义域为 $R$ ，定义集合 $C_f = \{ a \mid$ 对任意 $x \in R,f(a + x) + f(a - x) = 2f(a) \}$.
+    \begin{enumerate}
+        \item 若 $f(x) = x^3 - 3x$ ，求集合 $C_f$
+        \item 若 $f(x) = \sin x + m\cos 2x$ ，其中 $m \in R$ ，求集合 $C_f$
+        \item 已知 $C_f \neq \varnothing$ ，且存在常数 $M > 0$ ，使得对任意 $x \in R$ 均有 $\left| f(x)\right| \leq M$ 。证明: “ $C_f$ 中至少含有两个不同的元素” 是 “ $f(x)$ 存在非零实数 $T$ 使 $f(x + T) = f(x)$ ” 的充要条件
+    \end{enumerate}
+    \begin{jieda}
+        \begin{enumerate}
+            \item $C_f = \left\{0\right\}$
+            \item $f(a + x) + f(a - x) = 2f(a)$即$sin(a+x)+sin(a-x) + m\cos(2(a+x))+ m\cos(2(a-x)) = 2(sin a + mcos (2a))$
+            
+            对左侧和差化积得到$2sina \cdot cosx + 2m cos(2a) \cdot cos(2x) = 2(sin a + mcos (2a))$，即$sina(cosx - 1) + m(cos(2a))(cos(2x)-1) = 0$
+
+            \begin{dingautolist}{172}
+                \item $m = 0$，$C_f = \left\{a | a = k\pi, k \in \mathbf{Z}\right\}$
+                \item $m \neq 0$，$\dfrac{sina}{mcos(2a)} = \dfrac{1-cos(2x)}{cosx - 1}$，不存在$a$使得该式恒成立，故$C_f = 0$
+            \end{dingautolist}
+
+            \item 必要性：
+            
+            假设$a \in C_f$，故$f(a + x) + f(a - x) = 2f(a)$，由周期性可得$f(a + T + x) + f(a + T - x) = 2f(a + T)$，故$a + T \in C_f$
+
+            充分性：
+
+            $f(a + x) + f(a - x) = 2f(a) \Longleftrightarrow f(x) + f(2a - x) = 2f(a)$
+
+            不妨假设$a_1, a_2 \in C_f$，且$a_1 < a_2$
+
+            故$\left\{\begin{array}{l}
+                f(x) + f(2a_1 - x) = 2f(a_1) \\
+                f(2a_1 - x) + f(2a_2 - 2a_1 + x) = 2f(a_2)
+            \end{array}\right.$
+
+            两式相减可得$f(x) - f(2a_2 - 2a_1 + x) = 2[f(a_1)-f(a_2)]$，设$T = 2(a_2-a_1), D = 2[f(a_1)-f(a_2)]$
+
+            \begin{dingautolist}{172}
+                \item $D = 0$，则满足$f(x + T) = f(x)$
+                \item $D \neq 0$，则$f(x + nT) = f(x) - nD$，则对任意$f(x)$和$M$，当$n > \dfrac{(|f(x)| + M)}{|D|}$时，有$|f(x+nT)| > M$，矛盾.
+            \end{dingautolist}
+        \end{enumerate}
+    \end{jieda}
     \item $(i,j,k)$是1,2,3的一个排列,对函数 ${f}_{1}\left( x\right) ,{f}_{2}\left( x\right) ,{f}_{3}\left( x\right)$ ,对于任意 $x \in  I$ ,都有 ${f}_{1}\left( x\right)  \leq  {f}_{j}\left( x\right)$ 且${f}_{1}\left( x\right)  + {f}_{2}\left( x\right)  \leq  {f}_{i}\left( x\right)  + {f}_{j}\left( x\right)$ ,则称$(i,j,k)$是关于 ${f}_{1}\left( x\right) ,{f}_{2}\left( x\right) ,{f}_{3}\left( x\right)$ 的一个 $I$ 排列,关于 ${f}_{1}\left( x\right) ,{f}_{2}\left( x\right) ,{f}_{3}\left( x\right)$ 的 $I$ 排列总数记为 $n_I$.
     \begin{enumerate}
         \item 对 $I = \lbrack 3, + \infty ),{f}_{1}\left( x\right)  - x,{f}_{2}\left( x\right)  - 0,{f}_{3}\left( x\right)  - {x}^{2} + 1$ ,判断$(3,1,2)$是否为 $I$ 排列?

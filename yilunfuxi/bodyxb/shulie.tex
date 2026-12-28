@@ -115,6 +115,39 @@
         
         综上: $\dfrac{2\left( {1 - q}\right) }{1 - \left| q\right| } \geq  2$ ,即 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}\left| {a}_{i}\right|  \geq  2$ ,故 $\mathop{\sum }\limits_{{i = 1}}^{{+\infty }}\left| {a}_{i}\right|$ 的取值范围为 $\lbrack 2, + \infty )$ .
     \end{jieda}
+    \item (2027$\cdot$崇明区一模$\cdot$11)已知等比数列 $a_n$ 的首项 $a_1 = 1$ ，其前 $n$ 项和为 $S_n$ 。若对任意正整数 $n$ ，均有 $S_n <$ 2，则数列 $a_n$ 的公比 $q$ 的取值范围是\blkda[2]{$[-1, 0) \cup \left(0, \dfrac{1}{2}\right]$}
+    \begin{jieda}
+        根据数列的散敛性讨论
+        \begin{dingautolist}{172}
+            \item $q > 1$
+            
+            $S_n = \dfrac{1-q^n}{1-q}$，当$n \rightarrow +\infty$时$S_n \rightarrow +\infty$
+
+            \item $q < -1$
+            
+            $S_{2n+1} = 1 + (q + q^2) + (q^3 + q^4) + ... + (q^{2n-1} + q^{2n}) = 1 + (q + q^2) \cdot \left[\dfrac{1-q^{2n}}{1-q^2}\right]$
+
+            $q+q^2 > 1$，当$n \rightarrow +\infty$时$\left[\dfrac{1-q^{2n}}{1-q^2}\right] \rightarrow +\infty$，故必存在充分大的$n$使得$(q + q^2) \cdot \left[\dfrac{1-q^{2n}}{1-q^2}\right] > 1$，即$S_n > 2$
+
+            \item $q = 1$
+            
+            $S_n = n$，当$n \rightarrow +\infty$时$S_n \rightarrow +\infty$
+
+            \item $q = -1$
+            
+            $S_n = 1$或$0$，满足要求.
+
+            \item $q \in (0, 1)$
+            
+            $S_n = \dfrac{1-q^n}{1-q}$，严增，当$n \rightarrow +\infty$时$S_n \rightarrow \dfrac{1}{1-q} \leq 2$，故$q \in \left(0, \dfrac{1}{2}\right]$
+
+            \item $q \in (-1, 0)$
+            
+            $S_{2n} = (1 + q) + (q^2 + q^3) + ... + (q^{2n-2} + q^{2n-1}) = (1+q)\left[\dfrac{1-q^{2n}}{1-q^2}\right] < 0$
+
+            $S_{2n+1} = 1 + \left[(q + q^2) + (q^3 + q^4) + ... + (q^{2n-1} + q^{2n})\right]$，每个小括号都是负值，因此奇数项严减，满足.
+        \end{dingautolist}
+    \end{jieda}
 \end{enumerate}
 \subsection*{$S_n, S_{2n}-S_n, S_{3n}-S_{2n}, ...$}
 \begin{enumerate}
