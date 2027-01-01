@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  1 JAN 2027 11:35
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.8.1)  1 JAN 2027 15:53
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1967,10 +1967,10 @@ File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_649_1210_222_258_0.jpg Graphic file (
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_649_1210_222_258_0.jpg>
 File: bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_922_1210_222_258_0.jpg Graphic file (type bmp)
 <bodyxb/src/bo_d5o6oibef24c73bmtjs0_9_922_1210_222_258_0.jpg>
- [5] [6] [7] [8] [9]
+ [5] [6] [7] [8]
 File: bodyxb/src/194_1199_421_264_264_0.jpg Graphic file (type bmp)
 <bodyxb/src/194_1199_421_264_264_0.jpg>
- [10] [11] [12] [13] [14] [15] [16] [17]) [18] (./mainxb.aux (./bodyxb/18_daoshu.aux))
+ [9] [10] [11] [12] [13] [14] [15] [16] [17] [18]) [19] (./mainxb.aux (./bodyxb/18_daoshu.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/07/14>
@@ -1985,6 +1985,6 @@ Here is how much of TeX's memory you used:
  77455 multiletter control sequences out of 15000+600000
  656678 words of font info for 121 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 107i,14n,128p,1985b,1451s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,14n,128p,1985b,1463s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on mainxb.pdf (18 pages).
+Output written on mainxb.pdf (19 pages).

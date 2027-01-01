@@ -820,116 +820,6 @@
         \end{jieda}
     \end{enumerate}
 
-    \item 导数与新定义
-    \begin{enumerate}
-        \item 给出定义:若函数 $f\left( x\right)$ 在 $D$ 上可导，即 $f'\left( x\right)$ 存在，且导函数 $f'\left( x\right)$ 在 $D$ 上也可导,则称 $f\left( x\right)$ 在 $D$ 上存在二阶导数,记 $f''\left( x\right)  = {\left( f'\left( x\right) \right) }^{\prime }$ . 若 $f''\left( x\right)  < 0$ 在 $D$ 上恒成立,则称 $f\left( x\right)$ 在 $D$ 上为凸函数. 以下四个函数在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上不是是凸函数的是\dotfill{(\kh{D})}
-        \xx{$f\left( x\right)  = \sin x + \cos x$}{$f\left( x\right)  = \ln x - {2x}$}{$f\left( x\right)  =  - {x}^{3} + {2x} - 1$}{$f\left( x\right)  =  - x{{e}}^{-x}$}
-        
-        \begin{jieda}
-            对于 ${A} : f\left( x\right)  = \sin x + \cos x,f'\left( x\right)  = \cos x - \sin x,f''\left( x\right)  =  - \sin x - \cos x$ ,
-            
-            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上恒有 ${f}''\left( x\right)  < 0$ ,故 ${A}$ 错误;
-            
-            对于 ${B} : f\left( x\right)  = \ln x - {2x},f'\left( x\right)  = \dfrac{1}{x} - 2,{f}''\left( x\right)  =  - \dfrac{1}{{x}^{2}}$ ,
-            
-            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{\pi }{2}}\right)$ 上恒有 ${f}''\left( x\right)  < 0$ ,故 ${B}$ 错误;
-            
-            对于 ${C} : f\left( x\right)  =  - {x}^{3} + {2x} - 1,f'\left( x\right)  =  - 3{x}^{2} + 2,{f}''\left( x\right)  =  - {6x}$ ,
-            
-            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上恒有 ${f}''\left( x\right)  < 0$ ,故 ${C}$ 错误;
-            
-            对于 ${D} : f\left( x\right)  =  - x{{e}}^{-x},f'\left( x\right)  =  - {{e}}^{-x} + x{{e}}^{-x},f''\left( x\right)  = \left( {2 - x}\right) {{e}}^{-x}$ ,
-            
-            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上恒有 ${f}''\left( x\right)  > 0$ ,故 ${D}$ 正确.
-        \end{jieda}
-
-        \item 对于三次函数 $f\left( x\right)  = a{x}^{3} + b{x}^{2} + {cx} + d\left( {a \neq  0}\right)$ ，定义:设 ${f}''\left( x\right)$ 是函数 $y = f\left( x\right)$ 的导函数 $y = f'\left( x\right)$ 的导数，若 ${f}''\left( x\right)  = 0$ 有实数解 ${x}_{0}$ ，则称点 $\left( {{x}_{0},f\left( {x}_{0}\right) }\right)$ 为函数 $y = f\left( x\right)$ 的“拐点”. 现已知 $f\left( x\right)  = {x}^{3} - 3{x}^{2} + {2x} - 2$ . 请解答下列问题:
-        \begin{enumerate}
-            \item 求函数 $f\left( x\right)$ 的“拐点” $A$ 的坐标
-            \item 求证: $f\left( x\right)$ 的图像关于“拐点” $A$ 对称，并求 $f\left( {-{2020}}\right)  + f\left( {-{2019}}\right)  + \cdots f\left( {2019}\right)  + f\left( {2022}\right)$ 的值.
-        \end{enumerate}
-        \begin{jieda}
-            \begin{enumerate}
-                \item $\because f'\left( x\right)  = 3{x}^{2} - {6x} + 2,f''\left( x\right)  = {6x} - 6,\therefore$ 令 $f''\left( x\right)  = {6x} - 6 = 0$，得 $x = 1$ .
-                
-                有 $f\left( 1\right)  = {1}^{3} - 3 + 2 - 2 =  - 2,\therefore$ “拐点” $A$ 为 $\left( {1, - 2}\right)$ .
-
-                \item 证明:设 $P\left( {{x}_{0},{y}_{0}}\right)$ 是 $y = f\left( x\right)$ 图像上任意一点，则 ${y}_{0} = {x}_{0}^{3} - 3{x}_{0}^{2} + 2{x}_{0} - 2$ .
-                
-                $P\left( {{x}_{0},{y}_{0}}\right)$ 是关于“拐点” $A\left( {1, - 2}\right)$ 的对称点为 $P\left( {2 - {x}_{0}, - 4 - {y}_{0}}\right)$ .
-                
-                把点 $P$ 坐标代入 $y = f\left( x\right)$ 得左边 $=  - 4 - {y}_{0} =  - {x}_{0}^{3} + 3{x}_{0}^{2} - 2{x}_{0} - 2$ ,
-                
-                右边 $= {\left( 2 - {x}_{0}\right) }^{3} - 3{\left( 2 - {x}_{0}\right) }^{2} + 2\left( {2 - {x}_{0}}\right)  - 2 =  - {x}_{0}^{3} + 3{x}_{0}^{2} - 2{x}_{0} - 2,\therefore$ 左边 $=$ 右边.
-                
-                $\therefore$ 点 $P\left( {2 - {x}_{0}, - 4 - {y}_{0}}\right)$ 在 $y = f\left( x\right)$ 的图像上.
-                
-                $\therefore y = f\left( x\right)$ 关于“拐点” $A$ 对称.
-                
-                由对称性可得 $f\left( x\right)  + f\left( {2 - x}\right)  =  - 4$
-                
-                $f\left( {-{2020}}\right)  + f\left( {-{2019}}\right)  + \cdots f\left( {2019}\right)  + f\left( {2022}\right)  = {2021} \times  \left( {-4}\right)  + f\left( 1\right)  =  - {8086}.$
-            \end{enumerate}
-        \end{jieda}
-
-        
-
-        \item 给出定义: 设 ${f}^{\prime }\left( x\right)$ 是函数 $y = f\left( x\right)$ 的导函数, ${f}^{\prime \prime }\left( x\right)$ 是函数 $y = {f}^{\prime }\left( x\right)$ 的导函数,若方程 ${f}^{\prime \prime }\left( x\right)  = 0$ 有实数解 $x = {x}_{0}$ ,则称 $\left( {{x}_{0},f\left( {x}_{0}\right) }\right)$ 为函数 $y = f\left( x\right)$ 的 “拐点”. 经研究发现所有的三次函数 $f\left( x\right)  = a{x}^{3} + b{x}^{2} + {cx} + d\left( {a \neq  0}\right)$ 都有“拐点”,且该“拐点”也是函数 $y = f\left( x\right)$ 的图像的对称中心. 若函数 $f\left( x\right)  =  - {x}^{3} + 3{x}^{2}$ , 则 $f\left( \dfrac{1}{2021}\right)  + f\left( \dfrac{2}{2021}\right)  + f\left( \dfrac{3}{2021}\right)  + \cdots  + f\left( \dfrac{4040}{2021}\right)  + f\left( \dfrac{4041}{2021}\right)  =$\blkda{8082}
-        
-        \item 给出以下三个材料:
-        \begin{dingautolist}{172}
-            \item 若函数 $f\left( x\right)$ 可导,我们通常把导函数 $f'\left( x\right)$ 的导数叫做 $f\left( x\right)$ 的二阶导数，记作 $f''\left( x\right)$ . 类似的，函数 $f\left( x\right)$ 的二阶导数的导数叫做函数 $f\left( x\right)$ 的三阶导数，记作 ${f}^{\prime \prime }\left( x\right)$ ，函数 $f\left( x\right)$ 的三阶导数的导数叫做函数 $f\left( x\right)$ 的四阶导数......,一般地,函数 $f\left( x\right)$ 的 $n - 1$ 阶导数的导数叫做函数 $f\left( x\right)$ 的 $n$ 阶导数,记作 ${f}^{\left( n\right) }\left( x\right)  = {\left\lbrack  {f}^{n - 1}\left( x\right) \right\rbrack  }^{\prime },n \geq  4$
-            \item 若 $n \in  {{N}}^{ * }$ ，定义 $n! = n \times  \left( {n - 1}\right)  \times  \left( {n - 2}\right)  \times  \cdots  \times  3 \times  2 \times  1$
-            \item 若函数 $f\left( x\right)$ 在包含 ${x}_{0}$ 的某个开区间 $\left( {a,b}\right)$ 上具有任意阶的导数，那么对于任意 $x \in  \left( {a,b}\right)$ 有 $g\left( x\right)  = f\left( {x}_{0}\right)  + \dfrac{f'\left( {x}_{0}\right) }{1!}\left( {x - {x}_{0}}\right)  + \dfrac{f''\left( {x}_{0}\right) }{2!}{\left( x - {x}_{0}\right) }^{2} + \cdots  + \dfrac{{f}^{\left( n\right) }\left( {x}_{0}\right) }{n!}{\left( x - {x}_{0}\right) }^{n} + \cdots$ ,我们将 $g\left( x\right)$ 称为函数 $f\left( x\right)$ 在点 $x = {x}_{0}$ 处的泰勒展开式.
-
-            例如 ${f}_{1}\left( x\right)  = {{e}}^{x}$ 在点 $x = 0$ 处的泰勒展开式为 ${g}_{1}\left( x\right)  = 1 + x + \dfrac{1}{2}{x}^{2} + \cdots  + \dfrac{1}{n!}{x}^{n} + \cdots$
-        \end{dingautolist}
-        
-        
-        \item 曲率是刻画曲线弯曲程度的重要指标，曲线的曲率定义如下: 记 $f'\left( x\right)$ 是 $f\left( x\right)$ 的导函数， $f''\left( x\right)$ 是 $f'\left( x\right)$ 的导函数，那么曲线 $y = f\left( x\right)$ 在点 $\left( {{x}_{0},f\left( {x}_{0}\right) }\right)$ 处的曲率 $K = \dfrac{\left| f''\left( {x}_{0}\right) \right| }{{\left\{  1 + {\left\lbrack  f'\left( {x}_{0}\right) \right\rbrack  }^{2}\right\}  }^{\frac{3}{2}}}$ ， 则曲线 $f\left( x\right)  = \sin x + \cos x$ 在点 $\left( {\dfrac{\pi }{4},\sqrt{2}}\right)$ 处的曲率为\blkda{$\sqrt{2}$}
-        \begin{jieda}
-            对函数 $f\left( x\right)  = \sin x + \cos x$ 求导,得 $f'\left( x\right)  = \cos x - \sin x$ 
-            
-            对 $f'\left( x\right)$ 求导，得 $f''\left( x\right)  =  - \sin x - \cos x$ ，所以 $f'\left( \dfrac{\pi }{4}\right)  = \cos \dfrac{\pi }{4} - \sin \dfrac{\pi }{4} = 0$ ， $f''\left( \dfrac{\pi }{4}\right)  =  - \sin \dfrac{\pi }{4} - \cos \dfrac{\pi }{4} =  - \sqrt{2}$
-            
-            所以曲线 $f\left( x\right)  = \sin x + \cos x$ 在点 $\left( {\dfrac{\pi }{4},\sqrt{2}}\right)$ 处的曲率 $K = \dfrac{\left| f''\left( {x}_{0}\right) \right| }{{\left\{  1 + {\left\lbrack  f'\left( {x}_{0}\right) \right\rbrack  }^{2}\right\}  }^{\frac{3}{2}}} = \dfrac{\left| -\sqrt{2}\right| }{{\left( 1 + {0}^{2}\right) }^{\frac{3}{2}}} = \sqrt{2}$ .
-        \end{jieda}
-        
-        根据以上三段材料，完成下面的题目:
-        \begin{enumerate}
-            \item 求出 $f\left( x\right)  = \cos x$ 在点 $x = 0$ 处的泰勒展开式 $g\left( x\right)$
-            \item 用 $f\left( x\right)  = \cos x$ 在点 $x = 0$ 处的泰勒展开式前三项计算 $\cos {0.3}$ 的值，精确到小数点后 4 位.
-            \item 现已知 $\dfrac{\sin x}{x} = \left( {1 - \dfrac{x}{\pi }}\right) \left( {1 + \dfrac{x}{\pi }}\right) \left( {1 - \dfrac{x}{2\pi }}\right) \left( {1 + \dfrac{x}{2\pi }}\right) \cdots \left( {1 - \dfrac{x}{n \pi }}\right) \left( {1 + \dfrac{x}{n \pi }}\right) \cdots$ ，试求 $\mathop{\sum }\limits_{{n = 1}}^{\infty }\dfrac{1}{{n}^{2}}$ 的值
-        \end{enumerate}
-        \begin{jieda}
-            \begin{enumerate}
-                \item $f\left( x\right)  = \cos x, f'\left( x\right)  =  - \sin x,{f}''\left( x\right)  =  - \cos x,\cdots$ ，
-                
-                所以 $f\left( 0\right)  = \cos 0 = 1,f'\left( 0\right)  =  - \sin 0 = 0,{f}''\left( x\right)  =  - \cos 0 =  - 1,\cdots$ ,
-                
-                由 $\cos x = 1 + \dfrac{0}{1!}\left( {x - 0}\right)  + \dfrac{-1}{2!}{\left( x - 0\right) }^{2} + \cdots  + \dfrac{{\left( -1\right) }^{n}}{n!}{\left( x - 0\right) }^{2n} + \cdots$
-                
-                所以 $\cos x = 1 - \dfrac{{x}^{2}}{2!} + \dfrac{{x}^{4}}{4!} - \dfrac{{x}^{6}}{6!} + \cdots  + \dfrac{{\left( -1\right) }^{n}{x}^{2n}}{\left( {2n}\right) !} + \cdots$
-
-                \item 由(1)可得 $\cos {0.3} = 1 - \dfrac{{0.3}^{2}}{2!} + \dfrac{{0.3}^{4}}{4!} - \dfrac{{0.3}^{6}}{6!} + \cdots  + \dfrac{{\left( -1\right) }^{n} \times  {0.3}^{2n}}{\left( {2n}\right) !} + \cdots  \approx  1 - \dfrac{{0.3}^{2}}{2!} + \dfrac{{0.3}^{4}}{4!}  = 1 - {0.045} + {0.0003375} = {0.9553}$
-
-                \item 因为 $\dfrac{\sin x}{x} = \left( {1 - \dfrac{x}{\pi}}\right) \left( {1 + \dfrac{x}{\pi}}\right) \left( {1 - \dfrac{x}{2\pi}}\right) \left( {1 + \dfrac{x}{2\pi}}\right) \cdots \left( {1 - \dfrac{x}{n\pi}}\right) \left( {1 + \dfrac{x}{n\pi}}\right) \cdots  = \left( {1 - \dfrac{{x}^{2}}{{{\pi}}^{2}}}\right) \left( {1 - \dfrac{{x}^{2}}{4{{\pi}}^{2}}}\right) \cdots \left( {1 - \dfrac{{x}^{2}}{{n}^{2}{{\pi}}^{2}}}\right)$
-                
-                对 $\cos x = 1 - \dfrac{{x}^{2}}{2!} + \dfrac{{x}^{4}}{4!} - \dfrac{{x}^{6}}{6!} + \cdots  + \dfrac{{\left( -1\right) }^{n}{x}^{2n}}{\left( {2n}\right) !} + \cdots$ ,
-                
-                两边求导可得: $- \sin x =  - \dfrac{x}{1!} + \dfrac{{x}^{3}}{3!} - \dfrac{{x}^{5}}{5!} + \cdots  + \dfrac{{\left( -1\right) }^{n}{x}^{{2n} - 1}}{\left( {{2n} - 1}\right) !} + \cdots$ ,
-                
-                所以 $\sin x = \dfrac{x}{1!} - \dfrac{{x}^{3}}{3!} + \dfrac{{x}^{5}}{5!} + \cdots  + \dfrac{{\left( -1\right) }^{n - 1}{x}^{{2n} - 1}}{\left( {{2n} - 1}\right) !} + \cdots$ ,
-                
-                所以 $\dfrac{\sin x}{x} = 1 - \dfrac{{x}^{2}}{3!} + \dfrac{{x}^{4}}{5!} + \cdots  + \dfrac{{\left( -1\right) }^{n - 1}{x}^{{2n} - 2}}{\left( {{2n} - 1}\right) !}$
-                
-                比较两式中 ${x}^{2}$ 的系数，可得：$- \dfrac{1}{3!} =  - \dfrac{1}{{\pi }^{2}}\left( {\dfrac{1}{{1}^{2}} + \dfrac{1}{{2}^{2}} + \dfrac{1}{{3}^{2}}\cdots  + \dfrac{1}{{n}^{2}} + \cdots }\right)$
-                
-                所以 $\mathop{\sum }\limits_{{n = 1}}^{\infty }\dfrac{1}{{n}^{2}} = \dfrac{1}{{1}^{2}} + \dfrac{1}{{2}^{2}} + \dfrac{1}{{3}^{2}}\cdots  + \dfrac{1}{{n}^{2}} + \cdots  = \dfrac{{\pi}^{2}}{6}$ .
-            \end{enumerate}
-        \end{jieda}
-    \end{enumerate}
-
     \item 利用导数判断单调性、求单调区间
     \begin{enumerate}
         \item 函数 $f\left( x\right)  = \ln x + \dfrac{{{e}}^{x} + 1}{x}$ 的单调增区间为\blkda{$\left( {1, + \infty }\right)$}
@@ -3032,6 +2922,145 @@
         \end{jieda}
     \end{enumerate}
 
+    \item 凹凸性
+    \begin{enumerate}
+        \item 给出定义:若函数 $f\left( x\right)$ 在 $D$ 上可导，即 $f'\left( x\right)$ 存在，且导函数 $f'\left( x\right)$ 在 $D$ 上也可导,则称 $f\left( x\right)$ 在 $D$ 上存在二阶导数,记 $f''\left( x\right)  = {\left( f'\left( x\right) \right) }^{\prime }$ . 若 $f''\left( x\right)  < 0$ 在 $D$ 上恒成立,则称 $f\left( x\right)$ 在 $D$ 上为凸函数. 以下四个函数在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上不是是凸函数的是\dotfill{(\kh{D})}
+        \xx{$f\left( x\right)  = \sin x + \cos x$}{$f\left( x\right)  = \ln x - {2x}$}{$f\left( x\right)  =  - {x}^{3} + {2x} - 1$}{$f\left( x\right)  =  - x{{e}}^{-x}$}
+        \begin{jieda}
+            对于 ${A} : f\left( x\right)  = \sin x + \cos x,f'\left( x\right)  = \cos x - \sin x,f''\left( x\right)  =  - \sin x - \cos x$ ,
+            
+            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上恒有 ${f}''\left( x\right)  < 0$ ,故 ${A}$ 错误;
+            
+            对于 ${B} : f\left( x\right)  = \ln x - {2x},f'\left( x\right)  = \dfrac{1}{x} - 2,{f}''\left( x\right)  =  - \dfrac{1}{{x}^{2}}$ ,
+            
+            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{\pi }{2}}\right)$ 上恒有 ${f}''\left( x\right)  < 0$ ,故 ${B}$ 错误;
+            
+            对于 ${C} : f\left( x\right)  =  - {x}^{3} + {2x} - 1,f'\left( x\right)  =  - 3{x}^{2} + 2,{f}''\left( x\right)  =  - {6x}$ ,
+            
+            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上恒有 ${f}''\left( x\right)  < 0$ ,故 ${C}$ 错误;
+            
+            对于 ${D} : f\left( x\right)  =  - x{{e}}^{-x},f'\left( x\right)  =  - {{e}}^{-x} + x{{e}}^{-x},f''\left( x\right)  = \left( {2 - x}\right) {{e}}^{-x}$ ,
+            
+            则 $f\left( x\right)$ 在 $\left( {0,\dfrac{{\pi }}{2}}\right)$ 上恒有 ${f}''\left( x\right)  > 0$ ,故 ${D}$ 正确.
+        \end{jieda}
+
+        \item 已知函数 $y = f\left( x\right)$ 的导函数为 $y = {f}^{\prime }\left( x\right)$ ， $x \in  \mathbf{R}$ ，且 $y = {f}^{\prime }\left( x\right)$ 在 $\mathbf{R}$ 上为严格增函数，关于下列两个命题的判断，说法正确的是 \dotfill{(\kh{C})}
+
+        \ding{172} “${x}_{1} > {x}_{2}$”是“$f\left( {{x}_{1} + 1}\right)  + f\left( {x}_{2}\right)  > f\left( {x}_{1}\right)  + f\left( {{x}_{2} + 1}\right)$ ”的充要条件;
+
+        \ding{173}  “对任意 $x < 0$ 都有 $f\left( x\right)  < f\left( 0\right)$ ”是“$y = f\left( x\right)$ 在 $\mathbf{R}$ 上为严格增函数”的充要条件.
+        
+        \xx{\ding{172} 真命题， \ding{173} 假命题}{\ding{172} 假命题， \ding{173} 真命题}{\ding{172}  \ding{173} 均为真命题}{\ding{172}  \ding{173} 均为假命题} 
+        \begin{jieda}
+            \begin{dingautolist}{172}
+                \item $f\left( {{x}_{1} + 1}\right)  + f\left( {x}_{2}\right)  > f\left( {x}_{1}\right)  + f\left( {{x}_{2} + 1}\right) \Longleftrightarrow f(x_1+1)-f(x_1) > f(x_2+1)-f(x_2)$，$f(x)$是凹函数，将不等式两侧看作是割线斜率，则显然正确.
+                \item 必要性显然正确，充分性证明：当对任意 $x < 0$ 都有 $f\left( x\right)  < f\left( 0\right)$ 时,假设 $y = f\left( x\right)$ 在 $\mathbf{R}$ 上不为严格增函数,即 ${f}^{\prime }\left( x\right)$ 不恒大于等于 0,即存在 $a$ ,使得 ${f}^{\prime }\left( a\right)  < 0$ ,由于 $y = {f}^{\prime }\left( x\right)$ 在 $\mathbf{R}$ 上为严格增函数,故 $x \in  ( - \infty ,a\rbrack$ 时, ${f}^{\prime }\left( x\right)  < 0$ ,此时 $f\left( x\right)$ 在 $( - \infty ,a\rbrack$ 上严格减，且其图像为一个严格递减的凹型曲线， 故当 $x$ 趋近于负无穷时, $f\left( x\right)$ 的值将趋近于正无穷大,这与对任意 $x < 0$ 都有 $f\left( x\right)  < f\left( 0\right)$ 矛盾,则假设不成立,即 “ $y =  f\left( x\right)$ 在 $\mathbf{R}$ 上为严格增函数”成立
+            \end{dingautolist}  
+        \end{jieda}
+
+        \item 已知函数 $y = f(x)$ 的定义域为 $D$ ,集合 $A \subseteq \mathbf{R}$ ,若对于任意 $t \in A$ ,任意 $x \in D$ ,总有 $f(x + t) > f(x)$ , 则称 $y = f(x)$ 具有 “性质 $A$”
+        \begin{enumerate}
+            \item 设 $f(x) = x^2 - 3x,D = (0, + \infty) ,A = \{ 3\}$ ，判断 $y = f(x)$ 是否具有性质 $A$
+            \item 设 $f(x) = x{e}^x - 2{e}^x,D = (a, + \infty) ,A = (0,1)$ ，若 $y = f(x)$ 具有性质 $A$ ，求实数 $a$ 的取值范围
+            \item 函数 $y = f(x)$ 的定义域为 $\mathbf{R}$ ，导函数为 $y = f^\prime (x)$ ，当 $x < 0$ 时，恒有 $f(x) > 0$ ， $A = (-\infty ,0)$ ，证明: $y = f(x)$ 具有性质 $A$ 的充分条件为 $y = f^\prime (x)$ 具有性质 $A$
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item 具有
+                \item $f'(x) = e^x(x-1)$，故$f(x)$在$(-\infty, 1)$严减，在$(1, +\infty)$严格增
+                
+                \begin{dingautolist}{172}
+                    \item 当$a \geq 1$时，$f(x)$在$D$内严格增，满足要求
+                    \item 当$a < 1$时，存在$t\in (0, 1), x_0 \in (a, 1)$，满足$x_0+t<1$，因为$f(x)$在$(a, 1)$严减，所以$f(x_0+t) < f(x_0)$，不具有性质$A$
+                \end{dingautolist}
+
+                \ps 此问$f(x)$严格增是具有性质$A$的充要条件（充分性显然，必要性不显然，所以不能默认严增）.
+                \item \ps 此问$f(x)$严格减是具有性质$A$的充要条件，但依然不建议直接写
+                
+                假设存在$x_0 < 0$，$f'(x_0) > 0$
+                
+                设$F(x) = f'(x_0) (x - x_0) + f(x_0)$，则当$x < -\dfrac{f(x_0)}{f'(x_0)}+x_0$时，$F(x) < 0$
+
+                设$G(x) = F(x) - f(x)$，故$G(x_0) = 0$，$G'(x) = f'(x_0) - f'(x)$，因为$y = f^\prime (x)$ 具有性质 $A$，所以$G'(x) < 0$在$(-\infty, x_0)$恒成立，故$G(x)$在$(-\infty, x_0)$严减，故$G(x) > 0$在$(-\infty, x_0)$恒成立.
+
+                故当$x < -\dfrac{f(x_0)}{f'(x_0)}+x_0$时，$f(x) < 0$，与当 $x < 0$ 时，恒有 $f(x) > 0$矛盾.
+
+                故$f'(x) \leq 0$在$(-\infty, 0)$恒成立，因为$y = f^\prime (x)$ 具有性质 $A$，所以$f'(x) \leq 0$恒成立
+
+                所以$f(x)$严减，所以$f(x)$具有性质$A$.
+            \end{enumerate}
+        \end{jieda}
+
+        \item 对于定义域为 $\mathbf{R}$ 的函数 $y = f(x)$ ，若对任意 $x_1 \in \mathbf{R}$ ，都存在 $x_2 \in (x_1, + \infty)$ ，满足 $f(x_2) \geq f(x_1)$ ,则称 $y = f(x)$ 为“ $H$ 函数”.
+        \begin{enumerate}
+            \item 分别判断函数 $y = |x|$ 、 $y = - x^2$ 是否为 $H$ 函数(只需写出结论)；
+            \item 设 $m \in \mathbf{R}$ ， $f(x) = \left\{ \begin{array}{ll} 2x^3 + 9x^2 + m, & x \leq 1, \\  26, & x > 1. \end{array}\right.$ 若 $y = f(x)$ 是 $H$ 函数，求 $m$ 的取值范围；
+            \item 已知 $y = f(x)$ 为 $H$ 函数.
+            \begin{dingautolist}{172}
+                \item 请举一个例子，满足: $y = f(x)$ 是定义域 $\mathbf{R}$ 上的减函数，且不是常值函数
+                \item 若对任意 $a < b$ 及任意 $\lambda \in (0,1)$ ，均有 $f(\lambda a + (1 - \lambda) b) > \lambda f(a) + (1 - \lambda) f(b)$ . 证明: $y = f(x)$ 是定义域 $\mathbf{R}$ 上的严格增函数.
+            \end{dingautolist}
+        \end{enumerate}
+
+        \begin{jieda}
+            \begin{enumerate}
+                \item 对于 $y = |x|$ ，任取 $x_1 \in \mathbf{R}$ ，取 $x_2 = 2|x_1| + 1$ ，则 $x_2 > x_1$ ，且 $|x_2| = x_2 = 2|x_1| + 1 > |x_1|$ ，所以它是 $H$ 函数.
+
+                    对于 $y = - x^2$ ,取 $x_1 = 0$ ,则对任意 $x_2 > 0$ ,都有 $- x_2^2 < 0 = f(0)$，即不存在 $x_2 \in (0, + \infty)$ 使 $f(x_2) \geq f(0)$ ,所以它不是 $H$ 函数.
+
+                \item 当 $x \leq 1$ 时， $f(x) = 2x^3 + 9x^2 + m,f^\prime (x) = 6x^2 + 18x = 6x(x + 3)$ .
+
+                由 $f^\prime (x)$ 的符号知, $f(x)$ 在 $(-\infty , - 3)$ 上单调递增,在 $(-3,0)$ 上单调递减,在 $(0,1\rbrack$ 上单调递增，又 $f(-3) = 2\left( -3\right)^3 + 9\left( -3\right)^2 + m = m + 27,f(1) = m + 11 < m + 27$ ，所以 $f(x)$ 在 $( - \infty ,1\rbrack$ 上的最大值为 $m + 27$
+                
+                根据$H$函数的定义可知有$m + 27 \leq 26$，故$m \in (\infty, -1]$
+                \item \begin{dingautolist}{172}
+                    \item $f(x) = \left\{ \begin{array}{ll} 1, & x < 0, \\  0, & x \geq 0, \end{array}\right.$ (答案不唯一)
+                    \item 假设 $f(x)$ 不是 $\mathbf{R}$ 上的严格增函数，则存在 $x_1 < x_2$ ，使 $f(x_1) \geq f(x_2)$.
+                    
+                    因为$f(x)$为$H$函数，所以存在$x_3 > x_2$使得$f(x_2) \leq f(x_3)$
+
+                    取$\lambda = \dfrac{x_2 - x_3}{x_1 - x_3} \in (0, 1)$，则$x_2 = \lambda x_1 + (1-\lambda)x_3$
+
+                    根据题意可知$f(x_2) > \lambda f(x_1) + (1 - \lambda) f(x_3) \geq \lambda f(x_2) + (1 - \lambda) f(x_2) = f(x_2)$，矛盾.
+
+                    故假设不成立, $f(x)$ 是定义域 $\mathbf{R}$ 上的严格增函数.
+                \end{dingautolist}
+            \end{enumerate}
+        \end{jieda}
+        
+        \item 对于三次函数 $f\left( x\right)  = a{x}^{3} + b{x}^{2} + {cx} + d\left( {a \neq  0}\right)$ ，定义:设 ${f}''\left( x\right)$ 是函数 $y = f\left( x\right)$ 的导函数 $y = f'\left( x\right)$ 的导数，若 ${f}''\left( x\right)  = 0$ 有实数解 ${x}_{0}$ ，则称点 $\left( {{x}_{0},f\left( {x}_{0}\right) }\right)$ 为函数 $y = f\left( x\right)$ 的“拐点”. 现已知 $f\left( x\right)  = {x}^{3} - 3{x}^{2} + {2x} - 2$ . 请解答下列问题:
+        \begin{enumerate}
+            \item 求函数 $f\left( x\right)$ 的“拐点” $A$ 的坐标
+            \item 求证: $f\left( x\right)$ 的图像关于“拐点” $A$ 对称，并求 $f\left( {-{2020}}\right)  + f\left( {-{2019}}\right)  + \cdots f\left( {2019}\right)  + f\left( {2022}\right)$ 的值.
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item $\because f'\left( x\right)  = 3{x}^{2} - {6x} + 2,f''\left( x\right)  = {6x} - 6,\therefore$ 令 $f''\left( x\right)  = {6x} - 6 = 0$，得 $x = 1$ .
+                
+                有 $f\left( 1\right)  = {1}^{3} - 3 + 2 - 2 =  - 2,\therefore$ “拐点” $A$ 为 $\left( {1, - 2}\right)$ .
+
+                \item 证明:设 $P\left( {{x}_{0},{y}_{0}}\right)$ 是 $y = f\left( x\right)$ 图像上任意一点，则 ${y}_{0} = {x}_{0}^{3} - 3{x}_{0}^{2} + 2{x}_{0} - 2$ .
+                
+                $P\left( {{x}_{0},{y}_{0}}\right)$ 是关于“拐点” $A\left( {1, - 2}\right)$ 的对称点为 $P\left( {2 - {x}_{0}, - 4 - {y}_{0}}\right)$ .
+                
+                把点 $P$ 坐标代入 $y = f\left( x\right)$ 得左边 $=  - 4 - {y}_{0} =  - {x}_{0}^{3} + 3{x}_{0}^{2} - 2{x}_{0} - 2$ ,
+                
+                右边 $= {\left( 2 - {x}_{0}\right) }^{3} - 3{\left( 2 - {x}_{0}\right) }^{2} + 2\left( {2 - {x}_{0}}\right)  - 2 =  - {x}_{0}^{3} + 3{x}_{0}^{2} - 2{x}_{0} - 2,\therefore$ 左边 $=$ 右边.
+                
+                $\therefore$ 点 $P\left( {2 - {x}_{0}, - 4 - {y}_{0}}\right)$ 在 $y = f\left( x\right)$ 的图像上.
+                
+                $\therefore y = f\left( x\right)$ 关于“拐点” $A$ 对称.
+                
+                由对称性可得 $f\left( x\right)  + f\left( {2 - x}\right)  =  - 4$
+                
+                $f\left( {-{2020}}\right)  + f\left( {-{2019}}\right)  + \cdots f\left( {2019}\right)  + f\left( {2022}\right)  = {2021} \times  \left( {-4}\right)  + f\left( 1\right)  =  - {8086}.$
+            \end{enumerate}
+        \end{jieda}
+        
+
+        \item 给出定义: 设 ${f}^{\prime }\left( x\right)$ 是函数 $y = f\left( x\right)$ 的导函数, ${f}^{\prime \prime }\left( x\right)$ 是函数 $y = {f}^{\prime }\left( x\right)$ 的导函数,若方程 ${f}^{\prime \prime }\left( x\right)  = 0$ 有实数解 $x = {x}_{0}$ ,则称 $\left( {{x}_{0},f\left( {x}_{0}\right) }\right)$ 为函数 $y = f\left( x\right)$ 的 “拐点”. 经研究发现所有的三次函数 $f\left( x\right)  = a{x}^{3} + b{x}^{2} + {cx} + d\left( {a \neq  0}\right)$ 都有“拐点”,且该“拐点”也是函数 $y = f\left( x\right)$ 的图像的对称中心. 若函数 $f\left( x\right)  =  - {x}^{3} + 3{x}^{2}$ , 则 $f\left( \dfrac{1}{2021}\right)  + f\left( \dfrac{2}{2021}\right)  + f\left( \dfrac{3}{2021}\right)  + \cdots  + f\left( \dfrac{4040}{2021}\right)  + f\left( \dfrac{4041}{2021}\right)  =$\blkda{8082}
+    \end{enumerate}
+
     \item 割线斜率
     \begin{enumerate}
         \item $f\left( x\right)  = {x}^{3} + a{x}^{2} + {2x} - {a}^{2}$ ,若 $\forall {x}_{1},{x}_{2} \in  \left\lbrack  {1,2}\right\rbrack$，${x}_{1} < {x}_{2}$ ,都有 $\dfrac{f\left( {x}_{1}\right)  - f\left( {x}_{2}\right) }{{x}_{1} - {x}_{2}} < 2$ 成立,则 $a$ 的最大值为\blkda{$-3$}
@@ -3220,6 +3249,61 @@
                 \end{enumerate}
                 
             \end{dingautolist}
+        \end{jieda}
+    \end{enumerate}
+
+    \item 导数与新定义
+    \begin{enumerate}
+        \item 曲率是刻画曲线弯曲程度的重要指标，曲线的曲率定义如下: 记 $f'\left( x\right)$ 是 $f\left( x\right)$ 的导函数， $f''\left( x\right)$ 是 $f'\left( x\right)$ 的导函数，那么曲线 $y = f\left( x\right)$ 在点 $\left( {{x}_{0},f\left( {x}_{0}\right) }\right)$ 处的曲率 $K = \dfrac{\left| f''\left( {x}_{0}\right) \right| }{{\left\{  1 + {\left\lbrack  f'\left( {x}_{0}\right) \right\rbrack  }^{2}\right\}  }^{\frac{3}{2}}}$ ， 则曲线 $f\left( x\right)  = \sin x + \cos x$ 在点 $\left( {\dfrac{\pi }{4},\sqrt{2}}\right)$ 处的曲率为\blkda{$\sqrt{2}$}
+        \begin{jieda}
+            对函数 $f\left( x\right)  = \sin x + \cos x$ 求导,得 $f'\left( x\right)  = \cos x - \sin x$ 
+            
+            对 $f'\left( x\right)$ 求导，得 $f''\left( x\right)  =  - \sin x - \cos x$ ，所以 $f'\left( \dfrac{\pi }{4}\right)  = \cos \dfrac{\pi }{4} - \sin \dfrac{\pi }{4} = 0$ ， $f''\left( \dfrac{\pi }{4}\right)  =  - \sin \dfrac{\pi }{4} - \cos \dfrac{\pi }{4} =  - \sqrt{2}$
+            
+            所以曲线 $f\left( x\right)  = \sin x + \cos x$ 在点 $\left( {\dfrac{\pi }{4},\sqrt{2}}\right)$ 处的曲率 $K = \dfrac{\left| f''\left( {x}_{0}\right) \right| }{{\left\{  1 + {\left\lbrack  f'\left( {x}_{0}\right) \right\rbrack  }^{2}\right\}  }^{\frac{3}{2}}} = \dfrac{\left| -\sqrt{2}\right| }{{\left( 1 + {0}^{2}\right) }^{\frac{3}{2}}} = \sqrt{2}$ .
+        \end{jieda}
+
+        \item 给出以下三个材料:
+        \begin{dingautolist}{172}
+            \item 若函数 $f\left( x\right)$ 可导,我们通常把导函数 $f'\left( x\right)$ 的导数叫做 $f\left( x\right)$ 的二阶导数，记作 $f''\left( x\right)$ . 类似的，函数 $f\left( x\right)$ 的二阶导数的导数叫做函数 $f\left( x\right)$ 的三阶导数，记作 ${f}^{\prime \prime }\left( x\right)$ ，函数 $f\left( x\right)$ 的三阶导数的导数叫做函数 $f\left( x\right)$ 的四阶导数......,一般地,函数 $f\left( x\right)$ 的 $n - 1$ 阶导数的导数叫做函数 $f\left( x\right)$ 的 $n$ 阶导数,记作 ${f}^{\left( n\right) }\left( x\right)  = {\left\lbrack  {f}^{n - 1}\left( x\right) \right\rbrack  }^{\prime },n \geq  4$
+            \item 若 $n \in  {{N}}^{ * }$ ，定义 $n! = n \times  \left( {n - 1}\right)  \times  \left( {n - 2}\right)  \times  \cdots  \times  3 \times  2 \times  1$
+            \item 若函数 $f\left( x\right)$ 在包含 ${x}_{0}$ 的某个开区间 $\left( {a,b}\right)$ 上具有任意阶的导数，那么对于任意 $x \in  \left( {a,b}\right)$ 有 $g\left( x\right)  = f\left( {x}_{0}\right)  + \dfrac{f'\left( {x}_{0}\right) }{1!}\left( {x - {x}_{0}}\right)  + \dfrac{f''\left( {x}_{0}\right) }{2!}{\left( x - {x}_{0}\right) }^{2} + \cdots  + \dfrac{{f}^{\left( n\right) }\left( {x}_{0}\right) }{n!}{\left( x - {x}_{0}\right) }^{n} + \cdots$ ,我们将 $g\left( x\right)$ 称为函数 $f\left( x\right)$ 在点 $x = {x}_{0}$ 处的泰勒展开式.
+
+            例如 ${f}_{1}\left( x\right)  = {{e}}^{x}$ 在点 $x = 0$ 处的泰勒展开式为 ${g}_{1}\left( x\right)  = 1 + x + \dfrac{1}{2}{x}^{2} + \cdots  + \dfrac{1}{n!}{x}^{n} + \cdots$
+        \end{dingautolist}
+        
+        根据以上三段材料，完成下面的题目:
+        \begin{enumerate}
+            \item 求出 $f\left( x\right)  = \cos x$ 在点 $x = 0$ 处的泰勒展开式 $g\left( x\right)$
+            \item 用 $f\left( x\right)  = \cos x$ 在点 $x = 0$ 处的泰勒展开式前三项计算 $\cos {0.3}$ 的值，精确到小数点后 4 位.
+            \item 现已知 $\dfrac{\sin x}{x} = \left( {1 - \dfrac{x}{\pi }}\right) \left( {1 + \dfrac{x}{\pi }}\right) \left( {1 - \dfrac{x}{2\pi }}\right) \left( {1 + \dfrac{x}{2\pi }}\right) \cdots \left( {1 - \dfrac{x}{n \pi }}\right) \left( {1 + \dfrac{x}{n \pi }}\right) \cdots$ ，试求 $\mathop{\sum }\limits_{{n = 1}}^{\infty }\dfrac{1}{{n}^{2}}$ 的值
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item $f\left( x\right)  = \cos x, f'\left( x\right)  =  - \sin x,{f}''\left( x\right)  =  - \cos x,\cdots$ ，
+                
+                所以 $f\left( 0\right)  = \cos 0 = 1,f'\left( 0\right)  =  - \sin 0 = 0,{f}''\left( x\right)  =  - \cos 0 =  - 1,\cdots$ ,
+                
+                由 $\cos x = 1 + \dfrac{0}{1!}\left( {x - 0}\right)  + \dfrac{-1}{2!}{\left( x - 0\right) }^{2} + \cdots  + \dfrac{{\left( -1\right) }^{n}}{n!}{\left( x - 0\right) }^{2n} + \cdots$
+                
+                所以 $\cos x = 1 - \dfrac{{x}^{2}}{2!} + \dfrac{{x}^{4}}{4!} - \dfrac{{x}^{6}}{6!} + \cdots  + \dfrac{{\left( -1\right) }^{n}{x}^{2n}}{\left( {2n}\right) !} + \cdots$
+
+                \item 由(1)可得 $\cos {0.3} = 1 - \dfrac{{0.3}^{2}}{2!} + \dfrac{{0.3}^{4}}{4!} - \dfrac{{0.3}^{6}}{6!} + \cdots  + \dfrac{{\left( -1\right) }^{n} \times  {0.3}^{2n}}{\left( {2n}\right) !} + \cdots  \approx  1 - \dfrac{{0.3}^{2}}{2!} + \dfrac{{0.3}^{4}}{4!}  = 1 - {0.045} + {0.0003375} = {0.9553}$
+
+                \item 因为 $\dfrac{\sin x}{x} = \left( {1 - \dfrac{x}{\pi}}\right) \left( {1 + \dfrac{x}{\pi}}\right) \left( {1 - \dfrac{x}{2\pi}}\right) \left( {1 + \dfrac{x}{2\pi}}\right) \cdots \left( {1 - \dfrac{x}{n\pi}}\right) \left( {1 + \dfrac{x}{n\pi}}\right) \cdots  = \left( {1 - \dfrac{{x}^{2}}{{{\pi}}^{2}}}\right) \left( {1 - \dfrac{{x}^{2}}{4{{\pi}}^{2}}}\right) \cdots \left( {1 - \dfrac{{x}^{2}}{{n}^{2}{{\pi}}^{2}}}\right)$
+                
+                对 $\cos x = 1 - \dfrac{{x}^{2}}{2!} + \dfrac{{x}^{4}}{4!} - \dfrac{{x}^{6}}{6!} + \cdots  + \dfrac{{\left( -1\right) }^{n}{x}^{2n}}{\left( {2n}\right) !} + \cdots$ ,
+                
+                两边求导可得: $- \sin x =  - \dfrac{x}{1!} + \dfrac{{x}^{3}}{3!} - \dfrac{{x}^{5}}{5!} + \cdots  + \dfrac{{\left( -1\right) }^{n}{x}^{{2n} - 1}}{\left( {{2n} - 1}\right) !} + \cdots$ ,
+                
+                所以 $\sin x = \dfrac{x}{1!} - \dfrac{{x}^{3}}{3!} + \dfrac{{x}^{5}}{5!} + \cdots  + \dfrac{{\left( -1\right) }^{n - 1}{x}^{{2n} - 1}}{\left( {{2n} - 1}\right) !} + \cdots$ ,
+                
+                所以 $\dfrac{\sin x}{x} = 1 - \dfrac{{x}^{2}}{3!} + \dfrac{{x}^{4}}{5!} + \cdots  + \dfrac{{\left( -1\right) }^{n - 1}{x}^{{2n} - 2}}{\left( {{2n} - 1}\right) !}$
+                
+                比较两式中 ${x}^{2}$ 的系数，可得：$- \dfrac{1}{3!} =  - \dfrac{1}{{\pi }^{2}}\left( {\dfrac{1}{{1}^{2}} + \dfrac{1}{{2}^{2}} + \dfrac{1}{{3}^{2}}\cdots  + \dfrac{1}{{n}^{2}} + \cdots }\right)$
+                
+                所以 $\mathop{\sum }\limits_{{n = 1}}^{\infty }\dfrac{1}{{n}^{2}} = \dfrac{1}{{1}^{2}} + \dfrac{1}{{2}^{2}} + \dfrac{1}{{3}^{2}}\cdots  + \dfrac{1}{{n}^{2}} + \cdots  = \dfrac{{\pi}^{2}}{6}$ .
+            \end{enumerate}
         \end{jieda}
     \end{enumerate}
     \item 上海模卷21
@@ -3563,6 +3647,76 @@
                 由$f(1) = 0$，故要证$f(a_n) < 0$即证$a_n > 1$
                 
                 $g\left( x\right)  = 2\sqrt{x} - \ln x - 1$ ，所以 ${g}^{\prime }\left( x\right)  = \dfrac{\sqrt{x} - 1}{x}$ ，当 $x \in  \left( {0,1}\right)$ 时， ${g}^{\prime }\left( x\right)  < 0$ ，所以函数 $y = g\left( x\right)$ 在区间 $\left( {0,1}\right)$ 上严格减，当 $x \in  \left( {1, + \infty }\right)$ 时， ${g}^{\prime }\left( x\right)  > 0$ ，所以函数 $y = g\left( x\right)$ 在区间 $\left( {1, + \infty }\right)$ 上严格增，故$g(x) \geq g(1) = 1$，由${a}_{n + 1} = g\left( {a}_{n}\right)$可知$n \geq 2$时，$a_n > 1$.
+            \end{enumerate}
+        \end{jieda}
+
+        \item 对于定义域为 $\mathbf{R}$ 的函数 $y = f(x)$ ，若对任意 $x_1 \in \mathbf{R}$ ，都存在 $x_2 \in (x_1, + \infty)$ ，满足 $f(x_2) \geq f(x_1)$ ,则称 $y = f(x)$ 为“ $H$ 函数”.
+        \begin{enumerate}
+            \item 分别判断函数 $y = |x|$ 、 $y = - x^2$ 是否为 $H$ 函数(只需写出结论)；
+            \item 设 $m \in \mathbf{R}$ ， $f(x) = \left\{ \begin{array}{ll} 2x^3 + 9x^2 + m, & x \leq 1, \\  26, & x > 1. \end{array}\right.$ 若 $y = f(x)$ 是 $H$ 函数，求 $m$ 的取值范围；
+            \item 已知 $y = f(x)$ 为 $H$ 函数.
+            \begin{dingautolist}{172}
+                \item 请举一个例子，满足: $y = f(x)$ 是定义域 $\mathbf{R}$ 上的减函数，且不是常值函数
+                \item 若对任意 $a < b$ 及任意 $\lambda \in (0,1)$ ，均有 $f(\lambda a + (1 - \lambda) b) > \lambda f(a) + (1 - \lambda) f(b)$ . 证明: $y = f(x)$ 是定义域 $\mathbf{R}$ 上的严格增函数.
+            \end{dingautolist}
+        \end{enumerate}
+
+        \begin{jieda}
+            \begin{enumerate}
+                \item 对于 $y = |x|$ ，任取 $x_1 \in \mathbf{R}$ ，取 $x_2 = 2|x_1| + 1$ ，则 $x_2 > x_1$ ，且 $|x_2| = x_2 = 2|x_1| + 1 > |x_1|$ ，所以它是 $H$ 函数.
+
+                    对于 $y = - x^2$ ,取 $x_1 = 0$ ,则对任意 $x_2 > 0$ ,都有 $- x_2^2 < 0 = f(0)$，即不存在 $x_2 \in (0, + \infty)$ 使 $f(x_2) \geq f(0)$ ,所以它不是 $H$ 函数.
+
+                \item 当 $x \leq 1$ 时， $f(x) = 2x^3 + 9x^2 + m,f^\prime (x) = 6x^2 + 18x = 6x(x + 3)$ .
+
+                由 $f^\prime (x)$ 的符号知, $f(x)$ 在 $(-\infty , - 3)$ 上单调递增,在 $(-3,0)$ 上单调递减,在 $(0,1\rbrack$ 上单调递增，又 $f(-3) = 2\left( -3\right)^3 + 9\left( -3\right)^2 + m = m + 27,f(1) = m + 11 < m + 27$ ，所以 $f(x)$ 在 $( - \infty ,1\rbrack$ 上的最大值为 $m + 27$
+                
+                根据$H$函数的定义可知有$m + 27 \leq 26$，故$m \in (\infty, -1]$
+                \item \begin{dingautolist}{172}
+                    \item $f(x) = \left\{ \begin{array}{ll} 1, & x < 0, \\  0, & x \geq 0, \end{array}\right.$ (答案不唯一)
+                    \item 假设 $f(x)$ 不是 $\mathbf{R}$ 上的严格增函数，则存在 $x_1 < x_2$ ，使 $f(x_1) \geq f(x_2)$.
+                    
+                    因为$f(x)$为$H$函数，所以存在$x_3 > x_2$使得$f(x_2) \leq f(x_3)$
+
+                    取$\lambda = \dfrac{x_2 - x_3}{x_1 - x_3} \in (0, 1)$，则$x_2 = \lambda x_1 + (1-\lambda)x_3$
+
+                    根据题意可知$f(x_2) > \lambda f(x_1) + (1 - \lambda) f(x_3) \geq \lambda f(x_2) + (1 - \lambda) f(x_2) = f(x_2)$，矛盾.
+
+                    故假设不成立, $f(x)$ 是定义域 $\mathbf{R}$ 上的严格增函数.
+                \end{dingautolist}
+            \end{enumerate}
+        \end{jieda}
+
+        \item 已知函数 $y = f(x)$ 的定义域为 $D$ ,集合 $A \subseteq \mathbf{R}$ ,若对于任意 $t \in A$ ,任意 $x \in D$ ,总有 $f(x + t) > f(x)$ , 则称 $y = f(x)$ 具有 “性质 $A$”
+        \begin{enumerate}
+            \item 设 $f(x) = x^2 - 3x,D = (0, + \infty) ,A = \{ 3\}$ ，判断 $y = f(x)$ 是否具有性质 $A$
+            \item 设 $f(x) = x{e}^x - 2{e}^x,D = (a, + \infty) ,A = (0,1)$ ，若 $y = f(x)$ 具有性质 $A$ ，求实数 $a$ 的取值范围
+            \item 函数 $y = f(x)$ 的定义域为 $\mathbf{R}$ ，导函数为 $y = f^\prime (x)$ ，当 $x < 0$ 时，恒有 $f(x) > 0$ ， $A = (-\infty ,0)$ ，证明: $y = f(x)$ 具有性质 $A$ 的充分条件为 $y = f^\prime (x)$ 具有性质 $A$
+        \end{enumerate}
+        \begin{jieda}
+            \begin{enumerate}
+                \item 具有
+                \item $f'(x) = e^x(x-1)$，故$f(x)$在$(-\infty, 1)$严减，在$(1, +\infty)$严格增
+                
+                \begin{dingautolist}{172}
+                    \item 当$a \geq 1$时，$f(x)$在$D$内严格增，满足要求
+                    \item 当$a < 1$时，存在$t\in (0, 1), x_0 \in (a, 1)$，满足$x_0+t<1$，因为$f(x)$在$(a, 1)$严减，所以$f(x_0+t) < f(x_0)$，不具有性质$A$
+                \end{dingautolist}
+
+                \ps 此问$f(x)$严格增是具有性质$A$的充要条件（充分性显然，必要性不显然，所以不能默认严增）.
+                \item \ps 此问$f(x)$严格减是具有性质$A$的充要条件，但依然不建议直接写
+                
+                假设存在$x_0 < 0$，$f'(x_0) > 0$
+                
+                设$F(x) = f'(x_0) (x - x_0) + f(x_0)$，则当$x < -\dfrac{f(x_0)}{f'(x_0)}+x_0$时，$F(x) < 0$
+
+                设$G(x) = F(x) - f(x)$，故$G(x_0) = 0$，$G'(x) = f'(x_0) - f'(x)$，因为$y = f^\prime (x)$ 具有性质 $A$，所以$G'(x) < 0$在$(-\infty, x_0)$恒成立，故$G(x)$在$(-\infty, x_0)$严减，故$G(x) > 0$在$(-\infty, x_0)$恒成立.
+
+                故当$x < -\dfrac{f(x_0)}{f'(x_0)}+x_0$时，$f(x) < 0$，与当 $x < 0$ 时，恒有 $f(x) > 0$矛盾.
+
+                故$f'(x) \leq 0$在$(-\infty, 0)$恒成立，因为$y = f^\prime (x)$ 具有性质 $A$，所以$f'(x) \leq 0$恒成立
+
+                所以$f(x)$严减，所以$f(x)$具有性质$A$.
             \end{enumerate}
         \end{jieda}
     \end{enumerate}
